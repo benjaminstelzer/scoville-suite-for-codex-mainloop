@@ -9,8 +9,7 @@ someone else taste before anything is served. Earlier versions had more cooks.
 The chili did not improve.
 
 Assign a complete Plan or a bounded part. For a tiny fix, coordination may cost
-more than the fix. Workflow is available only through the complete Codex
-Mainloop suite.
+more than the fix.
 
 ## How it works
 
@@ -31,10 +30,8 @@ flowchart TD
 
 - The chat you're in does the work. It plans, codes, runs the checks and
   commits, one Step at a time, exactly as the Plan states it.
-- Every Step that changed something gets a fresh, read-only Reviewer. When all
-  Steps are done, another fresh Reviewer checks the whole Work Item against its
-  Acceptance. If the Work Item has a single Step, the review of that Step
-  covers the Acceptance.
+- Each Reviewer is fresh and read-only. If the Work Item has a single Step,
+  the review of that Step covers the Acceptance.
 - Questions, ideas and change requests that need investigation go to a
   read-only Explorer. The main chat answers you and updates the Plan. Neither Explorer
   nor Reviewer writes code or Plan records or runs tests.

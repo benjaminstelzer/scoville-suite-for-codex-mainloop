@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-11-30 - Each fact once in the README
+
+The README said twice how each adviser gets the question. It now says it once, where you look for it.
+
 ## 2026-11-30 - Shorter description and clearer texts
 
 The description is shorter, because Codex shows a model only about its first 246 characters. The README says which preset is Claude Opus 5.5.

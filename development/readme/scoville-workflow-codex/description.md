@@ -9,5 +9,4 @@ someone else taste before anything is served. Earlier versions had more cooks.
 The chili did not improve.
 
 Assign a complete Plan or a bounded part. For a tiny fix, coordination may cost
-more than the fix. Workflow is available only through the complete Codex
-Mainloop suite.
+more than the fix.

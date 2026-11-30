@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-11-30 - Each fact once in the README
+
+The README said twice where Workflow comes from and how the reviews run. It now says it once, where you look for it.
+
 ## 2026-11-30 - Clearer texts
 
 Some sentences in the README, the development notes and recent entries are clearer. The writing rules name GPT-6.1 Sol and later as a target.

@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-11-30 - Each fact once in three READMEs
+
+The READMEs of Ask, UI and Workflow each repeated a fact from the introduction further down. Each now states it once.
+
 ## 2026-11-30 - Clear Prose in two parts, shorter descriptions, clearer public texts
 
 - Clear Prose: the part that loads in every session is about a third shorter and covers the model's own answers and reports. The rules for texts and revisions are in a second file that loads only for a text. GPT-6.2 Astra is measured and loads the Skill on its own. The Clear Prose README has the numbers.

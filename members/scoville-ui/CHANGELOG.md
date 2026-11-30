@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-11-30 - Each fact once in the README
+
+The README said twice how the checks match the claim. It now says it once, where you look for it.
+
 ## 2026-11-30 - Shorter description and clearer texts
 
 The description is shorter, because Codex shows a model only about its first 246 characters. The sentence about the WordPress adapter now stands in the Skill. The README states the latest review measurement: Claude Opus 5.5 found 12 of 22 defects with UI and 10 without, `gpt-6.2-sol` 9 and 6 to 7.
