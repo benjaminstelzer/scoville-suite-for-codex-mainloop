@@ -21,7 +21,7 @@ five consecutive requests. The state of November 2026:
 
 | Test | Measure | With the Skill | Without |
 | --- | --- | --- | --- |
-| Review | Defects found (of 18) | **16**\* | 10 |
+| Review | Defects found (of 18) | **15** | 11 |
 | Review | Misplaced module boundaries found (of 3) | **3**\* | 0 |
 | Review | Time per review | **143 s**\* | 145 s |
 | New application | Hidden acceptance checks | all passed | all passed |
@@ -34,7 +34,7 @@ five consecutive requests. The state of November 2026:
 
 | Test | Measure | With the Skill | Without |
 | --- | --- | --- | --- |
-| Review | Defects found (of 18) | **12**\* | 10 |
+| Review | Defects found (of 18) | **11 to 12** | 10 |
 | Review | Misplaced module boundaries found (of 3) | **2**\* | 0 |
 | Review | Time per review | 260 s\* | **178 s** |
 | New application | Hidden acceptance checks | all passed | all passed |
@@ -46,7 +46,7 @@ five consecutive requests. The state of November 2026:
 The better result of each row is bold. \* An older run, measured with an
 earlier revision of the rules.
 
-With the current rules neither model builds locks, synchronisation between
+With the current rules neither model builds locks, synchronization between
 windows, paging or caches the requests did not ask for, and a failed write or
 file read is reported to the user.
 

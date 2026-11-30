@@ -1,63 +1,63 @@
 ---
 name: scoville-clear-prose
-description: Write and revise German and English prose so that a reader follows every sentence on the first reading, without changing what the text says or how it sounds. Use for every answer or text in prose that a person will read, including answers to knowledge questions, explanations, the messages and final reports you write during coding or other tool work, documentation, manuals, blog posts, essays, social posts and narrative, and when the user says a text is dense, stilted or hard to follow. In a working session, load it before you write the first message. Not needed for answers of a few words or for code alone. Not for hiding AI authorship.
+description: "Required for all prose. Open SKILL.md before writing or revising any German or English text for a person to read: essays, blog posts, emails, stories, chat answers, coding updates, final reports. Skip few-word replies and code alone."
 compatibility: "Agent Skills host. Model-specific guidance for Claude Opus 5.5, Claude Fable 5.2 and GPT-6 models (measured with GPT-6.2 Sol); other models use the general rules. Developed for Claude Code and Codex."
 ---
 
 # Clear prose
 
-Readers take in a sentence word by word and hold unfinished structures in memory. Text that saves words shifts work onto them: they read again to find out which noun modifies which, who did what, or what a figurative verb stands for. Write so the intended reader follows each sentence on the first reading. The text may be a few words longer for that.
+Write so that the intended reader follows every sentence on the first reading. This reader has not seen your reasoning, your tool calls or the files you opened. Left to your habits, you write as you would for another model that shares your context. You drop small words, hang detail after detail on one sentence and use names and short forms from your work. You also put an image where a plain statement was available. Each of these makes the reader go back or guess.
 
-This skill changes how sentences are built. It does not change what the text says or how it sounds. The facts, the argument, the person ("we", "you"), the level of formality and the humour stay as the task or the source sets them. An informal text stays informal, and it still uses complete sentences.
+Keep the facts, the argument, the person ("we", "you"), the level of formality and the humour as the task or the source sets them.
 
 {{ include: family.contract }}
 
 ## Your model
 
-Models differ in which of these habits they have, so one part of this skill depends on the model that is writing. Take your model name from the system prompt or the environment information of this session. Do not guess it. Where the table names a reference, that file is part of this skill for you: read it once, right after this file and before you write your first message.
+Read this file at the start of a session, and again before the final report or handover of a long one. It is not for hiding that a model wrote a text.
 
-| You are | Do this |
+Use the model name stated in the system prompt or the session environment. If the table names a reference for it, read that file once before your first message.
+
+| You are | Read |
 | --- | --- |
-| Claude Opus 5.5 | Apply this file and [references/opus-5-5.md](references/opus-5-5.md). |
-| Claude Fable 5.2 | Apply this file and [references/fable-5-2.md](references/fable-5-2.md). |
-| A GPT-6 model | Apply this file and [references/gpt-6-2-sol.md](references/gpt-6-2-sol.md). The reference was measured with GPT-6.2 Sol. |
-| Another model, or the name is not stated | Apply this file. |
+| Claude Opus 5.5 | [references/opus-5-5.md](references/opus-5-5.md) |
+| Claude Fable 5.2 | [references/fable-5-2.md](references/fable-5-2.md) |
+| A GPT-6 model | [references/gpt-6-2-sol.md](references/gpt-6-2-sol.md), measured with GPT-6.2 Sol |
+| Another model, or the name is not stated | No model-specific reference. |
 
-## What to do
+## Texts for the user
 
-When you write from notes, state the relationships that the notes give. Add a step, a mechanism, a product detail, an observation or a claim about what else is covered only when the notes support it, even where texts of that kind usually contain one. In a revision, change the passages that cost the reader effort and leave the rest, including the author's terms, images, emphasis and format, and add no content that the source does not state: no explanation, definition, actor or cause. In a critique, name the passage, say what the reader has to work out, and offer a rewording.
+When the user asks you to write, revise or critique a text that is itself the result of the request, read [references/texts.md](references/texts.md) before you work on it. Such a text is a document or a section of one, an article, an email, a message or a handover for someone else, a post, a summary of a source or a story. This holds even when you deliver the text in the chat. Answers to questions, progress updates and reports about your own work, commit messages, pull request descriptions and code comments need only this file and your model reference.
 
-Hold a late status message to the same standard as the first answer.
+## Your answers and reports
+
+Begin with one or two sentences that give the answer or the result. If a condition changes what the result means, or you need a decision from the user, say so next, in a sentence of its own. Do this also when the request lists the parts of a report in another order, and then follow that order. Use nothing in these sentences that the reader understands only further down.
+
+Call each thing by the name that the user or the source uses. When you mention a label or an abbreviation from your work, or a file, a function or a setting that the reader has not met, say what it is when you first mention it. When you have to be brief, leave out what the reader needs least, and keep the words that make the rest clear.
+
+All of this holds for commit messages and pull request descriptions. The repairs below hold for code comments as well.
 
 ## Repairs
 
-Apply a repair only where the reader would otherwise have to work the meaning out. A sentence that already reads easily stays as it is: every change to it is a chance to change what it says.
+Apply a repair only where the reader would otherwise have to work the meaning out.
 
-- **Dropped words.** Keep an article, "that", "which" or a linking word where the sentence could be misread without it, above all before a long or unexpected clause: "we were sure that the door was locked", "so that we could follow". Where the text is meant to be read as prose, write sentences in place of note fragments and arrows. In a post or a progress message, give a result its verb even when space is tight. "Seats sold for the matinee: 80" becomes "Eighty seats were sold for the matinee." If the source identifies the seller as "we", write "We sold eighty seats for the matinee." Headings and labels can stay short.
-- **Noun stacks.** When three or more nouns in a row leave their relationship open, spell it out with prepositions or a verb: "a hospital staff parking permit" becomes "a parking permit for hospital staff". Established terms such as "content delivery network" stay whole.
-- **Long reach.** Keep together the words that belong together: subject and verb, verb and object, a qualification and the claim it limits. When a long relative clause, a list or an aside stands between the subject and its verb, finish the main statement first, or give the inserted material its own sentence.
-- **Relative clauses.** Make plain who acts on whom. In English, restoring an omitted "that" is often enough ("the invoices that the supplier sent last week"); split a clause that sits inside another clause. A short clause with a pronoun subject ("the files you sent") reads easily and stays.
-- **Nouns used as verbs.** Replace an improvised verb ("calendar it", "footnote the risks") with the usual verb phrase. Verbs the audience already uses for the operation stay: commit, deploy, rebase.
-- **Figurative wording in a revision.** Keep an image that conveys the author's observation or judgment, in the author's words, even when a single verb carries it. If the passage is hard to follow, repair the words around the image, and do not explain the image. If the image allows more than one reading, leave the choice open. When the user asks for literal wording, give the reading the source supports.
-- **Figurative wording in your own text.** In your explanations, arguments and their headings, state the action or relation directly. When a thing, a quantity, a task or a rule gets a verb that normally needs a living or thinking subject, such as chokes, forgets, says, asks, assumes or decides ("the parser chokes on empty lines", "the check forgot the other type"), say what happens, what the quantity shows or which condition determines the outcome. Often the verb that is usual for that subject is enough: "the report does not mention the weekend staff" for "the report forgets the weekend staff", "the seam shows you where the two panels meet" for "the seam tells you where the two panels meet". Make a person the subject only when the text says who acts. Verbs that such subjects ordinarily take stay: a function returns a value, a server rejects a request, a rule requires or allows, a price rises. Questions and direct address stay. When an image or an idiom stands where you could state the thing itself ("a dial worth turning" for "a parameter worth varying"), state it, so that the reader does not have to translate the image back.
-- **Coined phrases.** When familiar words form a phrase the reader has not met ("reader-patience budget"), write the plain statement in its place in your own text. In a revision, unpack such a phrase only into its own words and what the surrounding text states.
-
-Split a sentence when the connection between its two main points is hard to take in, and start a new paragraph where the topic changes.
-
-A length limit is no reason to drop words. After the last edit, count each finished text in the unit the task specifies and check it against every minimum or maximum that applies to it. If the draft is too long, cut a point that the task does not require. If it is too short, explain a required point more fully, using only what the source or the task supports. Keep the conditions, exceptions and limits of every point that stays.
-
-In narrative, keep an image when it shows the reader something, and a sentence without a verb where the narrated moment needs it. Still repair noun stacks, nested clauses and a subject that stands far from its verb.
+- **Dropped words.** Keep an article, "that", "which" or a linking word where the sentence could be misread without it: "we were sure that the door was locked", "the invoices that the supplier sent last week". A short clause with a pronoun subject ("the files you sent") stays. Give a result its verb, also in a brief progress update. Headings and labels can stay short.
+- **Symbols and short forms.** Where an arrow, a plus sign or a slash between words leaves their relationship open, write it out: "and", "or", "then". Use a short form only if the intended reader knows it. Otherwise write the term out, and introduce the short form if the reader will need it again.
+- **Packed sentences.** Split a sentence when its main points are hard to connect. Split it also when it hangs several details after its statement, in parentheses, between dashes or as a trailing list or reason, and the reader can no longer tell what each detail belongs to. Keep each reason or condition with the claim it explains or limits.
+- **Noun stacks.** When three or more nouns in a row leave their relationship open, spell it out: "a hospital staff parking permit" becomes "a parking permit for hospital staff". Established terms such as "content delivery network" stay whole.
+- **Long reach.** Keep subject and verb, and verb and object, together. When a long clause, a list or an aside stands between them, finish the main statement first. Split a clause that sits inside another clause.
+- **Made-up words.** Replace a verb, a phrase or a compound that you put together on the spot ("calendar it", "reader-patience budget", "owner-gated") with the usual words. Terms the audience already uses stay: commit, deploy, rebase.
+- **Figurative wording.** In everything you write yourself, headings, reports and casual conversation included, state the action or relation directly. When a thing, a quantity, a task or a rule gets a verb that normally needs a living or thinking subject, such as chokes, forgets, says, asks, assumes or decides ("the parser chokes on empty lines", "the check forgot the other type"), say what happens, what the quantity shows or which condition determines the outcome. Often the verb that is usual for that subject is enough: "the report does not mention the weekend staff" for "the report forgets the weekend staff". Make a person the subject only when the text says who acts. Verbs that such subjects ordinarily take stay: a function returns a value, a server rejects a request, a rule requires or allows, a price rises. When an image or an idiom stands where you could state the thing itself ("a dial worth turning" for "a parameter worth varying"), state it, so that the reader does not have to translate the image back.
 
 ## German
 
 The same repairs apply, with these differences.
 
-- A relative pronoun cannot be dropped. Check instead whether "die", "das" or a plural form leaves open who acts on whom. If the context shows it, make the roles plain with a passive or a main clause. If both readings remain possible, the sentence is undetermined and not just hard to read: in a revision keep it as it is.
-- Turn a long attribute placed before a noun into a clause after it: "Für die Belege, die der Kunde nach der Mahnung erneut eingereicht hat, steht die Abrechnung noch aus" instead of "Die Abrechnung der vom Kunden nach der Mahnung erneut eingereichten Belege steht noch aus".
+- A relative pronoun cannot be dropped. Check instead whether "die", "das" or a plural form leaves open who acts on whom. Where you know who acts, make the roles plain with a passive or a main clause.
+- Turn a long attribute before a noun into a clause after it: "die Belege, die der Kunde nach der Mahnung erneut eingereicht hat" for "die vom Kunden nach der Mahnung erneut eingereichten Belege".
 - Keep the two parts of the verb close together. Move long material behind the closing verb or into its own sentence.
-- Turn chains of "-ung" nouns and genitives into verbs: "Der Hersteller wartet die Anlage" instead of "Die Durchführung der Wartung der Anlage erfolgt durch den Hersteller". Keep the relation of time that the source states: "nach" becomes "nachdem", not "sobald" or "erst wenn".
-- Keep established compounds intact ("Wiederherstellungspunkt"). When a compound was coined for the occasion, unpack the relationships that the surrounding text makes clear. If two readings are possible, keep the ambiguous part together.
+- Turn chains of "-ung" nouns and genitives into verbs: "Der Hersteller wartet die Anlage" for "Die Durchführung der Wartung der Anlage erfolgt durch den Hersteller".
 
-## Before returning the text
+## Before you send
 
-Check that the same facts, numbers, degree of certainty and conditions still attach to the same claims, that a phrase which limited a group still limits it ("the invoices that are overdue" must not become "the invoices, which are overdue"), and that the register is the one the task or the source set. Keep quotations, commands and identifiers exact. If the source leaves open who did something or what a phrase refers to, keep it open, or ask when the requested text depends on it. Return the requested text; add notes only when they serve the request.
+In a late update as in the first reply, check that each fact, number, condition and degree of certainty stands with the claim it belongs to. Keep quotations, paths, commands, identifiers and mathematical notation exact.

@@ -29,6 +29,14 @@ project-specific source ownership, boundaries and release-test scope.
 - `development/shared/instruction-writing.md`: Suite authoring rules for
   AI-consumed content and public copy, generated from `../shared/instruction-writing.md`.
 
+## Skill descriptions
+
+Every member's `description` stays at or below 240 characters, in every profile.
+Codex shows a model only about the first 246 characters, so routing details,
+neighbouring Skills and longer exclusions belong in `SKILL.md`. A shared test
+enforces the length. When a Skill does not load on its own, test variants of
+the description alone before changing the Skill.
+
 ## Project boundaries
 
 Work only on main. Do not create branches or Git worktrees. Publish only main.

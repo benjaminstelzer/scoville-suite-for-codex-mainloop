@@ -1,4 +1,5 @@
 # Development
 
-Source: the Suite member and canonical Shared instruction-design rules.
-Skill Creator checks structure; model runs test actual behavior and activation.
+The source is this Suite member together with the canonical instruction-design
+rules in Shared. Skill Creator checks the structure, and model runs test the
+actual behavior and activation.

@@ -1256,6 +1256,10 @@
         {
           "source": "members/scoville-clear-prose/scoville-clear-prose/references/gpt-6-2-sol.md",
           "target": "scoville-clear-prose/references/gpt-6-2-sol.md"
+        },
+        {
+          "source": "members/scoville-clear-prose/scoville-clear-prose/references/texts.md",
+          "target": "scoville-clear-prose/references/texts.md"
         }
       ],
       "family": {

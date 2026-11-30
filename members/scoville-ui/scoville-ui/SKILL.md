@@ -1,6 +1,6 @@
 ---
 name: scoville-ui
-description: "Implement or audit interfaces through their framework and design system. Use for information structure, layout, interface wording, components, states, interactions, responsiveness, accessibility and rendered checks. The WordPress adapter covers plugin-owned wp-admin pages, including hypothetical implementation advice; pure visual concepts keep their design scope. Excludes non-UI backend work and prose unrelated to interface text."
+description: "Implement or audit interfaces through their framework and design system: structure, layout, interface wording, components, states, interactions, responsiveness, accessibility and rendered checks. Not for backend work or other prose."
 compatibility: "Agent Skills host with reference access and the project's framework tools. Geometry proof needs DOM or equivalent measurement; visual proof needs viewed renders; interaction proof needs an interactive runtime. Source-only or screenshot-only tasks report missing evidence. No mandatory network. Codex suite only. Python 3.11+ and the bundled text-size checker are required for output capture, size checks and delivery as a file."
 ---
 
@@ -14,6 +14,10 @@ mechanics.
 {{ include: rules.optout }}
 
 ## Mode and scope
+
+The WordPress adapter covers plugin-owned `wp-admin` pages, including
+hypothetical implementation advice. Pure visual concepts keep their design
+scope.
 
 Use **Implement** for requested creation, changes or fixes and **Audit** for
 inspection, explanation or evaluation. An audit changes no product file: it

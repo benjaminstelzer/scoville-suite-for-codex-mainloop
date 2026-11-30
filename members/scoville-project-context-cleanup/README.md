@@ -43,8 +43,8 @@ skipped more often.
 
 ## Background
 
-Edits to project rules kept losing exceptions, and references didn't carry the
-full rule. Brevity only helps when the meaning survives. The
+Edits to project rules kept losing exceptions, and links didn't carry the full
+rule. Brevity only helps when the meaning survives. The
 [full instructions](https://github.com/benjaminstelzer/scoville-suite-for-codex-mainloop/blob/main/packages/scoville-project-context-cleanup/scoville-project-context-cleanup/SKILL.md) are what the agent reads.
 
 Sources: [OpenAI's Skills and AGENTS.md guidance](https://developers.openai.com/blog/rethinking-skills-and-prompts-for-gpt-6-astra),

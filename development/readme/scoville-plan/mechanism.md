@@ -6,8 +6,8 @@
   criteria.
 - Before the next item starts, the agent checks the current sources and not
   only the record.
-- Progress is recorded as it is observed. Finished means the acceptance was
-  checked.
+- Progress is recorded as it is observed. Finished means the acceptance
+  criteria were checked.
 - Confirmed choices become Decisions. Open questions stay proposals and block
   only the work that depends on them.
 - A bundled validator checks structure and references. It can't tell whether

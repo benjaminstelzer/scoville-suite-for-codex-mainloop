@@ -1,7 +1,7 @@
 # Scoville Suite for Codex Mainloop
 
 Scoville keeps planning, implementation and checks in your current Codex chat.
-Workflow takes the Plan through its original Steps, read-only Explorers
+Workflow takes the Plan through its Steps exactly as written, read-only Explorers
 investigate questions and fresh Reviewers check the work. Ask brings in
 independent advice, Handoff prepares a continuation and Setup manages project
 settings.

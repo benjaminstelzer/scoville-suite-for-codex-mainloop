@@ -1,16 +1,20 @@
 # Changelog
 
+## 2026-11-30 - Shorter description and clearer texts
+
+The description is shorter, because Codex shows a model only about its first 246 characters. The README says which preset is Claude Opus 5.5.
+
 ## 2026-11-23 - A shorter README
 
 I rewrote the README. It now says what the Skill does, how to call it, what it needs and where it stops, and leaves out how the suite is built. The Skill itself is unchanged. The requirements name `gpt-6.2-sol` instead of `gpt-6.1-sol`.
 
 ## 2026-11-23 - The adviser reads only the review Skill that applies
 
-For a code review the adviser reads the Skill that applies. It was told to read every Skill folder named, and that instruction names Scoville UI for every code review.
+For a code review the adviser reads the Skill that applies. Before, it was told to read every Skill folder that was named, and that instruction named Scoville UI for every code review.
 
 The entry of 2026-11-21 was headed "Large questions reach the adviser in a Windows sandbox". Shown was only that the file is created there; the adviser in that sandbox still cannot read it. I corrected the heading.
 
-The size checker names the process ID when a capture was interrupted and its cleanup is unconfirmed, as it did after a timeout. The delivery reference now says what that ID is for: resolve the state of that process before a rerun.
+The size checker names the process ID when a capture was interrupted and its cleanup is unconfirmed, as it already did after a timeout. The delivery reference now says what that ID is for: resolve the state of that process before a rerun.
 
 ## 2026-11-21 - The file for a large question is created in a Windows sandbox
 
@@ -18,7 +22,7 @@ A question too large for the adviser's message is handed over as a file by the s
 
 ## 2026-11-21 - Presets use the 6.2 models
 
-The shipped `sol` preset names `gpt-6.2-sol` instead of `gpt-6.1-sol`, and the `astra` preset `gpt-6.2-astra` instead of `gpt-6-astra`, the ID my Codex session reported. Adviser choices saved in a project keep their values. The helper tests pass with the new defaults; I have not run them in Codex yet.
+The shipped `sol` preset names `gpt-6.2-sol` instead of `gpt-6.1-sol`. The `astra` preset names `gpt-6.2-astra`, the ID my Codex session reported, instead of `gpt-6-astra`. Adviser choices saved in a project keep their values. The helper tests pass with the new defaults; I have not run them in Codex yet.
 
 ## 2026-11-20 - Python is required
 

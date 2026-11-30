@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-11-30 - Clearer texts
+
+The writing rules and the README name GPT-6.1 Sol and later as a target. Some sentences in the README and the development notes are clearer.
+
 ## 2026-11-25 - The README no longer states a test result
 
 I took yesterday's sentence out again. The one test showed no difference with and without the Skill, which tells a reader nothing.

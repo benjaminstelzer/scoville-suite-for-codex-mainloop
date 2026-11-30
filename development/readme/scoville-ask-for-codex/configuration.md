@@ -5,7 +5,7 @@ Project choices go under `ask` in `.scoville/config.json` at the project root,
 and anything missing falls back to the defaults. Scoville Setup shows and saves
 them. What you name in a request applies to that call only.
 
-This example selects SOL and Fable by default and changes only SOL's effort:
+This example selects Sol and Fable by default and changes only SOL's effort:
 
 ```json
 {

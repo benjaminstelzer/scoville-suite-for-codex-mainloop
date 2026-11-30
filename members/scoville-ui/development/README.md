@@ -25,7 +25,6 @@ The [source](../scoville-ui/) and tests live in the suite. Install the built pac
   for consistent terminology and wording that supports translation.
 - [GOV.UK Design System: Buttons](https://design-system.service.gov.uk/components/button/)
   for labels that describe the action and its relevant effect.
-
 - [Microsoft navigation basics](https://learn.microsoft.com/en-us/windows/apps/design/basics/navigation-basics)
   for task-based navigation, orientation and avoiding unnecessary detours.
 - [Microsoft responsive design techniques](https://learn.microsoft.com/en-us/windows/apps/design/layout/responsive-design)
@@ -41,7 +40,7 @@ The [source](../scoville-ui/) and tests live in the suite. Install the built pac
 
 The vendor guidance shaped the general rules, but platform-specific layouts,
 measurements, control behavior and visual conventions aren't universal
-requirements. The working rules are in the Skill itself. These sources show
-where they come from, so routine UI changes don't need web research.
+requirements. The working rules are in the Skill itself, so routine UI changes
+don't need web research. These sources show where the rules come from.
 Rechecking the composition after elements change is how the Skill applies
 these principles.

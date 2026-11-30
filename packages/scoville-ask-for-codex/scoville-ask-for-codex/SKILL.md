@@ -1,6 +1,6 @@
 ---
 name: scoville-ask-for-codex
-description: Ask one or more configured advisers for independent advice or reviews from Codex, through fresh Codex subagents or Claude CLI. Use when the user requests an Ask consultation, a second opinion, or a review by specified advisers. Ordinary questions to the current assistant do not trigger a consultation.
+description: "Ask configured advisers for independent advice or reviews from Codex, through fresh Codex subagents or Claude CLI. Use when the user requests an Ask consultation, a second opinion or a review by named advisers."
 compatibility: "Codex desktop online, Python 3.11+ and filesystem access. Native advisers require collaboration agent tools. Claude advisers require authenticated Claude Code CLI; Opus 5.5 requires CLI 2.1.280+, Fable 5.2 requires 2.1.321+."
 ---
 
@@ -9,7 +9,8 @@ compatibility: "Codex desktop online, Python 3.11+ and filesystem access. Native
 Ask collects independent answers in the calling task. In a review, each
 adviser assesses the same evidence. In a consultation, you synthesize the
 independent answers. Advisers only inspect; they change nothing, run no tests
-and do not delegate. Later changes are the caller's.
+and do not delegate. Later changes are the caller's. An ordinary question to
+the current assistant starts no consultation.
 
 The helpers give advisers the shared writing rules and keep the user's literal
 question unchanged. For an adviser question or follow-up you compose, apply

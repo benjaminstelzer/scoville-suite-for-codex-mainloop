@@ -1,6 +1,6 @@
 # Scoville Workflow for Codex
 
-Mainloop takes a prepared Plan through implementation, independent review and
+Workflow takes a prepared Plan through implementation, independent review and
 corrections. Your current chat plans, codes and runs checks. Read-only Explorer
 and Reviewer subagents supply investigation and independent review.
 
@@ -32,8 +32,8 @@ flowchart TD
 - The chat you're in does the work. It plans, codes, runs the checks and
   commits, one Step at a time, exactly as the Plan states it.
 - Every Step that changed something gets a fresh, read-only Reviewer. When all
-  Steps are done, another fresh Reviewer checks the whole Work Item against
-  its Acceptance, unless the Work Item has a single Step, whose review then
+  Steps are done, another fresh Reviewer checks the whole Work Item against its
+  Acceptance. If the Work Item has a single Step, the review of that Step
   covers the Acceptance.
 - Questions, ideas and change requests that need investigation go to a
   read-only Explorer. The main chat answers you and updates the Plan. Neither Explorer
@@ -102,7 +102,7 @@ reports it and keeps its progress for the next run.
 
 ## Background
 
-[Operations](https://github.com/benjaminstelzer/scoville-suite-for-codex-mainloop/blob/main/packages/scoville-workflow-for-codex/scoville-workflow-for-codex/references/operations.md) has the full procedure. Sources: the
+The [operations reference](https://github.com/benjaminstelzer/scoville-suite-for-codex-mainloop/blob/main/packages/scoville-workflow-for-codex/scoville-workflow-for-codex/references/operations.md) has the full procedure. Sources: the
 [Agent Skills specification](https://agentskills.io/specification) and
 [OpenAI's coding-agent best practices](https://developers.openai.com/codex/learn/best-practices).
 

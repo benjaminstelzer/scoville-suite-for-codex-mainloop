@@ -146,7 +146,8 @@ class BuildTests(unittest.TestCase):
                         self.assertFalse(any(name.startswith(member['name'] + '/scripts/') for name in files))
                     elif member['name'] == 'scoville-clear-prose':
                         # A prose-only Skill packages its model lists and no runtime machinery.
-                        self.assertEqual({prefix + 'opus-5-5.md', prefix + 'fable-5-2.md', prefix + 'gpt-6-2-sol.md'},
+                        self.assertEqual({prefix + 'opus-5-5.md', prefix + 'fable-5-2.md', prefix + 'gpt-6-2-sol.md',
+                                          prefix + 'texts.md'},
                                          {name for name in files if name.startswith(prefix)})
                         self.assertEqual({}, member.get('helper_contracts', {}))
                         self.assertFalse(any(name.startswith(member['name'] + '/scripts/') for name in files))

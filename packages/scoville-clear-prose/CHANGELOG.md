@@ -1,20 +1,26 @@
 # Changelog
 
+## 2026-11-30 - A short core for answers, and a second file for texts
+
+The Skill now has two parts. The part that loads in every session is about a third shorter and is written for the model's own answers and reports: start with the result and the decision it needs from you, explain names and abbreviations from its work, write out "+" and "/" between words, and split a sentence that hangs detail after detail on its statement. The rules for texts and revisions moved to a second file, which the model reads only when you ask for a text. GPT-6.2 Astra is measured now too. The description fits into what Codex shows a model, so Astra loads the Skill on its own.
+
+In a blind check of advice conversations the counted constructions per 100 words fell from 0.40 to 0.13 for Claude Opus 5.5, from 0.53 to 0.22 for Claude Fable 5.2, from 0.17 to 0.09 for GPT-6.2 Sol and from 0.31 to 0.08 for GPT-6.2 Astra. The [development notes](development/README.md) have all tables.
+
 ## 2026-11-30 - Part of the Scoville Suite
 
 Clear Prose is now a Scoville Skill named `scoville-clear-prose`. It comes with both suites and is also available on its own. The call by name changes to `$scoville-clear-prose`.
 
 ## 2026-11-30 - Images, headings and length
 
-In a revision the Skill is now told to keep an image that carries your judgment and to clear up the wording next to it, and to leave a German compound with two possible readings open. In explanations and essays it also checks headings, and where a tool or a rule "decides" or "speaks" it says what the tool does or what the rule requires. It counts the finished text against the length you asked for, and it is told to add nothing that your notes or your text do not state. In a blind check with three runs the counted constructions per text fell from 2.3 to 1.0 for Claude Opus 5.5, from 2.6 to 0.6 for Claude Fable 5.2 and from 0.9 to 0.6 for GPT-6.2 Sol.
+In a revision the Skill is now told to keep an image that carries your judgment and to clear up the wording next to it, and to leave a German compound with two possible readings open. In explanations and essays it also checks headings, and where a tool or a rule "decides" or "speaks" it says what the tool does or what the rule requires. It counts the finished text against the length you asked for, and it is told to add nothing that your notes or your text do not state.
 
 ## 2026-11-30 - Stricter rules for revisions
 
-In a revision the Skill now tells the model to leave alone an image that the author chose, and its own examples no longer add a person, a cause or more certainty than the source has. It aims for the length the task asks for, where it used to shorten. Claude Opus 4.6 is treated like any other model. In a blind check with three runs, Claude Opus 5.5, Claude Fable 5.2 and GPT-6.2 Sol each returned the six control sentences unchanged in all three runs with the Skill, 18 of 18, against 15, 15 and 16 of 18 without it.
+In a revision the Skill now tells the model to leave alone an image that the author chose, and its own examples no longer add a person, a cause or more certainty than the source has. It aims for the length the task asks for, where it used to shorten. Claude Opus 4.6 is treated like any other model.
 
 ## 2026-11-29 - GPT-6 models and essays
 
-GPT-6 models now read their own short list of habits, and arguments and essays get an extra check of who acts in each sentence. In blind checks of essays on two topics, the flagged constructions per essay fell from 3.3 to 1.6 for Claude Opus 5.5, from 3.0 to 2.1 for Claude Fable 5.2 and from 1.2 to 0.8 for GPT-6.2 Sol.
+GPT-6 models now read their own short list of habits, and arguments and essays get an extra check of who acts in each sentence.
 
 ## 2026-11-28 - First version
 

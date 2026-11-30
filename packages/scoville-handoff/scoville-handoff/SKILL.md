@@ -1,6 +1,6 @@
 ---
 name: scoville-handoff
-description: Create a factual continuation prompt for an explicitly requested transfer to another agent or session, including Scoville Handoff or "handoff to a new session". Ordinary Plan maintenance belongs to Plan. Do not activate for ordinary summaries, shortening, low context, wrapping up, or ending a session.
+description: 'Create a factual continuation prompt for an explicitly requested transfer to another agent or session, such as "handoff to a new session". Not for summaries, shortening, low context, wrapping up or ending a session.'
 compatibility: "Agent Skills host that can read established task sources. Optional read-only Git inspection. No network or subagents. Codex suite only. Python 3.11+ and the bundled text-size checker are required for output capture, size checks and delivery as a file."
 ---
 
@@ -10,7 +10,8 @@ Create one copy-ready snapshot for an explicitly requested transfer of an
 actual task, including empty, completed or not-started work. Answer a question
 about Handoff or a hypothetical transfer; produce no handoff. If future reuse
 is requested but the transfer intent is unclear, ask one question before
-reading sources or producing a handoff.
+reading sources or producing a handoff. Ordinary Plan maintenance belongs to
+Plan.
 
 All Skills in this suite are installed and enabled together. Use the
 Skill that owns a concern without checking its availability, and load only the

@@ -1,7 +1,7 @@
 ## How to use
 
 ```text
-Use scoville-ask-for-codex to review this patch with SOL.
+Use scoville-ask-for-codex to review this patch with Sol.
 ```
 
 ```text

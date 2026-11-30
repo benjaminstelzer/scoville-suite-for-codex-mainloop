@@ -20,11 +20,11 @@ the user sweat.
 - It checks responsive layout, zoom, reading order, contrast, focus and
   keyboard or touch operation where they apply.
 - The evidence matches the claim: spacing needs a measurement, appearance a
-  viewed render and behavior an actual interaction. A sample doesn't establish
-  a whole-page pass.
+  viewed render and behavior an actual interaction. Checking a sample doesn't
+  show that the whole page passes.
 - Audits stay read-only, and a local change stays local.
 - On WordPress, for a surface the plugin doesn't own, such as a Block Editor
-  panel or a metabox, it recommends the host's own mechanism.
+  panel or a metabox, it recommends the mechanism that WordPress provides for that surface.
 - New and changed UI code gets the same review for simplicity and
   maintainability as other code.
 
@@ -63,14 +63,14 @@ with spacing, alignment and interaction showed why plausible code and a good
 screenshot are not enough. Usability still needs the people who will use the
 product.
 
-In reviews of 22 interface defects from my own projects, Claude Opus 5.5
-found 14 with UI and 7 to 9 without, `gpt-6.2-sol` 10 and 6 - measured with
-an earlier revision of the rules.
+In reviews of 22 interface defects from my own projects, Claude Opus 5.5 found
+12 with UI and 10 without, and `gpt-6.2-sol` found 9 with UI and 6 to 7
+without.
 
 The [full instructions](https://github.com/benjaminstelzer/scoville-suite-for-codex-mainloop/blob/main/packages/scoville-ui/scoville-ui/SKILL.md) are what the agent reads. The
 working rules are in the Skill itself, so routine UI changes don't need web
 research. The [development notes](https://github.com/benjaminstelzer/scoville-suite-for-codex-mainloop/blob/main/members/scoville-ui/development/README.md)
-list the design systems and guidelines they come from.
+list the design systems and guidelines these rules come from.
 
 ## License
 

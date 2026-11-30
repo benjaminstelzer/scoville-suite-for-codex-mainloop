@@ -1,16 +1,20 @@
 # Changelog
 
+## 2026-11-30 - Clearer texts
+
+Some sentences in the README and in recent entries are clearer. The writing rules name GPT-6.1 Sol and later as a target.
+
 ## 2026-11-23 - A shorter README
 
 I rewrote the README. It now says what the Skill does, how to call it, what it needs and where it stops, and leaves out how the suite is built. The Skill itself is unchanged. The requirements name `gpt-6.2-sol` instead of `gpt-6.1-sol`.
 
 ## 2026-11-23 - The size checker names the process after an interrupted capture
 
-The size checker names the process ID when a capture was interrupted and its cleanup is unconfirmed, as it did after a timeout. The delivery reference now says what that ID is for: resolve the state of that process before a rerun.
+The size checker names the process ID when a capture was interrupted and its cleanup is unconfirmed, as it already did after a timeout. The delivery reference now says what that ID is for: resolve the state of that process before a rerun.
 
 ## 2026-11-21 - The size checker works in a Windows sandbox
 
-The size checker gives a complete file its final name by rename on Windows. Codex's Windows sandbox refuses hard links in the project and in a temporary folder a helper creates, so saving a complete output as a file failed there. On Windows rename refuses an existing name, as the hard link does elsewhere. Checked inside that sandbox: the file is saved, and a second file under the same name is refused.
+The size checker gives a complete file its final name by rename on Windows. Codex's Windows sandbox refuses hard links in the project and in a temporary folder a helper creates, so saving a complete output as a file failed there. On Windows, a rename fails when the target name already exists, just as creating the hard link does elsewhere. I checked it inside that sandbox: the file is saved, and a second file under the same name is refused.
 
 ## 2026-11-20 - Python is required
 
@@ -18,7 +22,7 @@ The bundled text-size checker now always needs Python 3.11+. The manual no-Pytho
 
 ## 2026-11-20 - Clearer structure
 
-Creating a missing named file and the reason against a second rule file stand in the table rows they belong to.
+The rule for creating a named file that is missing, and the reason not to add a second rule file, stand in the table rows they belong to.
 
 ## 2026-11-19 - One wording per rule
 
