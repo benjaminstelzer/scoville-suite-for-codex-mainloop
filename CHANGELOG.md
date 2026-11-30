@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-11-30 - Clear Prose joins the suite
+
+Clear Prose is a new Skill in both suites. It tells Claude Opus 5.5, Claude Fable 5.2 and GPT-6 models to write German and English text that you follow on the first reading, and it is also available on its own as `scoville-clear-prose`.
+
 ## 2026-11-25 - Skillwriter README without the test result
 
 I took the test result out of the Skillwriter README again. Its one test showed no difference with and without the Skill, which tells a reader nothing.

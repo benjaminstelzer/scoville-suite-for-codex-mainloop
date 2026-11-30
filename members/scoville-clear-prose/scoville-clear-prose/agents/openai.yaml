@@ -1,0 +1,6 @@
+interface:
+  display_name: "Scoville Clear Prose"
+  short_description: "German and English text that reads on the first pass"
+  default_prompt: "Use $scoville-clear-prose to write or revise the text below so that a reader follows every sentence on the first reading, without changing its content or tone."
+policy:
+  allow_implicit_invocation: true

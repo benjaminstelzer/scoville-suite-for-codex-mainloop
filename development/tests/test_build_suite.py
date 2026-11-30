@@ -112,7 +112,7 @@ class BuildTests(unittest.TestCase):
 
 
     def test_suite_overview_links_each_member_readme(self):
-        for profile, expected_count in (('general', 6), ('codex', 9)):
+        for profile, expected_count in (('general', 7), ('codex', 10)):
             with self.subTest(profile=profile), tempfile.TemporaryDirectory() as temp:
                 destination = Path(temp)
                 config = builder.load(ROOT, profile, 'suite')
@@ -141,6 +141,12 @@ class BuildTests(unittest.TestCase):
                     if member['name'] == 'scoville-skillwriter':
                         # Authoring-only Skills need their design/evaluation sources, not runtime machinery.
                         self.assertEqual({prefix + 'instruction-design.md', prefix + 'sources-and-evaluation.md'},
+                                         {name for name in files if name.startswith(prefix)})
+                        self.assertEqual({}, member.get('helper_contracts', {}))
+                        self.assertFalse(any(name.startswith(member['name'] + '/scripts/') for name in files))
+                    elif member['name'] == 'scoville-clear-prose':
+                        # A prose-only Skill packages its model lists and no runtime machinery.
+                        self.assertEqual({prefix + 'opus-5-5.md', prefix + 'fable-5-2.md', prefix + 'gpt-6-2-sol.md'},
                                          {name for name in files if name.startswith(prefix)})
                         self.assertEqual({}, member.get('helper_contracts', {}))
                         self.assertFalse(any(name.startswith(member['name'] + '/scripts/') for name in files))

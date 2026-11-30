@@ -1194,6 +1194,82 @@
       },
       "helper_contracts": {},
       "distribution": "suite"
+    },
+    {
+      "name": "scoville-clear-prose",
+      "development": {
+        "source": "members/scoville-clear-prose",
+        "tests": "development/tests/test_build_suite.py",
+        "notes": "members/scoville-clear-prose/development/README.md"
+      },
+      "repository": "benjaminstelzer/scoville-suite-for-codex-mainloop",
+      "visibility": "public",
+      "public_distribution": true,
+      "readme": [
+        "development/readme/scoville-clear-prose/description.md",
+        "development/readme/scoville-clear-prose/mechanism.md",
+        "development/readme/scoville-clear-prose/costs.md",
+        "development/readme/scoville-clear-prose/usage.md",
+        "development/readme/scoville-clear-prose/install.md",
+        "shared:scoville-install.md",
+        "development/readme/scoville-clear-prose/limitations.md",
+        "development/readme/scoville-clear-prose/background.md",
+        {
+          "source": "shared:member-development-inline.md",
+          "audience": "suite"
+        },
+        "shared:license.md"
+      ],
+      "files": [
+        {
+          "source": "members/scoville-clear-prose/.gitattributes",
+          "target": ".gitattributes"
+        },
+        {
+          "source": "members/scoville-clear-prose/CHANGELOG.md",
+          "target": "CHANGELOG.md"
+        },
+        {
+          "source": "members/scoville-clear-prose/LICENSE",
+          "target": "LICENSE"
+        },
+        {
+          "source": "members/scoville-clear-prose/scoville-clear-prose/LICENSE",
+          "target": "scoville-clear-prose/LICENSE"
+        },
+        {
+          "source": "members/scoville-clear-prose/scoville-clear-prose/SKILL.md",
+          "target": "scoville-clear-prose/SKILL.md"
+        },
+        {
+          "source": "members/scoville-clear-prose/scoville-clear-prose/agents/openai.yaml",
+          "target": "scoville-clear-prose/agents/openai.yaml"
+        },
+        {
+          "source": "members/scoville-clear-prose/scoville-clear-prose/references/opus-5-5.md",
+          "target": "scoville-clear-prose/references/opus-5-5.md"
+        },
+        {
+          "source": "members/scoville-clear-prose/scoville-clear-prose/references/fable-5-2.md",
+          "target": "scoville-clear-prose/references/fable-5-2.md"
+        },
+        {
+          "source": "members/scoville-clear-prose/scoville-clear-prose/references/gpt-6-2-sol.md",
+          "target": "scoville-clear-prose/references/gpt-6-2-sol.md"
+        }
+      ],
+      "family": {
+        "owner": "German and English prose that a reader follows on the first reading.",
+        "order": 14,
+        "neighbors": []
+      },
+      "variables": {
+        "skill_name": "scoville-clear-prose",
+        "codex_skills_guide": "https://learn.chatgpt.com/docs/build-skills",
+        "contract_url": "https://github.com/benjaminstelzer/scoville-suite-for-codex-mainloop/blob/main/packages/scoville-clear-prose/scoville-clear-prose/SKILL.md"
+      },
+      "helper_contracts": {},
+      "distribution": "suite"
     }
   ],
   "readme": [

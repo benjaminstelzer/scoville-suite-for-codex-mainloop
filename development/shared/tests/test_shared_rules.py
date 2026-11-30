@@ -69,6 +69,10 @@ class SharedRulesTests(unittest.TestCase):
                 with self.subTest(profile=profile, layout=layout, member=member['name']):
                     files = builder.payload(ROOT, member, config)
                     path = member['name'] + '/references/instruction-design.md'
+                    if member['name'] == 'scoville-clear-prose':
+                        # Writes prose for people, not instructions for models.
+                        self.assertNotIn(path, files)
+                        continue
                     self.assertEqual(source, files[path])
                     self.assertTrue(any(b'instruction-design.md' in data
                                         for name, data in files.items()

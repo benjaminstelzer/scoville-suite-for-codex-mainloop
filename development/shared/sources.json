@@ -37,7 +37,7 @@
   "tests/test_build_acceptance.py": "7bcc61eb8ab09b4894316660fce47ed32fbb2f98d1fb292e1bffa2f699335b0e",
   "tests/test_capture_git_ignore.py": "fb0b4e18af07e0ea8b755752fe4e8ee8b300e06b62acc314a964629682a76a8e",
   "tests/test_description_contract.py": "efd4a6b84142ec34653d057d280cc62e8866712f86f9ddbd1a8e0b190b18df5b",
-  "tests/test_distribution_profiles.py": "527644f082c5aa120ce57b704396ddbc1d8b21c95fc119db527e49b7ddca41c3",
+  "tests/test_distribution_profiles.py": "404086031c1fcd39b3d80f849ab4abdea09b8bbfc6ae3b31cc0ab7007a9418c0",
   "tests/test_family_fragments.py": "325323eb7b83ed802e5420f56209b8556909e0bf81838612222a6dae107d6896",
   "tests/test_lifecycle_builds.py": "45a97d2a8e13cd91b6e255de2953f522775b4ad4edf1d27257a342fb097a0c1c",
   "tests/test_package_bytes.py": "03e394ee6274c824728deba2743bb2b857a29495926331b6e96cbf87dca02c0e",
@@ -50,7 +50,7 @@
   "tests/test_release_suite.py": "33a75235f61927570608461423204657e63f668ae7acfbb9b622588d890c352f",
   "tests/test_runtime_ci.py": "0e610ae99aafd39bd7ad177e383a36661a48656f7a519e12e3410f8ee9a66b24",
   "tests/test_scoville_config.py": "cd8afe73aaa9c695e12f225120e2f25673e751ce2ff7011c6a5e178ae73ede70",
-  "tests/test_shared_rules.py": "cf05b65f8e9e20fe7cb02419940cc930ed0c691d00b30c27816df966ec0b8ba7",
+  "tests/test_shared_rules.py": "9ea0b48ecde6cef31154fde1ff94c0bb9618af54643489b1a2bb0eaa9dcf97df",
   "tests/test_suite_export.py": "5617b60ab676a23d81d45c277a8c6550249b63f4019a6092ee44aaf73236de5b",
   "tests/test_verify_package_set.py": "94b248d059540154d4189ffce4a47760b215039198eb9e88290fa677b1177d17"
 }

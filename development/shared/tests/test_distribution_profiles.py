@@ -34,7 +34,8 @@ class DistributionProfilesTests(unittest.TestCase):
 
     def test_membership_invocations_and_repeatability(self):
         general_members = {'scoville-code', 'scoville-handoff', 'scoville-plan',
-                           'scoville-ui', 'scoville-project-context-cleanup', 'scoville-skillwriter'}
+                           'scoville-ui', 'scoville-project-context-cleanup', 'scoville-skillwriter',
+                           'scoville-clear-prose'}
         codex_members = general_members | {'scoville-workflow-for-codex',
                                           'scoville-ask-for-codex', 'scoville-setup'}
         cases = [('general', 'standalone', general_members), ('general', 'suite', general_members),
