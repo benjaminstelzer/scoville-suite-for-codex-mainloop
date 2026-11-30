@@ -12,21 +12,21 @@ I rewrote the README. It now says what the Skill does, how to call it, what it n
 
 For a code review the adviser reads the Skill that applies. Before, it was told to read every Skill folder that was named, and that instruction named Scoville UI for every code review.
 
-The entry of 2026-11-21 was headed "Large questions reach the adviser in a Windows sandbox". Shown was only that the file is created there; the adviser in that sandbox still cannot read it. I corrected the heading.
+The entry of 2026-11-21 was headed "Large questions reach the adviser in a Windows sandbox". Shown was only that the file is created there. The adviser in that sandbox still cannot read it. I corrected the heading.
 
 The size checker names the process ID when a capture was interrupted and its cleanup is unconfirmed, as it already did after a timeout. The delivery reference now says what that ID is for: resolve the state of that process before a rerun.
 
 ## 2026-11-21 - The file for a large question is created in a Windows sandbox
 
-A question too large for the adviser's message is handed over as a file by the size checker. In Codex's Windows sandbox that failed, because hard links are refused in the temporary folder the helper creates, and the session shortened the question instead. The checker now gives the file its final name by rename on Windows, where rename refuses an existing name as the hard link does elsewhere. Checked inside that sandbox with the checker itself; I have not repeated an Ask review with a large question.
+A question too large for the adviser's message is handed over as a file by the size checker. In Codex's Windows sandbox that failed, because hard links are refused in the temporary folder the helper creates, and the session shortened the question instead. The checker now gives the file its final name by rename on Windows, where rename refuses an existing name as the hard link does elsewhere. Checked inside that sandbox with the checker itself. I have not repeated an Ask review with a large question.
 
 ## 2026-11-21 - Presets use the 6.2 models
 
-The shipped `sol` preset names `gpt-6.2-sol` instead of `gpt-6.1-sol`. The `astra` preset names `gpt-6.2-astra`, the ID my Codex session reported, instead of `gpt-6-astra`. Adviser choices saved in a project keep their values. The helper tests pass with the new defaults; I have not run them in Codex yet.
+The shipped `sol` preset names `gpt-6.2-sol` instead of `gpt-6.1-sol`. The `astra` preset names `gpt-6.2-astra`, the ID my Codex session reported, instead of `gpt-6-astra`. Adviser choices saved in a project keep their values. The helper tests pass with the new defaults. I have not run them in Codex yet.
 
 ## 2026-11-20 - Python is required
 
-The runtime helper rule now has the same wording as in every Skill of the suite: helpers need Python 3.11+, and without it, or after a helper error, the affected operation stops and reports the cause. Behavior does not change here; the general edition dropped its manual no-Python routes, so one wording now serves both editions.
+The runtime helper rule now has the same wording as in every Skill of the suite: helpers need Python 3.11+, and without it, or after a helper error, the affected operation stops and reports the cause. Behavior does not change here. The general edition dropped its manual no-Python routes, so one wording now serves both editions.
 
 ## 2026-11-20 - Reviews use the installed Skills
 

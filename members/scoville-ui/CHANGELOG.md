@@ -16,7 +16,7 @@ I rewrote the README. It now says what the Skill does, how to call it, what it n
 
 The WordPress table listed a group of controls without `<fieldset>` and `<legend>` as a defect, although the accessibility base also accepts a group component that carries the group's name. A requested check of translation loading now asserts one translated string from each source the page ships, PHP and each registered script handle. Before, it required a React string even on a page without script.
 
-The rule against safeguards for a use nobody described no longer lists three such uses: a second writer at the same moment, a second open window, another process on the same data. They came from the runs that measured the rule, where sessions had assumed such uses unasked; the tasks did not name them. The rule still says that such a use is a question for the user, named in the report, and neither a mechanism to build nor a defect to report. Its effect was measured with the list and not again without it.
+The rule against safeguards for a use nobody described no longer lists three such uses: a second writer at the same moment, a second open window, another process on the same data. They came from the runs that measured the rule, where sessions had assumed such uses unasked. The tasks did not name them. The rule still says that such a use is a question for the user, named in the report, and neither a mechanism to build nor a defect to report. Its effect was measured with the list and not again without it.
 
 The size checker names the process ID when a capture was interrupted and its cleanup is unconfirmed, as it already did after a timeout. The delivery reference now says what that ID is for: resolve the state of that process before a rerun.
 
@@ -28,13 +28,13 @@ Naming an edit to an existing check or test, with its reason, is now a sentence 
 
 The size checker gives a complete file its final name by rename on Windows. Codex's Windows sandbox refuses hard links in the project and in a temporary folder a helper creates, so saving a complete output as a file failed there. On Windows, a rename fails when the target name already exists, just as creating the hard link does elsewhere. I checked it inside that sandbox: the file is saved, and a second file under the same name is refused.
 
-## 2026-11-21 - Fewer unrequested demands in reviews; existing files and checks stay intact
+## 2026-11-21 - Fewer unrequested demands in reviews, existing files and checks stay intact
 
 I measured the Skill on real review and implementation cases from two of my projects, in workspaces without project rules or documentation. In reviews both models found about three more of 22 known defects with it. One model also asked for about twice as many additions nobody had requested, and the cause was the Skill: references phrased points as duties to add hints, states, confirmations and controls, and the rule for additions accepted a mention in a reference as the need for an addition.
 
 - The points in the references now say what must not fail. Removed: the reason beside a disabled action, showing back and cancel paths, saying what must come first before an action, putting rare detail behind a disclosure, the error summary. Confirmation is asked only before an effect the user cannot undo. An error about one field stands at that field. A second trigger of a running action does not repeat its effect.
 - An addition needs the request, a project rule, the product record, or a rule of this Skill that would otherwise be broken by an element that the change adds or alters. A review that asks for something the change does not contain needs the same. "Optional suggestions" are no longer a report category.
-- New in the part that is always loaded: Every byte outside what the complete result needs stays as it was, line endings and encoding included. To look at or test the state before a change, the agent uses a copy, such as the project copied with the change reversed or the output of `git show` saved in a temporary folder, and does not stash, reset, check out or restore files in the working tree. A project check or test that passed before the change still passes after it; it is changed or removed only where the request changes or removes the guarantee it tests, or to keep testing that guarantee another way, and the report names the edit and its reason. In my tests one model converted whole files from LF to CRLF, through `git stash` under `core.autocrlf=true` and through scripts that rewrote files, and `git diff` hid it. Another replaced an assertion of a project check to fit its own change without reporting it.
+- New in the part that is always loaded: Every byte outside what the complete result needs stays as it was, line endings and encoding included. To look at or test the state before a change, the agent uses a copy, such as the project copied with the change reversed or the output of `git show` saved in a temporary folder, and does not stash, reset, check out or restore files in the working tree. A project check or test that passed before the change still passes after it. It is changed or removed only where the request changes or removes the guarantee it tests, or to keep testing that guarantee another way, and the report names the edit and its reason. In my tests one model converted whole files from LF to CRLF, through `git stash` under `core.autocrlf=true` and through scripts that rewrote files, and `git diff` hid it. Another replaced an assertion of a project check to fit its own change without reporting it.
 - A new component is written in the layer that holds the project's own components of that kind. A rule I give for one place or case applies there, and elsewhere only where the same reason holds. Where a change alters what is shown in a state or place that I did not name, the report says what that state or place shows now and asks.
 - Accessibility base: where a label gets its meaning only from the question of its group, that question is the group's name. Grouping inputs in general belongs to WCAG AA. The label row of the WordPress adapter no longer covers hidden inputs and buttons.
 
@@ -52,24 +52,24 @@ After several rounds of changes the Skill had become hard to read as a whole. Th
 - "Implementation" is split into three sections named for when they apply: before changing an existing element, the states of what you add, and using what exists, with custom styling under its own heading. "Integrity floor" is gone, and what it added now stands in these sections.
 - How to read a supplied mockup or an ambiguous word for position stands with mode and scope. The two routes for source reviews are one.
 - Spacing has five steps instead of six, and the rule for literal values stands once, together with keeping the authored unit, which is now always loaded.
-- One report format for all findings and audits: place, rule, observation, effect, simplest correction; confirmed apart from suspected; ordered by impact.
+- One report format for all findings and audits: place, rule, observation, effect, simplest correction. Confirmed apart from suspected. Ordered by impact.
 - Quality and Layout are one reference, "Interface structure and layout". Every reference opens by saying what it holds and when it is read.
-- WordPress: bundled experimental components at the 7.0 pin stand in one file, each code example stands once, and the structured classification output is removed; I never asked for it.
-- Terms are used with one meaning: audit is the mode, a read of source is a review, looking at the running interface is a rendered check; the accessibility rules use the terms frontend and backend.
+- WordPress: bundled experimental components at the 7.0 pin stand in one file, each code example stands once, and the structured classification output is removed. I never asked for it.
+- Terms are used with one meaning: audit is the mode, a read of source is a review, looking at the running interface is a rendered check. The accessibility rules use the terms frontend and backend.
 
 Not tested with models yet.
 
-## 2026-11-20 - Accessibility is set per frontend and backend; translation readiness in every WordPress plugin
+## 2026-11-20 - Accessibility is set per frontend and backend, translation readiness in every WordPress plugin
 
 - Not every project needs all of WCAG AA, so the Skill no longer assumes it. A small base holds everywhere: every control works with the keyboard and shows its focus, is the element that carries its meaning, and has a label or a name. Beyond that there is one level, WCAG AA in full. That is version 2.1, which the laws cite, unless the project chooses 2.2. The project's rule file sets this level for frontend and backend separately: the frontend can be bound to it by law while the backend keeps the base. The Skill asks once and records the answer as one line. A review or a run without a user to ask works to the base and says that no level is recorded.
 - What WCAG AA adds stands in one new reference. It is read whenever the frontend or backend being worked on is at that level, by whoever writes and whoever reviews, so both work to the same level. Where the base holds, nothing beyond it is built or reported as missing.
 - Translation readiness is required for every WordPress plugin and theme, in wp-admin and elsewhere: every string a user sees or assistive technology reads goes through a translation function with the plugin's or theme's text domain. Translation files are still produced only on request.
-- The addition to the rule for additions ("or that a reference describes it") is removed again; it contradicted the same sentence and showed no effect. Not tested with models yet.
+- The addition to the rule for additions ("or that a reference describes it") is removed again. It contradicted the same sentence and showed no effect. Not tested with models yet.
 
 ## 2026-11-20 - Clearer structure
 
 - The accessible-name rule stands once, in the wording reference: the visible text is in the name, at its start where possible. That reference also loads when a control's accessible name changes.
-- The rule for literal values and the paragraph on computed sizes sit after the spacing steps they refer to; the section is now called "Spacing, size, alignment and literal values". "Implementation and acceptance" is now "Implementation". The WordPress fallback sentence moved to the WordPress spacing reference. Headings that held a single line are folded into their neighbors. Not tested with models yet.
+- The rule for literal values and the paragraph on computed sizes sit after the spacing steps they refer to. The section is now called "Spacing, size, alignment and literal values". "Implementation and acceptance" is now "Implementation". The WordPress fallback sentence moved to the WordPress spacing reference. Headings that held a single line are folded into their neighbors. Not tested with models yet.
 
 ## 2026-11-19 - Only what the task needs
 

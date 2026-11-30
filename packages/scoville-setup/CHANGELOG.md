@@ -2,7 +2,7 @@
 
 ## 2026-11-30 - Clearer texts
 
-Some sentences in the README and in recent entries are clearer. The writing rules name GPT-6.1 Sol and later as a target.
+Some sentences in the README and in recent entries are clearer. The writing rules name GPT-6.1 Sol and later as a target. The description is a little shorter, so that it stays within what Codex shows a model.
 
 ## 2026-11-23 - A shorter README
 
@@ -20,11 +20,11 @@ The size checker gives a complete file its final name by rename on Windows. Code
 
 ## 2026-11-21 - Defaults follow gpt-6.2
 
-Setup shows the new shipped defaults of Workflow and Ask: `gpt-6.2-sol` for the Workflow pairs and the `sol` preset, `gpt-6.2-astra` for the `astra` preset. When it converts old Workflow settings, a route without its own model gets `gpt-6.2-sol` instead of `gpt-6.1-sol`; models written in the old settings are kept.
+Setup shows the new shipped defaults of Workflow and Ask: `gpt-6.2-sol` for the Workflow pairs and the `sol` preset, `gpt-6.2-astra` for the `astra` preset. When it converts old Workflow settings, a route without its own model gets `gpt-6.2-sol` instead of `gpt-6.1-sol`. Models written in the old settings are kept.
 
 ## 2026-11-20 - Python is required
 
-The runtime helper rule now has the same wording as in every Skill of the suite: helpers need Python 3.11+, and without it, or after a helper error, the affected operation stops and reports the cause. Behavior does not change here; the general edition dropped its manual no-Python routes, so one wording now serves both editions.
+The runtime helper rule now has the same wording as in every Skill of the suite: helpers need Python 3.11+, and without it, or after a helper error, the affected operation stops and reports the cause. Behavior does not change here. The general edition dropped its manual no-Python routes, so one wording now serves both editions.
 
 ## 2026-11-20 - Clearer structure
 

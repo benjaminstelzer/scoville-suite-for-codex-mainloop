@@ -10,23 +10,23 @@ I rewrote the README. It now says what the Skill does, how to call it, what it n
 
 ## 2026-11-23 - A test independent of the machine's temporary folder
 
-One test assertion required that the machine's temporary folder is not a private sandbox folder, so the test fails where it runs inside such a folder, as in Codex's Windows sandbox. I removed it; the detection stays tested with fixed paths, and the shipped helpers behave as before.
+One test assertion required that the machine's temporary folder is not a private sandbox folder, so the test fails where it runs inside such a folder, as in Codex's Windows sandbox. I removed it. The detection stays tested with fixed paths, and the shipped helpers behave as before.
 
 The size checker names the process ID when a capture was interrupted and its cleanup is unconfirmed, as it already did after a timeout. The delivery reference now says what that ID is for: resolve the state of that process before a rerun.
 
 ## 2026-11-21 - Reviewers can read their assignment in a Windows sandbox
 
-In Codex's Windows sandbox, an agent that the main thread starts cannot read the main session's temporary folder, so the first Reviewer of a run returned `blocked` and the main thread copied the assignment by hand. Where the temporary folder is such a private one, the helper now writes the assignment into the project's ignored `.scoville/temp`. A run that finished a whole Plan in that sandbox then started ten Reviewers, each with its unchanged assignment, and none was blocked. For every other temporary folder nothing changes; the helper recognizes the private one by its path. The assignment files stay in `.scoville/temp` after the run.
+In Codex's Windows sandbox, an agent that the main thread starts cannot read the main session's temporary folder, so the first Reviewer of a run returned `blocked` and the main thread copied the assignment by hand. Where the temporary folder is such a private one, the helper now writes the assignment into the project's ignored `.scoville/temp`. A run that finished a whole Plan in that sandbox then started ten Reviewers, each with its unchanged assignment, and none was blocked. For every other temporary folder nothing changes. The helper recognizes the private one by its path. The assignment files stay in `.scoville/temp` after the run.
 
 ## 2026-11-21 - Reviewer assignments can be written in a Windows sandbox
 
-The file with a Reviewer's assignment gets its final name by rename on Windows. In Codex's Windows sandbox the helper could not write that file into the project, because hard links are refused there, and a Reviewer could not read the one in the main session's own temporary folder; the main thread then copied the file by hand. Checked inside that sandbox: the helper writes the file into the project and refuses to replace one. I have not repeated a whole Workflow run with the change.
+The file with a Reviewer's assignment gets its final name by rename on Windows. In Codex's Windows sandbox the helper could not write that file into the project, because hard links are refused there, and a Reviewer could not read the one in the main session's own temporary folder. The main thread then copied the file by hand. Checked inside that sandbox: the helper writes the file into the project and refuses to replace one. I have not repeated a whole Workflow run with the change.
 
 The size checker gives a complete file its final name by rename on Windows. Codex's Windows sandbox refuses hard links in the project and in a temporary folder a helper creates, so saving a complete output as a file failed there. On Windows, a rename fails when the target name already exists, just as creating the hard link does elsewhere. I checked it inside that sandbox: the file is saved, and a second file under the same name is refused.
 
 ## 2026-11-21 - Default pairs use gpt-6.2-sol
 
-The bundled main, review and explore pairs name `gpt-6.2-sol` instead of `gpt-6.1-sol`. In a test run in Codex, Workflow started its Reviewers on the older model because the project had saved only its main pair. Pairs saved in a project keep their values. The helper tests pass with the new defaults; I have not run them in Codex yet.
+The bundled main, review and explore pairs name `gpt-6.2-sol` instead of `gpt-6.1-sol`. In a test run in Codex, Workflow started its Reviewers on the older model because the project had saved only its main pair. Pairs saved in a project keep their values. The helper tests pass with the new defaults. I have not run them in Codex yet.
 
 ## 2026-11-20 - Lean Plan
 
@@ -34,7 +34,7 @@ The operations reference no longer points to Plan's rules for Work Items without
 
 ## 2026-11-20 - Python is required
 
-The runtime helper rule now has the same wording as in every Skill of the suite: helpers need Python 3.11+, and without it, or after a helper error, the affected operation stops and reports the cause. Behavior does not change here; the general edition dropped its manual no-Python routes, so one wording now serves both editions.
+The runtime helper rule now has the same wording as in every Skill of the suite: helpers need Python 3.11+, and without it, or after a helper error, the affected operation stops and reports the cause. Behavior does not change here. The general edition dropped its manual no-Python routes, so one wording now serves both editions.
 
 ## 2026-11-19 - One wording per rule
 
