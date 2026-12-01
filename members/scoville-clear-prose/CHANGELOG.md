@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-01 - Images get a rule of their own
+
+A thing that acts like a person ("the parser chokes") and an image in place of a plain statement ("this point earns its keep") are now two rules instead of one. The rule for images follows Anthropic's note on mannered prose: where a plain phrase says the same, use it, because the reader otherwise has to translate the image back and the image brings meaning nobody chose. Before it answers, the model now reads its text once more for both.
+
+In essays and advice conversations with Claude Opus 5.5, GPT-6.2 Sol and GPT-6.2 Astra, the judges counted fewer images in four of six cases and about as many constructions in all as before.
+
 ## 2026-11-30 - A short core for answers, and a second file for texts
 
 The Skill now has two parts. The part that loads in every session is about a third shorter and is written for the model's own answers and reports: start with the result and the decision it needs from you, explain names and abbreviations from its work, write out "+" and "/" between words, and split a sentence that hangs detail after detail on its statement. The rules for texts and revisions moved to a second file, which the model reads only when you ask for a text. GPT-6.2 Astra is measured now too. The description fits into what Codex shows a model, so Astra loads the Skill on its own.

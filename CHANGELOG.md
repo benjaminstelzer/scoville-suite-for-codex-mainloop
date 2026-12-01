@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-01 - Clear Prose: images get a rule of their own
+
+Clear Prose treats an image in place of a plain statement apart from a thing that acts like a person, following Anthropic's note on mannered prose, and the model reads its text once more for both before it answers.
+
 ## 2026-11-30 - Each fact once in three READMEs
 
 The READMEs of Ask, UI and Workflow each repeated a fact from the introduction further down. Each now states it once.
