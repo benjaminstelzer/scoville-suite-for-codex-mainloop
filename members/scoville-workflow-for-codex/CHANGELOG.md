@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-01 - README checked against Clear Prose
+
+The flowchart describes what Workflow does, and it shows the closing review only for a Work Item with more than one Step. The README and its development notes were checked against the rules of Scoville Clear Prose, and the sentences that made a reader go back were rewritten.
+
 ## 2026-11-30 - Each fact once in the README
 
 The README said twice where Workflow comes from and how the reviews run. It now says it once, where you look for it.

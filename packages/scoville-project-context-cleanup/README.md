@@ -6,7 +6,7 @@ them. This Skill adds or revises the rules you request in
 context in `PROJECT_INDEX.md`, keeping useful information where the next agent
 will find it.
 
-It preserves meaning, scope and safeguards. Suitable text stays as it is.
+Suitable text stays as it is.
 
 Scoville measures chili heat. Context Cleanup removes the dilution, not the
 ingredients that made the rules useful.
@@ -15,7 +15,7 @@ ingredients that made the rules useful.
 
 - It finds the right file, reads the rules that already apply and checks for
   duplicates and conflicts before it writes.
-- Changes stay within the project-context files you named.
+- When you name project-context files, changes stay within them.
 - Scope, conditions, permissions, safeguards and the reasons that matter
   survive the edit. A condition or exception stays with its rule.
 - Where a choice would change the meaning, it asks.
@@ -27,24 +27,22 @@ Add this to the project rules: edit schemas/ and regenerate docs/generated/.
 ```
 
 You can also name `AGENTS.md` or `PROJECT_INDEX.md` directly, or
-name the Skill in your request. At a clear project root it creates a
-missing `AGENTS.md`. A missing
-`PROJECT_INDEX.md` is Plan's to create. Mentioning a file or editing a README
+name the Skill in your request. For a clear project-wide request at a known
+project root, it creates a missing `AGENTS.md`. A missing
+`PROJECT_INDEX.md` is Scoville Plan's to create. Mentioning a file or editing a README
 doesn't start a cleanup.
 
 ## Install
 
-Context Cleanup comes with the suite and has no repository of its own. Install
-the suite for your host from [its packages](https://github.com/benjaminstelzer/scoville-suite-for-codex-mainloop/tree/main/packages).
-It needs Python 3.11+ for its bundled helper.
+Context Cleanup needs Python 3.11+ for its bundled helper. It comes with the suite and has no repository of its own. Install the suite for your host from [its packages](https://github.com/benjaminstelzer/scoville-suite-for-codex-mainloop/tree/main/packages).
 
 Use `gpt-6.2-sol` at medium reasoning effort or higher. Below that, steps get
 skipped more often.
 
 ## Background
 
-Edits to project rules kept losing exceptions, and links didn't carry the full
-rule. Brevity only helps when the meaning survives. The
+Edits to project rules kept losing exceptions, and links that replaced a rule's
+text didn't carry the full rule. Brevity only helps when the meaning survives. The
 [full instructions](https://github.com/benjaminstelzer/scoville-suite-for-codex-mainloop/blob/main/packages/scoville-project-context-cleanup/scoville-project-context-cleanup/SKILL.md) are what the agent reads.
 
 Sources: [OpenAI's Skills and AGENTS.md guidance](https://developers.openai.com/blog/rethinking-skills-and-prompts-for-gpt-6-astra),

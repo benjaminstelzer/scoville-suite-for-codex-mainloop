@@ -4,10 +4,10 @@
   function that does the job, the module it belongs in and the way the project
   builds that kind of thing. It doesn't add a second implementation beside
   the one that works.
-- It starts from the simplest approach that solves the request. A safeguard,
-  an abstraction or a test needs a real case in this application - a local
+- It starts from the simplest approach that solves the request. A safeguard, an
+  abstraction or a test needs a situation in this application that calls for it - a local
   script is not hardened like a payment service.
-- It names the test that proves the request and reports it by name. A bug is
+- It picks the test that proves the requested behavior and reports that test by name. A bug is
   confirmed before it is fixed and then covered by a passing test. Behavior
   whose failure would charge a wrong amount, grant access, lose data or open
   a security hole also gets a test that is seen failing first. "All tests

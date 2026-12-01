@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-01 - README checked against Clear Prose
+
+How it works says what the Skill itself does, and the Codex edition names only the Codex requirement. The README and its development notes were checked against the rules of Scoville Clear Prose, and the sentences that made a reader go back were rewritten.
+
 ## 2026-11-30 - Clearer texts
 
 The writing rules and the README name GPT-6.1 Sol and later as a target. Some sentences in the README and the development notes are clearer.

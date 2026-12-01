@@ -1,7 +1,9 @@
 ## Configuration
 
-You can edit the bundled [conventions](scoville-code/references/project-conventions.md),
-but the next update may overwrite them. To keep your own:
+In a brand-new project, Code falls back on its bundled [project conventions](scoville-code/references/project-conventions.md)
+for anything your instructions leave open. Existing projects keep their
+organization. You can edit these conventions, but the next update may
+overwrite them. To keep your own:
 
 1. Create a Markdown file outside the Skill installation.
 2. Reference it from your global or project

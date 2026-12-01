@@ -175,7 +175,7 @@ without the authoring workspace. Export never grants publication authority.
 
 `--layout standalone` builds independent general Skills with family guidance.
 `--layout suite` builds every selected-profile member inside its suite's own
-`packages/` tree. Codex defaults to suite layout. `standalone_profiles: ["codex"]` permits the Ask standalone projection; other Codex members remain suite-only. `catalog_profiles` lists editions whose README advertises an excluded member without bundling its sources. `availability` supplies its host label; `suite.catalog` renders that installation catalog. A suite build rejects member subsets and
+`packages/` tree. Codex defaults to suite layout. `standalone_profiles: ["codex"]` permits the Ask standalone projection; other Codex members remain suite-only. `catalog_profiles` lists editions whose README advertises an excluded member without bundling its sources. `availability` supplies the sentences that describe the Skill and its host in that catalog; `suite.catalog` renders that installation catalog. A suite build rejects member subsets and
 unapproved public members; it never silently produces a partial suite.
 Exports always retain `layout: suite` and rebuild only that edition/layout.
 

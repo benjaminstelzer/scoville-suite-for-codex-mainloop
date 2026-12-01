@@ -10,4 +10,4 @@ The [source](../scoville-plan/) and tests live in the suite. Install the built p
 
 From this member directory, run `python -B -m unittest discover -s development/tests`.
 
-The independent [Plan Viewer](https://github.com/benjaminstelzer/scoville-plan-viewer) owns application development, native builds and downloads. For changes to Step progress in `select_context.py`, run the Viewer's `scripts/check_plan_compatibility.py` against the changed Plan package and the `development/tests/fixtures/valid-profile` fixture.
+The independent [Plan Viewer](https://github.com/benjaminstelzer/scoville-plan-viewer) owns application development, native builds and downloads. For changes to the Step progress code in `select_context.py`, run the Viewer's `scripts/check_plan_compatibility.py` against the changed Plan package and the `development/tests/fixtures/valid-profile` fixture.

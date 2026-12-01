@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-01 - README checked against Clear Prose
+
+"Local change" now says what it means: a style exception for one component. Focus is named once. The README and its development notes were checked against the rules of Scoville Clear Prose, and the sentences that made a reader go back were rewritten.
+
 ## 2026-11-30 - Each fact once in the README
 
 The README said twice how the checks match the claim. It now says it once, where you look for it.

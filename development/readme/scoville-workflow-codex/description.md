@@ -1,8 +1,7 @@
 # Scoville Workflow for Codex
 
 Workflow takes a prepared Plan through implementation, independent review and
-corrections. Your current chat plans, codes and runs checks. Read-only Explorer
-and Reviewer subagents supply investigation and independent review.
+corrections.
 
 Scoville measures chili heat. Workflow keeps one cook at the stove and has
 someone else taste before anything is served. Earlier versions had more cooks.

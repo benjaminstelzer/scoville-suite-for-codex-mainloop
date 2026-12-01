@@ -1,7 +1,7 @@
 ## How it works
 
-- It starts when you ask for a handoff. A summary, a full context window or
-  the end of a session isn't a request.
+- It starts when you ask for a handoff. Asking for a summary doesn't start it,
+  and neither does a full context window or the end of a session.
 - It uses what the conversation already established and reads only the
   sources named there. Nothing new gets researched.
 - Writing the handoff leaves the task alone: no edits, builds or tests. The

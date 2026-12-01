@@ -1,10 +1,8 @@
 # Scoville Suite for Codex Mainloop
 
 Scoville keeps planning, implementation and checks in your current Codex chat.
-Workflow takes the Plan through its Steps exactly as written, read-only Explorers
-investigate questions and fresh Reviewers check the work. Ask brings in
-independent advice, Handoff prepares a continuation and Setup manages project
-settings.
+Workflow takes a Plan through its Steps exactly as written: read-only Explorer
+subagents investigate questions, and fresh Reviewer subagents check the work.
 
 Scoville is the scale for chili heat. These Skills aim for sharper work and
 less diluted context. Adding more instructions is easy. Keeping the useful
@@ -29,8 +27,8 @@ without Workflow, Ask and Setup.
 
 ## Install
 
-Needs Codex desktop with native agents. Claude consultations also need a
-signed-in Claude Code CLI. The bundled helpers need Python 3.11+ - without it,
+The suite needs Codex desktop with native agents. If Ask
+consults Claude, it also needs a signed-in Claude Code CLI. The bundled helpers need Python 3.11+ - without it,
 the affected step stops and says so.
 
 Use `gpt-6.2-sol` at medium reasoning effort or higher. Below that, steps get
@@ -46,7 +44,9 @@ Report the installed location and whether the host discovers every member.
 
 If your host can't install from GitHub, download the repository and copy each
 `packages/<name>/<name>/` directory into the host's Skills location. Don't mix
-standalone and suite copies of the same Skill. Longer runs can hit Codex's
+standalone and suite copies of the same Skill.
+
+Longer Workflow runs can hit Codex's
 agent limit - see [Workflow](members/scoville-workflow-for-codex/README.md#limitations).
 
 ### Upgrading

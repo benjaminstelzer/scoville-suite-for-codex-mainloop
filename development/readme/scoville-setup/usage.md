@@ -9,5 +9,5 @@ Use Scoville Setup to set the Workflow review reasoning to high.
 ```
 
 A configuration from an earlier Codex suite needs one explicit cleanup: ask
-Setup for it and name the main model and reasoning level. It asks about
-anything ambiguous and keeps Ask and unrelated settings.
+Setup for it and name the main model and reasoning level. Setup asks about
+anything ambiguous and keeps the Ask settings and other unrelated settings.

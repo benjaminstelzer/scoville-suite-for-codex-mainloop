@@ -1,7 +1,7 @@
 {
-  "build/build_suite.py": "84e301029ede6e666e01580453c38f416467a38ff30a936cedff1fc793ccd222",
+  "build/build_suite.py": "ef590e2ce47b8e78f91787c5987c6a9564fec249b2ddbc6b8f9c447f0b2b31b7",
   "build/export_suite.py": "9bc8a50b84209546c31f048c7158cc99638c0e0eba0f4949cdcb88067d05ca06",
-  "build/fragments.md": "c53918b4e97fda2cebba118fe5a0072a26be4af41d45dd7217ef35e0afe10eb0",
+  "build/fragments.md": "f9b2f27b8fe74694eca4787b6391b133b4cee4df809b16b6ce8c8d0c4c93df65",
   "build/release_suite.py": "bb5c28511cc5c0c75117e6a3ba1b9116257f1f7f35bcd79c59ffe820fe86703b",
   "build/run_portability.py": "285191978afea347e7a65dfbfce2e574875609001aaea41bb066314bc732e354",
   "build/runtime_ci.py": "6a2731ee53cf6d2884a893061a586557a4da1175380f5f7e873f5cdb5db2a525",
@@ -13,7 +13,7 @@
   "prompting/code-quality.md": "1cec0bf7d088292c01a77ebef8b328c8930d549c04745c4bd53b73a9a48c0a68",
   "prompting/code-review.md": "9e605b361653407338dff4606f37081bac1424416867307ef31d2eea170591db",
   "prompting/common.md": "50e0e32f35abb6a5c8902467243dd4db8a05df3b1494a4426b1551966d63c327",
-  "prompting/instruction-design.md": "3bf61577c1c68c331ae6ed2ca3b2394d6c155da7f47d21d9024637cee436fd95",
+  "prompting/instruction-design.md": "a69d197f28472c2b9f6c36f1a0c4a25b9b43f7eb68da2348d9ac40f4c2d22821",
   "prompting/machine-data.md": "11eacbfb9371e1e5a6e37e3a5b2b33bd6042d01bc817824bdc55501d21f18b16",
   "prompting/output-delivery.md": "53351eba739adc7d291ab1bab952c9a92c8ba0a7777c8bcc3cede1b569a02600",
   "prompting/preserve-existing.md": "693b97ef3a3a4f67be5856b81cf31d3ab90d28ecf5d5a86455614db1b7d9e9d4",

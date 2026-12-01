@@ -1,12 +1,12 @@
 ## Background
 
 Long-running projects shaped Plan. As the records grew, keeping every old note
-became a problem of its own, so maintenance became part of the design: keep
+became a problem of its own. So maintenance became part of the design: it keeps
 current decisions and accepted results without turning routine updates into
 more work.
 
-On ten everyday planning tasks, `gpt-6.2-sol` completed all ten with Plan and
-Claude Opus 5.5 nine, with one run per task.
+On ten everyday planning tasks with Plan, `gpt-6.2-sol` completed all ten and
+Claude Opus 5.5 completed nine, with one run per task.
 
 The [full instructions]({{ var: contract_url }}) are what the agent reads.
 Sources: the [Agent Skills specification](https://agentskills.io/specification),

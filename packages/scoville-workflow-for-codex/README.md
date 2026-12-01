@@ -1,8 +1,7 @@
 # Scoville Workflow for Codex
 
 Workflow takes a prepared Plan through implementation, independent review and
-corrections. Your current chat plans, codes and runs checks. Read-only Explorer
-and Reviewer subagents supply investigation and independent review.
+corrections.
 
 Scoville measures chili heat. Workflow keeps one cook at the stove and has
 someone else taste before anything is served. Earlier versions had more cooks.
@@ -15,15 +14,15 @@ more than the fix.
 
 ```mermaid
 flowchart TD
-  start["You call $scoville-workflow-for-codex"] --> ready{"Configured model active and, for a new run, Git workspace clean?"}
-  ready -->|No| stop["Don't start coding and say what is missing"]
+  start["You call $scoville-workflow-for-codex"] --> ready{"Does your chat run the configured model? For a new run: is the Git workspace clean?"}
+  ready -->|No| stop["Workflow doesn't start coding and says what is missing"]
   ready -->|Yes| step["Main chat implements the next Step and runs its checks"]
   step --> review["If the Step changed something: fresh Reviewer reads the change"]
   review -->|Defect| step
   review -->|Pass| commit["Commit the Step and the Plan"]
   commit --> more{"More Steps?"}
   more -->|Yes| step
-  more -->|No| closure["Fresh Reviewer checks the Work Item against its Acceptance"]
+  more -->|No| closure["If the Work Item has more than one Step: fresh Reviewer checks it against its Acceptance"]
   closure -->|Defect| step
   closure -->|Pass| done["Close the Work Item and continue"]
 ```
@@ -33,8 +32,8 @@ flowchart TD
 - Each Reviewer is fresh and read-only. If the Work Item has a single Step,
   the review of that Step covers the Acceptance.
 - Questions, ideas and change requests that need investigation go to a
-  read-only Explorer. The main chat answers you and updates the Plan. Neither Explorer
-  nor Reviewer writes code or Plan records or runs tests.
+  read-only Explorer. The main chat answers you and updates the Plan. Neither
+  Explorer nor Reviewer writes code or Plan records, and neither runs tests.
 - Calling Workflow allows it to commit accepted Steps and their Plan records,
   unless you or the project rules say otherwise. A new run needs a clean Git
   workspace. Workflow won't clean up or commit earlier work to get one.
@@ -64,7 +63,7 @@ latest message unless you ask for another one.
 
 Workflow needs Codex desktop with native agents, Python 3.11+ and Git. It only
 comes with [Scoville Suite for Codex Mainloop](https://github.com/benjaminstelzer/scoville-suite-for-codex-mainloop),
-and every Skill has to come from
+and every Scoville Skill has to come from
 [that suite's packages](https://github.com/benjaminstelzer/scoville-suite-for-codex-mainloop/tree/main/packages).
 The suite README has the install request and the steps for moving from an
 earlier Codex suite.
@@ -85,7 +84,7 @@ you - you change the chat's model in Codex.
 ## Limitations
 
 Codex keeps the agent threads of earlier assignments, so longer Workflow runs
-and Ask consultations can hit its agent limit. I recommend raising it to 256
+and Scoville Ask consultations can hit its agent limit. I recommend raising it to 256
 in `~/.codex/config.toml`. Add the section if it's missing:
 
 ```toml
@@ -94,8 +93,8 @@ max_concurrent_threads_per_session = 256
 ```
 
 The [Codex configuration reference](https://learn.chatgpt.com/docs/config-file/config-reference)
-describes the setting. If a start still fails, the affected operation stops,
-reports it and keeps its progress for the next run.
+describes the setting. If an agent still fails to start, the affected operation
+stops, reports the failure and keeps its progress for the next run.
 
 ## Background
 

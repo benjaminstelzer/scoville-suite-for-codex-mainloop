@@ -10,16 +10,16 @@ seasoning every sentence with another warning.
 ## How it works
 
 - By default it writes for Claude Opus 5.5, Claude Fable 5.1+, GPT-6.1 Sol+ and
-  GPT Astra 6+.
+  GPT-6 Astra+.
 - The intended outcome, activation boundaries, permissions and acceptance
   criteria survive a revision. It asks only about material changes beyond what
   you requested or approved.
 - For an approved revision, it keeps the exact state from before the edit for
   comparison. A review returns findings and edits nothing.
-- The host's Skill Creator owns Skill structure, packaging and format
-  validation.
-- It reports what it read in the source apart from what a model was actually
-  observed doing.
+- It leaves Skill structure, packaging and format validation to the host's
+  Skill Creator.
+- It reports what it found by reading the instructions apart from what a model
+  was actually observed doing.
 
 ## How to use
 
@@ -31,8 +31,7 @@ Use Scoville Skillwriter to review this Skill for repetition and unclear activat
 
 ## Install
 
-Needs an Agent Skills host with filesystem access and its Skill Creator:
-OpenAI's in Codex or Anthropic's in Claude Code. A standalone prompt needs no
+Needs filesystem access and OpenAI's Skill Creator in Codex. A standalone prompt needs no
 Skill Creator.
 
 Use `gpt-6.2-sol` at medium reasoning effort or higher. Below that, steps get

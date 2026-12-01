@@ -8,7 +8,9 @@ Report the installed location and whether the host discovers every member.
 
 If your host can't install from GitHub, download the repository and copy each
 `packages/<name>/<name>/` directory into the host's Skills location. Don't mix
-standalone and suite copies of the same Skill. Longer runs can hit Codex's
+standalone and suite copies of the same Skill.
+
+Longer Workflow runs can hit Codex's
 agent limit - see [Workflow](members/scoville-workflow-for-codex/README.md#limitations).
 
 ### Upgrading

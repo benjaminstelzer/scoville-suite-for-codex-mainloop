@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-01 - README checked against Clear Prose
+
+What it costs gives the current word counts, How it works says that the model, not the Skill, does the writing, and the measurement names its judging models. The README and its development notes were checked against the rules of Scoville Clear Prose, and the sentences that made a reader go back were rewritten.
+
 ## 2026-12-01 - Images get a rule of their own
 
 A thing that acts like a person ("the parser chokes") and an image in place of a plain statement ("this point earns its keep") are now two rules instead of one. The rule for images follows Anthropic's note on mannered prose: where a plain phrase says the same, use it, because the reader otherwise has to translate the image back and the image brings meaning nobody chose. Before it answers, the model now reads its text once more for both.

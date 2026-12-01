@@ -15,22 +15,22 @@ the user sweat.
 
 - Hierarchy, controls and wording follow the task and what the design system
   already has.
-- An approved design stays as it is. States, semantics, focus, input and
-  error recovery get the checks they need.
+- An approved design stays as it is. States, semantics, input and error
+  recovery get the checks they need.
 - It checks responsive layout, zoom, reading order, contrast, focus and
   keyboard or touch operation where they apply.
 - The evidence matches the claim: spacing needs a measurement, appearance a
   viewed render and behavior an actual interaction. Checking a sample doesn't
   show that the whole page passes.
-- Audits stay read-only, and a local change stays local.
-- On WordPress, for a surface the plugin doesn't own, such as a Block Editor
-  panel or a metabox, it recommends the mechanism that WordPress provides for that surface.
+- Audits stay read-only, and a local exception stays local instead of becoming a global theme override.
+- On WordPress, it recommends the mechanism that WordPress provides for a
+  surface the plugin doesn't own, such as a Block Editor panel or a metabox.
 - New and changed UI code gets the same review for simplicity and
   maintainability as other code.
 
 ## What it costs
 
-Rendered inspection and interaction checks take tokens and time. They catch
+Inspecting the rendered interface and checking interactions take tokens and time. They catch
 problems the source alone can't show.
 
 ## How to use
@@ -45,7 +45,7 @@ Audit the checkout interface for keyboard use, responsive behavior, accessibilit
 
 ## Install
 
-Needs the project's framework tools and
+It needs the project's framework tools and
 Python 3.11+ for its bundled helper. Rendered checks need an interface the
 agent can open and operate.
 
@@ -58,14 +58,14 @@ installations aren't supported.
 
 ## Background
 
-Interface work, including WordPress admin pages, shaped UI. Repeated problems
+Interface work, including WordPress admin pages, shaped Scoville UI. Repeated problems
 with spacing, alignment and interaction showed why plausible code and a good
 screenshot are not enough. Usability still needs the people who will use the
 product.
 
 In reviews of 22 interface defects from my own projects, Claude Opus 5.5 found
-12 with UI and 10 without, and `gpt-6.2-sol` found 9 with UI and 6 to 7
-without.
+12 with Scoville UI and 10 without, and `gpt-6.2-sol` found 9 with Scoville UI
+and 6 to 7 without.
 
 The [full instructions](https://github.com/benjaminstelzer/scoville-suite-for-codex-mainloop/blob/main/packages/scoville-ui/scoville-ui/SKILL.md) are what the agent reads. The
 working rules are in the Skill itself, so routine UI changes don't need web

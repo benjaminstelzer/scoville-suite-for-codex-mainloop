@@ -1,12 +1,15 @@
 # Development
 
-The [source](../scoville-clear-prose/) lives in the suite. Install the built package.
+The [source](../scoville-clear-prose/) is kept in the suite. Install the built package.
 
 The Skill has two parts. `SKILL.md` is read in every session and holds what the
 model needs for its own answers, messages and reports. `references/texts.md` is
-read only when the request is a text or a revision, and holds the rules for
-revisions, for writing from notes, for length and for kinds of text. Each of
-the three model lists holds the habits that remained under the general rules.
+read only when the user asks for a text, a revision or a critique of a text. It
+holds the rules for revisions, for writing from notes, for length and for kinds
+of text, and the habits that remained in such texts for each model. For Claude
+Opus 5.5, Claude Fable 5.2 and the GPT-6 models, `SKILL.md` also points to a
+list in `references/` that the model reads in every session. Each of these
+three lists holds the habits that remained under the general rules.
 
 ## Sources
 
@@ -16,7 +19,7 @@ What the rules rest on:
 - Anthropic, ["Prompting Claude Fable 5.1"](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-1#writing-density), section "Writing density": a metaphor or flourish where a direct statement was available.
 - Anthropic, ["Prompting Claude Fable 5.2"](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-2), section "Make reports easy to follow": write for a reader who has not seen the tool calls or the files, put the key points first, and use no term or abbreviation made up during the work.
 - OpenAI, [guide for GPT-6.2 Astra and Sol](https://developers.openai.com/api/docs/guides/latest-model): the final answer is the user's first look at the work, without shorthand carried over from reasoning and tool calls.
-- Jackson Kernion of Anthropic on X on 22 September 2026, on [Opus 5.5's writing](https://x.com/JacksonKernion/status/2102437423670325581) and on [where the habit comes from](https://x.com/JacksonKernion/status/2102460100732711186): training on math, code and explanations for other models, against which simple explanations for people have to be rewarded.
+- Jackson Kernion of Anthropic on X on 22 September 2026, on [Opus 5.5's writing](https://x.com/JacksonKernion/status/2102437423670325581) and on [where the habit comes from](https://x.com/JacksonKernion/status/2102460100732711186): training on math, code and explanations for other models. To counter this training, simple explanations for people have to be rewarded.
 
 What started the project and what it was compared with:
 
@@ -32,8 +35,8 @@ the Claude models in Claude Code and the GPT models in Codex. Three judging
 models (Claude Opus 4.6, Claude Opus 5.5 and Claude Fable 5.2) read the texts
 without knowing the condition and counted constructions that make a reader go
 back: dropped words, stacked nouns, words far from the words they belong to,
-verbs made from nouns, things that act like people and images in place of a
-plain statement, made-up phrases, and sentences without a verb. For the
+verbs made from nouns, things that act like people, images in place of a plain
+statement, made-up phrases, and sentences without a verb. For the
 model's own answers they also counted packed sentences, symbols in place of
 words, and short forms the reader was not given. A construction counts only
 with a quote of at most twelve words that is an exact part of the text. The
@@ -41,7 +44,7 @@ judges give no ranking. The texts, judge answers and scripts are kept in a
 private measurement repository.
 
 The same texts get different counts in two judging passes, by up to a third.
-Only numbers from the same pass compare, and the numbers below are a guide,
+Only numbers from the same pass can be compared, and the numbers below are a guide,
 not an effect size.
 
 ## Results
@@ -80,11 +83,3 @@ Loading: in the measured runs every model opened the Skill and its list in the
 first turn, and opened `references/texts.md` for texts and essays. Before a
 handover note in a chat, the Claude models opened `references/texts.md` in
 every run and the GPT models in about half of the runs.
-
-## The description
-
-Codex shows a model only about the first 246 characters of a Skill's
-description. With a longer description, in which the kinds of text and the
-instruction to load stood behind the cut, GPT-6.2 Astra opened the Skill for a
-plain essay request in 0 to 2 of 9 runs. With the present description it
-opened it in 18 of 18.

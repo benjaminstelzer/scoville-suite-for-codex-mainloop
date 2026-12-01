@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-01 - README checked against Clear Prose
+
+The first sentence can no longer be read as if the project saved your changes, and the Workflow pairs are named. The README and its development notes were checked against the rules of Scoville Clear Prose, and the sentences that made a reader go back were rewritten.
+
 ## 2026-11-30 - Clearer texts
 
 Some sentences in the README and in recent entries are clearer. The writing rules name GPT-6.1 Sol and later as a target. The description is a little shorter, so that it stays within what Codex shows a model.

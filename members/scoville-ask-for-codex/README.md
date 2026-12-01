@@ -17,8 +17,8 @@ Unanimous agreement is pleasant, but finding the missed problem is more useful.
   general question Ask can combine the answers.
 - Missing answers and failed starts are shown next to the results. Ask doesn't
   quietly pick a different adviser.
-- Advisers assess. They change nothing and run no tests. For native agents
-  that is an instruction - Codex doesn't enforce it. Claude gets Read, Grep
+- Advisers assess. They change nothing and run no tests. For native agents that
+  is only an instruction - Codex doesn't enforce it. Claude gets Read, Grep
   and Glob, and web access only if you ask for it or set `claude.web_tools`.
 - For a code review, advisers use Scoville Code and Scoville UI where these
   are installed beside Ask.
@@ -44,7 +44,7 @@ agents keep their context, and Claude resumes its saved session.
 
 ## Install
 
-Needs Codex desktop, online, with native agents and Python 3.11+.
+Ask needs Python 3.11+ and Codex desktop, online and with native agents.
 
 Use `gpt-6.2-sol` at medium reasoning effort or higher. Below that, steps get
 skipped more often.
@@ -66,10 +66,9 @@ If Ask later reports an expired session, repeat steps 3 and 4.
 
 The defaults are in `config.default.json` next to the installed `SKILL.md`.
 Project choices go under `ask` in `.scoville/config.json` at the project root,
-and anything missing falls back to the defaults. Scoville Setup shows and saves
-them. What you name in a request applies to that call only.
+and anything missing falls back to the defaults. Scoville Setup shows and saves your project choices. What you name in a request applies to that call only.
 
-This example selects Sol and Fable by default and changes only SOL's effort:
+The `sol` preset uses `gpt-6.2-sol` at `high`. This example selects Sol and Fable by default and changes only Sol's effort:
 
 ```json
 {
@@ -81,15 +80,15 @@ This example selects Sol and Fable by default and changes only SOL's effort:
 ```
 
 Project settings override the defaults one field at a time. The adviser list
-is the exception: it replaces the default list completely. The `sol` preset
-uses `gpt-6.2-sol` at `high`. For an adviser of your own, add an ID, route,
-exact model and effort under `advisers`. The `claude` block caps each Claude
-call: 10 USD, one hour, no web tools.
+is the exception: it replaces the default list completely. For an adviser of
+your own, add an ID, route,
+exact model and effort under `advisers`. By default, the `claude` block limits
+each Claude call to 10 USD and one hour, without web tools.
 
 ## Limitations
 
 Codex keeps the agent threads of earlier assignments, so longer Workflow runs
-and Ask consultations can hit its agent limit. I recommend raising it to 256
+and Scoville Ask consultations can hit its agent limit. I recommend raising it to 256
 in `~/.codex/config.toml`. Add the section if it's missing:
 
 ```toml
@@ -98,13 +97,13 @@ max_concurrent_threads_per_session = 256
 ```
 
 The [Codex configuration reference](https://learn.chatgpt.com/docs/config-file/config-reference)
-describes the setting. If a start still fails, the affected operation stops,
-reports it and keeps its progress for the next run.
+describes the setting. If an agent still fails to start, the affected operation
+stops, reports the failure and keeps its progress for the next run.
 
 ## Background
 
-Early consultations made collecting answers and asking follow-up questions
-more complicated than the question warranted.
+In early versions, collecting answers and asking follow-up questions was more
+complicated than the question warranted.
 
 The [full instructions](https://github.com/benjaminstelzer/scoville-suite-for-codex-mainloop/blob/main/packages/scoville-ask-for-codex/scoville-ask-for-codex/SKILL.md) are what the agent reads.
 Sources: [Codex Skills](https://learn.chatgpt.com/docs/build-skills) and the

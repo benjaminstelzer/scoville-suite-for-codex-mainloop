@@ -1,5 +1,4 @@
 ## Limitations
 
-- The model reads the instructions at the start of a session and again before
-  the final report of a long one. If its replies get harder to follow in
-  between, ask it to apply Scoville Clear Prose again.
+- If the model's replies get harder to follow during a long session, ask it to
+  apply Scoville Clear Prose again.

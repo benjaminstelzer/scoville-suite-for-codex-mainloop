@@ -1,3 +1,3 @@
 ## Install
 
-Needs Codex desktop, online, with native agents and Python 3.11+.
+Ask needs Python 3.11+ and Codex desktop, online and with native agents.

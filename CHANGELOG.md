@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-01 - Every README checked against Clear Prose
+
+Eight agents checked the README of the suite and of every member, and their development notes, against the rules of Scoville Clear Prose, each on its own. The sentences that made a reader go back are rewritten. The catalog entry for Ask in the general suite README now says what Ask does.
+
 ## 2026-12-01 - Clear Prose: images get a rule of their own
 
 Clear Prose treats an image in place of a plain statement apart from a thing that acts like a person, following Anthropic's note on mannered prose, and the model reads its text once more for both before it answers.

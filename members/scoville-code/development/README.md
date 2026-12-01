@@ -2,8 +2,8 @@
 
 Code began with a familiar failure: the patch passed its tests but missed the
 requested behavior. Adding more procedure could make the same mistake more
-expensive. The useful change was to connect each edit and check to the actual
-outcome, then stop when more checking would not change the decision.
+expensive. The useful change was to connect each edit and each check to the
+actual outcome, then stop when more checking would not change the decision.
 
 The [source](../scoville-code/) and tests live in the suite. Install the built package.
 
@@ -13,9 +13,9 @@ two-correction threshold, and do not define current behavior.
 
 ## What the tests showed
 
-Two tests, each with the Skill against no Skill: a review of 18 real changes
-that each hold a defect fixed later, and a new web application built from
-five consecutive requests. The state of November 2026:
+Two tests compare runs with the Skill and without it: a review of 18 real changes
+that each hold a defect fixed later, and a new web application built from five
+consecutive requests. The tables show the state of November 2026:
 
 **Claude Opus 5.5, medium reasoning effort**
 

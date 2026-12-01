@@ -17,28 +17,28 @@ out of the effort of reading it.
   will read: an answer in a chat, the messages and reports during coding, a
   commit message, documentation, an email, a blog post, an essay or a story.
   It stays out of answers of a few words and of code alone.
-- An answer or a report starts with the result and with the decision the model
+- An answer or a report starts with the result and with any decision the model
   needs from you. Names and abbreviations that the model made up during the
   work get explained or replaced.
-- It keeps "that", articles and linking words where a sentence could be misread
+- The model keeps "that", articles and linking words where a sentence could be misread
   without them, spells out the relation in a row of nouns, and splits a
   sentence that hangs detail after detail on its statement.
 - Where a thing got a verb that belongs to people, or a metaphor stood in for a
-  plain statement, it says the plain thing. That holds for headings and for
+  plain statement, the model says the plain thing. That holds for headings and for
   casual conversation too.
 - In a revision it is told to change only the passages that cost effort, to
   keep facts, numbers, the degree of certainty, your terms and the images you
   chose on purpose, and to add nothing that your text does not state.
 - Claude Opus 5.5, Claude Fable 5.2 and the GPT-6 models each read a short
   list of their own habits that remained under the general rules.
-- It does not try to hide that a model wrote the text.
+- It is not meant to hide that a model wrote the text.
 
 ## What it costs
 
-In each session in which the model writes prose, it reads about 1,100 words of
+In each session in which the model writes prose, it reads about 1,200 words of
 instructions and a list of 100 to 270 words for its model. Before the final
 report of a long session it reads the instructions again. When you ask for a
-text or a revision, it reads another 1,300 words. The texts themselves can get
+text or a revision, it reads about 1,250 more words. The texts themselves can get
 a few words longer.
 
 ## How to use
@@ -62,9 +62,8 @@ installations aren't supported.
 
 ## Limitations
 
-- The model reads the instructions at the start of a session and again before
-  the final report of a long one. If its replies get harder to follow in
-  between, ask it to apply Scoville Clear Prose again.
+- If the model's replies get harder to follow during a long session, ask it to
+  apply Scoville Clear Prose again.
 
 ## Background
 
@@ -75,12 +74,10 @@ make the text of current models hard to read. Anthropic's guides for
 [Claude Fable 5.1](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-1#writing-density)
 and [Claude Fable 5.2](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-2)
 and OpenAI's [guide for GPT-6.2](https://developers.openai.com/api/docs/guides/latest-model)
-say what to tell the models. gvzdv's plugin
-[claudish-to-english](https://github.com/gvzdv/claudish-to-english) gave the
-aim its name, Claudish to English. The plugin has a second model rewrite each
+say what to tell the models. The aim of Clear Prose, Claudish to English, takes its name from gvzdv's plugin [claudish-to-english](https://github.com/gvzdv/claudish-to-english). The plugin has a second model rewrite each
 answer, where Clear Prose changes what the model writes in the first place.
 
-In a blind check of advice conversations, three judging models counted the
+In a blind check of advice conversations, the judging models Claude Opus 4.6, Claude Opus 5.5 and Claude Fable 5.2 counted the
 hard-to-read constructions per 100 words: 0.40 without the Skill and 0.13 with
 it for Claude Opus 5.5, 0.53 and 0.22 for Claude Fable 5.2, 0.17 and 0.09 for
 GPT-6.2 Sol, and 0.31 and 0.08 for GPT-6.2 Astra.
