@@ -13,19 +13,17 @@ out of the effort of reading it.
 
 ## How it works
 
-- It is set up to load on its own whenever the answer is prose that a person
-  will read: an answer in a chat, the messages and reports during coding, a
-  commit message, documentation, an email, a blog post, an essay or a story.
-  It stays out of answers of a few words and of code alone.
+- It loads on its own for prose that a person will read, from a chat answer or
+  a coding report to an email, an essay or a story. It stays out of answers of
+  a few words and of code alone.
 - An answer or a report starts with the result and with any decision the model
   needs from you. Names and abbreviations that the model made up during the
   work get explained or replaced.
-- The model keeps "that", articles and linking words where a sentence could be misread
-  without them, spells out the relation in a row of nouns, and splits a
+- The model keeps "that", articles and linking words where a sentence could be
+  misread without them, spells out the relation in a row of nouns, and splits a
   sentence that hangs detail after detail on its statement.
-- Where a thing got a verb that belongs to people, or a metaphor stood in for a
-  plain statement, the model says the plain thing. That holds for headings and for
-  casual conversation too.
+- Where a thing got a verb that belongs to people, or an image stood in for a
+  plain statement, the model says the plain thing.
 - In a revision it is told to change only the passages that cost effort, to
   keep facts, numbers, the degree of certainty, your terms and the images you
   chose on purpose, and to add nothing that your text does not state.
@@ -60,31 +58,55 @@ It comes with the suite. Install every Skill from
 [the suite's packages](https://github.com/benjaminstelzer/scoville-suite-for-codex-mainloop/tree/main/packages) - partial
 installations aren't supported.
 
-## Limitations
+## Configuration
 
-- If the model's replies get harder to follow during a long session, ask it to
-  apply Scoville Clear Prose again.
+The model reads the Skill once per session, and only when it decides that the
+Skill applies. If you want the rules for its chat answers to hold in every
+session from the first reply, and after a long session has been summarized,
+give your agent this request:
+
+```text
+Add the block below to my global agent instructions: to
+~/.codex/AGENTS.md. Create the file if it is missing, keep everything already in it, and don't add the block a second time.
+Tell me which file you changed.
+
+### Clear prose in chat
+
+Write so that I follow every sentence on the first reading. I have not seen
+your reasoning, your tool calls or the files you opened.
+- Start with the answer or the result. If a condition changes it or you need
+  a decision from me, say so next, in a sentence of its own.
+- Call things by the names I or the source use. Say what a label, an
+  abbreviation, a file or a setting is when you first mention one I don't know.
+- Keep "that", articles and linking words where a sentence could be misread
+  without them. Write out "+", "/" and arrows between words.
+- Split a sentence that hangs several details after its statement.
+- Don't give a thing a verb for people, such as "the check decides". Say what
+  happens. Where a plain phrase says the same as an image, use the plain phrase.
+- Where ideas connect, write a paragraph. Keep lists for separate items.
+- For a text you write or revise for me, also use Scoville Clear Prose.
+```
 
 ## Background
 
-The study "Why is AI-generated language so hard to understand?" by Thomas
-Hikaru Clark, Matias B. Martin and Kyle Mahowald
-([arXiv 2610.29162](https://arxiv.org/abs/2610.29162)) counts the habits that
-make the text of current models hard to read. Anthropic's guides for
-[Claude Fable 5.1](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-1#writing-density)
-and [Claude Fable 5.2](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-2)
-and OpenAI's [guide for GPT-6.2](https://developers.openai.com/api/docs/guides/latest-model)
-say what to tell the models. The aim of Clear Prose, Claudish to English, takes its name from gvzdv's plugin [claudish-to-english](https://github.com/gvzdv/claudish-to-english). The plugin has a second model rewrite each
-answer, where Clear Prose changes what the model writes in the first place.
+The study "Why is AI-generated language so hard to understand?" by Clark,
+Martin and Mahowald ([arXiv 2610.29162](https://arxiv.org/abs/2610.29162))
+counts the habits that make the text of current models hard to read. The aim,
+Claudish to English, takes its name from gvzdv's plugin
+[claudish-to-english](https://github.com/gvzdv/claudish-to-english), which has a
+second model rewrite each answer. Clear Prose changes what the model writes in
+the first place.
 
-In a blind check of advice conversations, the judging models Claude Opus 4.6, Claude Opus 5.5 and Claude Fable 5.2 counted the
-hard-to-read constructions per 100 words: 0.40 without the Skill and 0.13 with
-it for Claude Opus 5.5, 0.53 and 0.22 for Claude Fable 5.2, 0.17 and 0.09 for
-GPT-6.2 Sol, and 0.31 and 0.08 for GPT-6.2 Astra.
+In a blind check of advice conversations, the judging models Claude Opus 4.6,
+Claude Opus 5.5 and Claude Fable 5.2 counted the hard-to-read constructions per
+100 words: 0.40 without the Skill and 0.13 with it for Claude Opus 5.5, 0.53
+and 0.22 for Claude Fable 5.2, 0.17 and 0.09 for GPT-6.2 Sol, and 0.31 and 0.08
+for GPT-6.2 Astra.
 
-The [full instructions](https://github.com/benjaminstelzer/scoville-suite-for-codex-mainloop/blob/main/packages/scoville-clear-prose/scoville-clear-prose/SKILL.md) are what the agent reads.
-The [development notes](https://github.com/benjaminstelzer/scoville-suite-for-codex-mainloop/blob/main/members/scoville-clear-prose/development/README.md)
-have the test tables and all sources.
+The [full instructions](https://github.com/benjaminstelzer/scoville-suite-for-codex-mainloop/blob/main/packages/scoville-clear-prose/scoville-clear-prose/SKILL.md) are what the agent reads. The
+[development notes](https://github.com/benjaminstelzer/scoville-suite-for-codex-mainloop/blob/main/members/scoville-clear-prose/development/README.md)
+have the test tables and all sources, including the guides by Anthropic and
+OpenAI.
 
 ## License
 

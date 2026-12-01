@@ -1213,7 +1213,7 @@
         "development/readme/scoville-clear-prose/usage.md",
         "development/readme/scoville-clear-prose/install.md",
         "shared:scoville-install.md",
-        "development/readme/scoville-clear-prose/limitations.md",
+        "development/readme/scoville-clear-prose/configuration.md",
         "development/readme/scoville-clear-prose/background.md",
         {
           "source": "shared:member-development-inline.md",

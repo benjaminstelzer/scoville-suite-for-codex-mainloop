@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-01 - Clear Prose: the chat rules for your global instructions
+
+The Clear Prose README has a request that adds a short block with the rules for chat answers to the global `CLAUDE.md` or `AGENTS.md`.
+
 ## 2026-12-01 - Every README checked against Clear Prose
 
 Eight agents checked the README of the suite and of every member, and their development notes, against the rules of Scoville Clear Prose, each on its own. The sentences that made a reader go back are rewritten. The catalog entry for Ask in the general suite README now says what Ask does.

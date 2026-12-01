@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-01 - The chat rules can go into your global instructions
+
+The README has a request that you can give your agent. It adds a short block with the rules for chat answers to `~/.claude/CLAUDE.md` in Claude Code or `~/.codex/AGENTS.md` in Codex. The host loads that file in every session, so the rules hold from the first reply, also when the model would not load the Skill on its own.
+
 ## 2026-12-01 - README checked against Clear Prose
 
 What it costs gives the current word counts, How it works says that the model, not the Skill, does the writing, and the measurement names its judging models. The README and its development notes were checked against the rules of Scoville Clear Prose, and the sentences that made a reader go back were rewritten.
