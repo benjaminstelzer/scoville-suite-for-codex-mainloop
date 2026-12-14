@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-15 - Checking the case that failed
+
+The checkout example in the README shows which behavior to test and when
+the agent needs to see a test fail before it changes the code.
+
 ## 2026-12-01 - README checked against Clear Prose
 
 The convention files are explained once, under Configuration, and the introduction says who does what. The README and its development notes were checked against the rules of Scoville Clear Prose, and the sentences that made a reader go back were rewritten.

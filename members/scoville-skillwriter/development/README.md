@@ -1,5 +1,6 @@
 # Development
 
-The source is this Suite member together with the canonical instruction-design
-rules shared by all suite members. Skill Creator checks the structure, and model runs test the
-actual behavior and activation.
+Skillwriter uses the same instruction design rules as the other Skills
+in this suite. Skill Creator checks the structure. To find out whether
+agents use the Skill when they should and follow its instructions, I run
+tasks with the models themselves.

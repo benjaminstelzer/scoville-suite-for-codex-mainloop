@@ -1,10 +1,9 @@
 # Development
 
-Long tasks needed a durable answer to three questions: what is current, what
-was decided and what is left? Explicit Steps and evidence made that state easier
-to resume. The Plan Viewer then had to show progress without repeating every detail
-in its header. Planning helps when it makes the next action clear. A larger
-record is not automatically a better one.
+When I come back to a project, I want to know what I'm working on,
+what we've decided and what's left. Recording progress on each Step made
+it easier to pick up the work. In the Viewer, repeating every detail in
+the header made it harder to find the next Step.
 
 The [source](../scoville-plan/) and tests live in the suite. Install the built package.
 

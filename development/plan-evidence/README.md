@@ -1,18 +1,28 @@
-# Kompakte Abschlussnachweise
+# Reading the archived results
 
-Auf Nutzerauftrag vom 07.10.2026 bleiben ein Abschlussbericht je Arbeitspunkt
-und die abschließenden Skill-, Reviewer- und Nachtestergebnisse erhalten.
-Einzelne Run-JSONs, Zwischenreviews, Paketkopien und alte Builds wurden entfernt.
-Die abgeschlossenen Pläne und Decisions behalten Ergebnis, bestätigte Fixes,
-historische FAILs und verbleibende Nachweisgrenzen.
+For each Work Item, start with the final report. The archive also keeps
+the final Skill checks, reviews and follow-up tests. The completed Plans
+and Decisions record what changed, which fixes were confirmed, which checks
+failed at the time and what remained unverified.
 
-Verweise auf inzwischen entfernte Pläne oder Decisions in diesen unveränderten
-Berichten sind historische Verweise. Frühere Rohdatenpfade ebenso. Bei
-konkretem Bedarf lässt sich eine damalige Datei aus dem lokalen Git-Stand
-`ebabd5b7083b8bf932c42442c3d1e452e44647ad` lesen: `git show <Stand>:development/plan-evidence/<Datei>`.
-Die Rohdaten werden nicht erneut als vollständiger Arbeitsbaum angelegt.
+## Why some links no longer resolve
 
-Der Release-Nachweis mit Repository-Commits, Actions-Links und Asset-Prüfsummen
-liegt unter `state/scoville-release-2026-10-07/` im Workspace. Der einzige aktuelle
-Release-Build liegt unter `skills/temp/release/`. Die kanonischen Skill- und
-Helper-Quellen sowie ihre Tests wurden bei dieser Bereinigung nicht geändert.
+On 7 October 2026, the project owner asked to keep the final results and
+remove individual JSON files from test runs, intermediate reviews, package
+copies and old builds. The reports still refer to the Plans, Decisions and
+raw data available when the work took place.
+
+If you have the original local history, you can read an individual file
+without restoring the entire archive. Replace `<file>` with its path
+relative to this directory.
+
+```text
+git show ebabd5b7083b8bf932c42442c3d1e452e44647ad:development/plan-evidence/<file>
+```
+
+## Release records
+
+In the original workspace, `state/scoville-release-2026-10-07/` holds the
+repository commits, links to GitHub Actions and checksums for the downloads.
+The current build lives in `skills/temp/release/`. These are local workspace
+paths. The cleanup left the Skill and helper sources and their tests intact.

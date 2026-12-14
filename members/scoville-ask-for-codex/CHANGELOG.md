@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-15 - Choosing advisers
+
+The README explains which settings apply to a single question, how project
+defaults work and what each adviser can read or change.
+
 ## 2026-12-01 - README checked against Clear Prose
 
 The configuration example names the `sol` preset before it changes it, and the `claude` limits are called defaults. The suite README describes Ask in its catalog. The README and its development notes were checked against the rules of Scoville Clear Prose, and the sentences that made a reader go back were rewritten.

@@ -1,10 +1,14 @@
 ## How it works
 
-- Showing the settings changes nothing and creates no file.
-- It saves a change only when you ask and leaves unrelated settings alone.
-  An invalid value is rejected before anything is written.
-- Settings live in `.scoville/config.json` in the project: advisers and
-  Claude limits for Ask, and the model and reasoning pairs for Workflow's main chat, Reviewers and Explorers.
-  Setup offers the reasoning levels low, medium, high and xhigh.
-- It changes settings between runs. It doesn't start Workflow, agents or
-  tests, and it can't change the model your chat runs on.
+Setup shows you which settings apply without creating or changing a file.
+Between runs, it can save the changes you request in `.scoville/config.json`.
+
+- **Workflow** has separate settings for the main chat, Reviewers and
+  Explorers. For each, choose a model and a reasoning level (`low`,
+  `medium`, `high` or `xhigh`).
+- **Ask** lets you choose advisers and set limits for Claude calls.
+- **Before saving**, Setup checks your changes and leaves unrelated settings
+  alone.
+
+Setup can't switch the model in an open chat. It doesn't start Workflow,
+other agents or tests.

@@ -1,4 +1,5 @@
 ## What it costs
 
-Each adviser adds model usage, waiting and one agent. Use extra opinions for
-decisions worth checking. You still have to weigh the disagreements.
+Each adviser uses one agent and adds model usage and waiting time.
+A useful question before asking three advisers is whether a disagreement
+would change what you do next.

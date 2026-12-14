@@ -5,20 +5,21 @@ flowchart TD
   start["You call $scoville-workflow-for-codex"] --> ready{"Does your chat run the configured model? For a new run: is the Git workspace clean?"}
   ready -->|No| stop["Workflow doesn't start coding and says what is missing"]
   ready -->|Yes| step["Main chat implements the next Step and runs its checks"]
-  step --> review["If the Step changed something: fresh Reviewer reads the change"]
+  step --> review["A fresh Reviewer checks any changes"]
   review -->|Defect| step
   review -->|Pass| commit["Commit the Step and the Plan"]
   commit --> more{"More Steps?"}
   more -->|Yes| step
-  more -->|No| closure["If the Work Item has more than one Step: fresh Reviewer checks it against its Acceptance"]
+  more -->|No| closure["For multiple Steps, a fresh Reviewer checks the whole Work Item"]
   closure -->|Defect| step
   closure -->|Pass| done["Close the Work Item and continue"]
 ```
 
-- The chat you're in does the work. It plans, codes, runs the checks and
-  commits, one Step at a time, exactly as the Plan states it.
-- Each Reviewer is fresh and read-only. If the Work Item has a single Step,
-  the review of that Step covers the Acceptance.
+- The main agent follows the Steps as written. It plans, writes code,
+  runs checks and commits the work in your current chat.
+- Each Reviewer starts fresh and has read-only instructions. For a Work
+  Item with one Step, the same review covers the acceptance criteria.
+  For several Steps, another Reviewer checks the result as a whole.
 - Questions, ideas and change requests that need investigation go to a
   read-only Explorer. The main chat answers you and updates the Plan. Neither
   Explorer nor Reviewer writes code or Plan records, and neither runs tests.

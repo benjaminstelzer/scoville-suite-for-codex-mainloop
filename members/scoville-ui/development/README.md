@@ -1,10 +1,9 @@
 # Development
 
-General interface guidance and WordPress rules initially lived apart. Bringing
-them together helped the agent follow one design system while loading platform
-rules only where they apply. Later checks exposed the gap between correct source
-and a usable screen, including awkward text placement inside otherwise valid
-components. Inspecting the rendered task flow matters more than counting rules.
+A component can follow the design system and still put the error message
+where you won't see it. That's why I check the page while using it.
+The general rules apply across frameworks. An agent working on a WordPress
+admin screen also reads the WordPress guidance when it needs it.
 
 The [source](../scoville-ui/) and tests live in the suite. Install the built package.
 

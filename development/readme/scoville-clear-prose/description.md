@@ -1,12 +1,12 @@
 # Scoville Clear Prose
 
-Current models write text that is correct and still makes you read a sentence
-twice. They drop "that" and other small words, stack three nouns where a short
-phrase would do, and write that a parser "chokes" or a check "forgets"
-something. Each of these saves a word or two, and the reader has to go back
-for it. Clear Prose tells Claude Opus 5.5, Claude Fable 5.2 and GPT-6 models to
-write German and English text that you follow on the first reading, and to
-leave alone what the text says and how it sounds.
+You get to the end of a sentence, go back to the beginning and read it
+again. The grammar is fine. Somewhere between the subject and the verb,
+the model has explained three other things.
 
-Scoville measures chili heat. Clear Prose keeps the heat in what you say and
-out of the effort of reading it.
+Clear Prose helps Claude Opus 5.5, Claude Fable 5.2 and GPT-6 models write
+German and English that you can follow on the first reading. When you
+ask for a revision, the facts and the voice should still be yours.
+
+Scoville measures chili heat. If you wrote a sharp reply, it should still
+be sharp after the edit.

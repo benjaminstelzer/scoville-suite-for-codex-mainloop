@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-15 - Checking a form in use
+
+The README uses a Save button and a missing field to show which questions
+a screenshot can answer and which ones need an interaction.
+
 ## 2026-12-01 - README checked against Clear Prose
 
 "Local change" now says what it means: a style exception for one component. Focus is named once. The README and its development notes were checked against the rules of Scoville Clear Prose, and the sentences that made a reader go back were rewritten.

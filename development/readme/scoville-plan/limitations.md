@@ -1,4 +1,5 @@
 ## Limitations
 
-- Edit Plan records from one session at a time. The files carry no lock, so
-  an edit from a second session at the same time is lost without a warning.
+Edit Plan records in one session at a time. There is no file lock.
+Two sessions editing the same record can overwrite each other's changes
+without warning.

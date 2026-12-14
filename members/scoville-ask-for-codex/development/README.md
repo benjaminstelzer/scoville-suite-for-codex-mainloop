@@ -1,10 +1,9 @@
 # Development
 
-Independent advice had to return reliably to the original task. Earlier message
-handling made collecting answers and asking follow-ups more complicated than
-the question warranted. Handles for native advisers and saved Claude sessions gave
-those conversations a clear way to continue. Failed starts and missing answers still
-need to remain visible: a partial panel is not a consensus.
+A second opinion is useful if it reaches the chat where you need it.
+For follow-up questions, Ask keeps a handle to each native adviser and
+resumes Claude's saved session. If a call fails, the other answers still
+come back and you can see which one is missing.
 
 The [source](../scoville-ask-for-codex/) and tests live in the suite. Install the built package.
 

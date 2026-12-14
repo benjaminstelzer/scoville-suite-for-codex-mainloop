@@ -1,9 +1,9 @@
 ## Background
 
-Skillwriter grew from maintaining Skills and reusable prompts in real
-projects. Repeated rules and explanations made instructions longer without
-making them clearer.
+When an agent ignored a rule, adding a second explanation was easy.
+After a few rounds of that, the same instruction appeared in several
+places and it was harder to tell when it applied.
 
-The [full instructions]({{ var: contract_url }}) are what the agent reads.
+Read the [instructions the agent follows]({{ var: contract_url }}).
 Its [sources](scoville-skillwriter/references/sources-and-evaluation.md) list
 what the writing rules build on.

@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-15 - Starting a run and reviewing the result
+
+The README explains how to start or resume a run and when a second
+Reviewer checks the complete Work Item.
+
 ## 2026-12-01 - README checked against Clear Prose
 
 The flowchart describes what Workflow does, and it shows the closing review only for a Work Item with more than one Step. The README and its development notes were checked against the rules of Scoville Clear Prose, and the sentences that made a reader go back were rewritten.

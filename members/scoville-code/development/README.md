@@ -1,9 +1,9 @@
 # Development
 
-Code began with a familiar failure: the patch passed its tests but missed the
-requested behavior. Adding more procedure could make the same mistake more
-expensive. The useful change was to connect each edit and each check to the
-actual outcome, then stop when more checking would not change the decision.
+A patch can pass every test in a project and still miss the requested
+behavior. Adding more checks didn't help when they covered the same cases.
+I now start with a more useful question. Which test would have caught the
+original mistake?
 
 The [source](../scoville-code/) and tests live in the suite. Install the built package.
 
@@ -13,9 +13,9 @@ two-correction threshold, and do not define current behavior.
 
 ## What the tests showed
 
-Two tests compare runs with the Skill and without it: a review of 18 real changes
-that each hold a defect fixed later, and a new web application built from five
-consecutive requests. The tables show the state of November 2026:
+In November 2026 I compared runs with and without Code. In the first test,
+the models reviewed 18 changes, each with a defect that was fixed later.
+In the second, they built a web application from five successive requests.
 
 **Claude Opus 5.5, medium reasoning effort**
 

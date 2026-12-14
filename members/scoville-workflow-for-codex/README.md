@@ -1,14 +1,15 @@
 # Scoville Workflow for Codex
 
-Workflow takes a prepared Plan through implementation, independent review and
-corrections.
+Give Workflow a Plan and tell it where to stop. The agent in your Codex
+chat implements one Step at a time, checks the result and asks a fresh
+reviewer to look at the change before it moves on.
 
 Scoville measures chili heat. Workflow keeps one cook at the stove and has
 someone else taste before anything is served. Earlier versions had more cooks.
 The chili did not improve.
 
-Assign a complete Plan or a bounded part. For a tiny fix, coordination may cost
-more than the fix.
+You can run a whole Plan or just one Work Item. For a small fix, arranging
+the reviews may take longer than fixing the problem.
 
 ## How it works
 
@@ -17,20 +18,21 @@ flowchart TD
   start["You call $scoville-workflow-for-codex"] --> ready{"Does your chat run the configured model? For a new run: is the Git workspace clean?"}
   ready -->|No| stop["Workflow doesn't start coding and says what is missing"]
   ready -->|Yes| step["Main chat implements the next Step and runs its checks"]
-  step --> review["If the Step changed something: fresh Reviewer reads the change"]
+  step --> review["A fresh Reviewer checks any changes"]
   review -->|Defect| step
   review -->|Pass| commit["Commit the Step and the Plan"]
   commit --> more{"More Steps?"}
   more -->|Yes| step
-  more -->|No| closure["If the Work Item has more than one Step: fresh Reviewer checks it against its Acceptance"]
+  more -->|No| closure["For multiple Steps, a fresh Reviewer checks the whole Work Item"]
   closure -->|Defect| step
   closure -->|Pass| done["Close the Work Item and continue"]
 ```
 
-- The chat you're in does the work. It plans, codes, runs the checks and
-  commits, one Step at a time, exactly as the Plan states it.
-- Each Reviewer is fresh and read-only. If the Work Item has a single Step,
-  the review of that Step covers the Acceptance.
+- The main agent follows the Steps as written. It plans, writes code,
+  runs checks and commits the work in your current chat.
+- Each Reviewer starts fresh and has read-only instructions. For a Work
+  Item with one Step, the same review covers the acceptance criteria.
+  For several Steps, another Reviewer checks the result as a whole.
 - Questions, ideas and change requests that need investigation go to a
   read-only Explorer. The main chat answers you and updates the Plan. Neither
   Explorer nor Reviewer writes code or Plan records, and neither runs tests.
@@ -53,10 +55,11 @@ In a saved Codex project:
 Use $scoville-workflow-for-codex to execute the active Scoville Plan in this saved project.
 ```
 
-That call is the only way to start or resume a run - "execute the Plan" on its
-own won't do it. Name a Work Item or a stopping point to limit the scope. You
-can ask questions or stop at any time. Progress and open questions stay in the
-Plan, and a stop isn't completion. Workflow answers in the language of your
+Name `$scoville-workflow-for-codex` to start or resume a run. Saying
+“execute the Plan” alone won't start it. To limit the run, specify a Work
+Item or a stopping point. You can ask questions or stop at any time.
+The agent records progress and open questions in the Plan. Stopping a
+run leaves unfinished work open. Workflow answers in the language of your
 latest message unless you ask for another one.
 
 ## Install

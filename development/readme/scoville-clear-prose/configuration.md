@@ -1,9 +1,8 @@
 ## Configuration
 
-The model reads the Skill once per session, and only when it decides that the
-Skill applies. If you want the rules for its chat answers to hold in every
-session from the first reply, and after a long session has been summarized,
-give your agent this request:
+Your agent may start a reply before it loads the Skill. If you want the
+chat rules to apply from the first answer and after the host summarizes
+a long conversation, ask the agent to add them to your global instructions.
 
 ```text
 Add the block below to my global agent instructions: to

@@ -1,15 +1,16 @@
 # Scoville Plan
 
-Scoville Plan keeps goals, decisions and progress in the repository so longer
-work survives the next conversation. You can see what is done, what remains
-and why a choice was made without reconstructing it from chat history.
+A week into a project, remembering what you decided is usually easier
+than remembering why. Scoville Plan keeps both in the repository, along
+with what you've finished and what still needs work.
 
-Use it for work with dependencies or several sessions. Settle the requirements
-and acceptance criteria before implementation, get independent advice where
-useful, and revise the Plan when the facts change. A contained fix can stay small.
+Use it when one change depends on another or when the work will take
+several sessions. Agree on the requirements and how you'll check them
+before writing code. Get a second opinion where it helps and revise the
+Plan when the facts change. A small fix can stay small.
 
-Scoville measures chili heat. Plan keeps the direction from being diluted by
-one more perfectly reasonable detour.
+Scoville measures chili heat. If the Plan takes longer to read than the
+change takes to make, I've probably overdone it.
 
 [Plan Viewer](https://github.com/benjaminstelzer/scoville-plan-viewer/releases/latest)
 shows these records on Windows, macOS and Linux.

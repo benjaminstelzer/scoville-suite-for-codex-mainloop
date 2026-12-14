@@ -1,12 +1,11 @@
 # How Scoville Suite developed
 
-Scoville grew from a frustrating pattern: an agent could follow plenty of rules
-and still lose the goal between planning, implementation and review. Separate
-Skills helped individual tasks, but duplicated guidance and elaborate
-coordination added work of their own. The solution was to give shared behavior
-one owner and keep each Skill focused on a useful responsibility.
+Several Skills used to explain the same procedure. Each time a rule
+changed, I had to find every copy and work out whether the differences
+were deliberate. Now I keep
+a shared rule in one place. Each Skill adds what its own task requires.
 
-Real use exposed defects that tidy instructions had hidden. Helpers mishandled
+Using the Skills on projects turned up problems I'd missed on paper. Helpers mishandled
 paths and Unicode, older Python versions behaved differently, and adviser calls
 needed clearer timeout and permission defaults. Those failures made one lesson
 concrete: a helper's output has to work in the next operation. Producing valid

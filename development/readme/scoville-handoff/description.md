@@ -1,8 +1,8 @@
 # Scoville Handoff
 
-Scoville Handoff turns the current task into one copy-ready continuation
-prompt: the goal, decisions, unfinished work, blockers and next action.
-Another session can pick up the work without asking you to explain it all again.
+When you need to move unfinished work to another chat, Scoville Handoff
+gives you a single prompt to paste there. It tells the next agent what
+you asked for, what you decided, where the work stopped and why.
 
-Scoville measures chili heat. Handoff keeps the useful context from being
-diluted between conversations. The next agent already has enough imagination.
+Scoville measures chili heat. If you leave out what made the task tricky,
+the next agent gets to find out the hard way.

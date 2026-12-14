@@ -1,24 +1,23 @@
 # Scoville Project Context Cleanup
 
-Project rules grow. Unfortunately, clarity does not grow automatically with
-them. This Skill adds or revises the rules you request in
-`AGENTS.md` and
-context in `PROJECT_INDEX.md`, keeping useful information where the next agent
-will find it.
+“Always regenerate the files” is a nice short rule. If the original said
+“only when the schema changes,” you now have a different rule.
 
-Suitable text stays as it is.
+Use Project Context Cleanup to add or revise instructions in
+`AGENTS.md` and project information in
+`PROJECT_INDEX.md`. It keeps passages that already say what you mean.
 
-Scoville measures chili heat. Context Cleanup removes the dilution, not the
-ingredients that made the rules useful.
+The Scoville scale tells you how hot a chili is. A line count tells you
+very little about how useful your project instructions are.
 
 ## How it works
 
-- It finds the right file, reads the rules that already apply and checks for
-  duplicates and conflicts before it writes.
-- When you name project-context files, changes stay within them.
-- Scope, conditions, permissions, safeguards and the reasons that matter
-  survive the edit. A condition or exception stays with its rule.
-- Where a choice would change the meaning, it asks.
+- The agent reads the existing rules and checks for conflicts and duplicates.
+  If you name specific files, it limits the edits to those files.
+- It keeps each condition and exception with the rule it qualifies. That
+  includes who has permission to act, which safeguards apply and why they
+  matter.
+- If a choice would change the meaning, the agent asks you first.
 
 ## How to use
 
@@ -28,9 +27,9 @@ Add this to the project rules: edit schemas/ and regenerate docs/generated/.
 
 You can also name `AGENTS.md` or `PROJECT_INDEX.md` directly, or
 name the Skill in your request. For a clear project-wide request at a known
-project root, it creates a missing `AGENTS.md`. A missing
-`PROJECT_INDEX.md` is Scoville Plan's to create. Mentioning a file or editing a README
-doesn't start a cleanup.
+project root, it creates a missing `AGENTS.md`. If `PROJECT_INDEX.md` is
+missing, use Scoville Plan to create it. Mentioning a file or editing a
+README doesn't start a cleanup.
 
 ## Install
 

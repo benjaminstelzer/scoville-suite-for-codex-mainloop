@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-15 - Picking up a Plan
+
+The README shows where to find the active Plan and explains the difference
+between reviewing, correcting and removing records.
+
 ## 2026-12-01 - README checked against Clear Prose
 
 How it works says which file holds what, and that Steps have only a status. Editing from one session at a time is now a limitation of its own, with the reason. The README and its development notes were checked against the rules of Scoville Clear Prose, and the sentences that made a reader go back were rewritten.

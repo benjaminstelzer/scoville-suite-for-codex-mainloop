@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-15 - Keeping exceptions with their rules
+
+A short example shows how removing a condition can change what an agent does.
+
 ## 2026-12-01 - README checked against Clear Prose
 
 The introduction no longer repeats How it works, and Install names the requirement first. The README and its development notes were checked against the rules of Scoville Clear Prose, and the sentences that made a reader go back were rewritten.

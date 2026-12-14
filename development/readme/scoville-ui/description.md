@@ -1,12 +1,12 @@
 # Scoville UI
 
-Scoville UI builds and audits interfaces with the project's framework and
-design system. It covers wording, hierarchy, responsive layouts and accessible
-interactions. A tidy component tree is a start. People still have to use the
-page.
+A screenshot can tell you whether the Save button is in the right place.
+Try reaching it with the keyboard. Now try saving a form with a missing
+field. Where does the focus go? Can you tell what needs fixing?
 
-It includes specific guidance for plugin-owned WordPress admin pages, using
-Core components and WordPress conventions.
+Scoville UI helps an agent build and review interfaces with the framework
+and design system you already use. For WordPress admin pages that a plugin
+adds, it also covers Core components and WordPress conventions.
 
 Scoville measures chili heat. UI aims for a sharper interface without making
 the user sweat.

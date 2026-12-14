@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-15 - Choosing the right edition
+
+The README explains which Skills come with each edition, how to install
+them together and how to continue work in another session.
+
 ## 2026-12-01 - Clear Prose: the chat rules for your global instructions
 
 The Clear Prose README has a request that adds a short block with the rules for chat answers to the global `CLAUDE.md` or `AGENTS.md`.

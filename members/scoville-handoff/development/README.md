@@ -1,9 +1,8 @@
 # Development
 
-Session transfers exposed how easily a summary loses a blocker or changes the
-force of a decision. A compact continuation template made the needed facts
-explicit, but in a targeted test a preference was still promoted to a requirement.
-The lesson is to preserve what a statement means, not merely its topic. That
-observed limit remains relevant when checking a generated handoff.
+In one test, the next agent received a preference as a requirement.
+The handoff still mentioned the right topic, so a checklist of topics
+would have missed the problem. When you review a handoff, check whether
+“I'd prefer this” still means that the agent has a choice.
 
 The [source](../scoville-handoff/) and tests live in the suite. Install the built package.

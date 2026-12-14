@@ -1,22 +1,28 @@
 # Scoville Setup
 
-Setup shows the Scoville settings that your project actually uses, and it saves
-the changes you request. Models, reasoning levels and Workflow settings stay in
-one project file, with defaults filling the gaps.
+Which model will review the next change? Will Ask consult the advisers
+you picked for this project or use the defaults?
 
-Scoville measures chili heat. Setup lets you choose the seasoning instead of
-discovering it halfway through the meal.
+Scoville Setup shows the settings that apply to your project, including
+defaults for anything you haven't set. It saves changes only when you ask.
+
+The Scoville scale tells me how hot a chili is before I take a bite. I'd
+like to know which model I'm using before a three-hour run, too.
 
 ## How it works
 
-- Showing the settings changes nothing and creates no file.
-- It saves a change only when you ask and leaves unrelated settings alone.
-  An invalid value is rejected before anything is written.
-- Settings live in `.scoville/config.json` in the project: advisers and
-  Claude limits for Ask, and the model and reasoning pairs for Workflow's main chat, Reviewers and Explorers.
-  Setup offers the reasoning levels low, medium, high and xhigh.
-- It changes settings between runs. It doesn't start Workflow, agents or
-  tests, and it can't change the model your chat runs on.
+Setup shows you which settings apply without creating or changing a file.
+Between runs, it can save the changes you request in `.scoville/config.json`.
+
+- **Workflow** has separate settings for the main chat, Reviewers and
+  Explorers. For each, choose a model and a reasoning level (`low`,
+  `medium`, `high` or `xhigh`).
+- **Ask** lets you choose advisers and set limits for Claude calls.
+- **Before saving**, Setup checks your changes and leaves unrelated settings
+  alone.
+
+Setup can't switch the model in an open chat. It doesn't start Workflow,
+other agents or tests.
 
 ## How to use
 
@@ -28,9 +34,10 @@ Use Scoville Setup to show this project's settings.
 Use Scoville Setup to set the Workflow review reasoning to high.
 ```
 
-A configuration from an earlier Codex suite needs one explicit cleanup: ask
-Setup for it and name the main model and reasoning level. Setup asks about
-anything ambiguous and keeps the Ask settings and other unrelated settings.
+If you're upgrading from an earlier Codex suite, ask Setup to clean up
+the old Workflow settings once. Specify the main model and reasoning
+level. Setup asks about anything unclear and keeps your Ask settings
+and other unrelated choices.
 
 ## Install
 
@@ -40,10 +47,11 @@ partial installations aren't supported.
 
 ## Background
 
-Setup grew from the need to keep Ask and Workflow settings consistent without
-editing configuration by hand. The important distinction was between saving a
-setting and having the next operation actually use it. The
-[full instructions](https://github.com/benjaminstelzer/scoville-suite-for-codex-mainloop/blob/main/packages/scoville-setup/scoville-setup/SKILL.md) are what the agent reads.
+Saving a setting is easy. Getting the next run to use the same value
+you just saw on screen is the part that matters. Setup uses the same
+configuration checks as Ask and Workflow.
+
+Read the [instructions the agent follows](https://github.com/benjaminstelzer/scoville-suite-for-codex-mainloop/blob/main/packages/scoville-setup/scoville-setup/SKILL.md).
 
 ## License
 

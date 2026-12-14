@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-15 - Checking your project settings
+
+The README distinguishes the settings you can save for the next run from
+the model you choose in the current chat.
+
 ## 2026-12-01 - README checked against Clear Prose
 
 The first sentence can no longer be read as if the project saved your changes, and the Workflow pairs are named. The README and its development notes were checked against the rules of Scoville Clear Prose, and the sentences that made a reader go back were rewritten.

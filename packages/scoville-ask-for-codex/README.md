@@ -1,32 +1,36 @@
 # Scoville Ask for Codex
 
-Scoville Ask gets independent advice from the advisers you choose and returns
-it to your current task. Use it for a patch review, a second opinion or a
-comparison of approaches.
+If you want a second opinion on a patch, you can ask Astra, Sol, Opus or Fable
+without leaving your Codex chat. Each adviser sees the same question and
+the same evidence. None sees the others' answers.
 
 Scoville measures chili heat. Ask adds a little heat to your assumptions.
 Unanimous agreement is pleasant, but finding the missed problem is more useful.
 
 ## How it works
 
-- It asks the advisers you configured: native Codex agents, or Claude through
-  the Claude CLI.
-- Each adviser gets the same question, scope and evidence, independently and
-  with fresh context.
-- Reviews come back separately and stay attached to their adviser. For a
-  general question Ask can combine the answers.
-- Missing answers and failed starts are shown next to the results. Ask doesn't
-  quietly pick a different adviser.
-- Advisers assess. They change nothing and run no tests. For native agents that
-  is only an instruction - Codex doesn't enforce it. Claude gets Read, Grep
-  and Glob, and web access only if you ask for it or set `claude.web_tools`.
-- For a code review, advisers use Scoville Code and Scoville UI where these
-  are installed beside Ask.
+Choose the advisers for this request or use your project settings. Ask
+starts native Codex agents or contacts Claude through the Claude Code CLI.
+Each adviser starts with fresh context.
+
+- For a review, you get each adviser's findings separately.
+- For a general question, Ask can combine the answers.
+- If an adviser fails to start or doesn't answer, Ask tells you which one.
+  It won't substitute another model.
+
+Advisers may read the code. They may not edit files or run tests.
+For native agents, this is an instruction that Codex doesn't enforce.
+Claude gets Read, Grep and Glob. It gets web access only if you request it
+or enable `claude.web_tools`.
+
+For code reviews, advisers use Scoville Code and Scoville UI if you've
+installed them alongside Ask.
 
 ## What it costs
 
-Each adviser adds model usage, waiting and one agent. Use extra opinions for
-decisions worth checking. You still have to weigh the disagreements.
+Each adviser uses one agent and adds model usage and waiting time.
+A useful question before asking three advisers is whether a disagreement
+would change what you do next.
 
 ## How to use
 
@@ -44,7 +48,8 @@ agents keep their context, and Claude resumes its saved session.
 
 ## Install
 
-Ask needs Python 3.11+ and Codex desktop, online and with native agents.
+Use Codex desktop with native agents and an internet connection. Ask
+also needs Python 3.11 or later.
 
 Use `gpt-6.2-sol` at medium reasoning effort or higher. Below that, steps get
 skipped more often.
@@ -56,7 +61,7 @@ installations aren't supported.
 ### Claude consultations
 
 1. Install [Claude Code](https://code.claude.com/docs/en/setup) if needed and open a terminal.
-2. Run `claude --version`. The `claude` preset (Opus 5.5) needs **2.1.280 or newer**, the `fable` preset (Fable 5.2) **2.1.321 or newer**. For an older version, run `claude update`.
+2. Run `claude --version`. For `claude` (Opus 5.5), you need **2.1.280 or later**. For `fable` (Fable 5.2), you need **2.1.321 or later**. Run `claude update` if your version is older.
 3. Run `claude auth login` and complete sign-in in your browser.
 4. Run `claude auth status` to check that you are signed in.
 
@@ -64,9 +69,10 @@ If Ask later reports an expired session, repeat steps 3 and 4.
 
 ## Configuration
 
-The defaults are in `config.default.json` next to the installed `SKILL.md`.
-Project choices go under `ask` in `.scoville/config.json` at the project root,
-and anything missing falls back to the defaults. Scoville Setup shows and saves your project choices. What you name in a request applies to that call only.
+Ask reads the defaults from `config.default.json` next to `SKILL.md`.
+Project settings go in the `ask` section of `.scoville/config.json` at
+the project root. Use Scoville Setup to view or change them. An adviser
+you name in a request applies only to that call.
 
 The `sol` preset uses `gpt-6.2-sol` at `high`. This example selects Sol and Fable by default and changes only Sol's effort:
 
@@ -79,11 +85,12 @@ The `sol` preset uses `gpt-6.2-sol` at `high`. This example selects Sol and Fabl
 }
 ```
 
-Project settings override the defaults one field at a time. The adviser list
-is the exception: it replaces the default list completely. For an adviser of
-your own, add an ID, route,
-exact model and effort under `advisers`. By default, the `claude` block limits
-each Claude call to 10 USD and one hour, without web tools.
+Ask keeps the default for each field you leave out. If you supply a list
+of advisers, it replaces the entire default list. To add your own adviser,
+specify the ID, route, exact model and reasoning effort under `advisers`.
+
+By default, the `claude` settings limit each call to 10 USD and one hour.
+Web tools are off.
 
 ## Limitations
 
@@ -102,10 +109,11 @@ stops, reports the failure and keeps its progress for the next run.
 
 ## Background
 
-In early versions, collecting answers and asking follow-up questions was more
-complicated than the question warranted.
+In early versions, getting the answers back into the original chat
+sometimes took more explaining than the question itself. You can now
+follow up with the same adviser without starting the conversation again.
 
-The [full instructions](https://github.com/benjaminstelzer/scoville-suite-for-codex-mainloop/blob/main/packages/scoville-ask-for-codex/scoville-ask-for-codex/SKILL.md) are what the agent reads.
+Read the [instructions the agent follows](https://github.com/benjaminstelzer/scoville-suite-for-codex-mainloop/blob/main/packages/scoville-ask-for-codex/scoville-ask-for-codex/SKILL.md).
 Sources: [Codex Skills](https://learn.chatgpt.com/docs/build-skills) and the
 [Claude Code CLI reference](https://code.claude.com/docs/en/cli-reference).
 

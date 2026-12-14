@@ -1,15 +1,13 @@
 # Development
 
-The [source](../scoville-clear-prose/) is kept in the suite. Install the built package.
+Start with [the Skill instructions](../scoville-clear-prose/SKILL.md) if
+you want to see how the agent chooses its guidance. To use the Skill,
+install the built package.
 
-The Skill has two parts. `SKILL.md` is read in every session and holds what the
-model needs for its own answers, messages and reports. `references/texts.md` is
-read only when the user asks for a text, a revision or a critique of a text. It
-holds the rules for revisions, for writing from notes, for length and for kinds
-of text, and the habits that remained in such texts for each model. For Claude
-Opus 5.5, Claude Fable 5.2 and the GPT-6 models, `SKILL.md` also points to a
-list in `references/` that the model reads in every session. Each of these
-three lists holds the habits that remained under the general rules.
+I kept the guidance for writing or revising someone else's text in
+`references/texts.md`. A short answer about a bug rarely needs all the
+rules for editing an article. A revision does. The model references cover
+habits that still showed up after I added the general rules.
 
 ## Sources
 

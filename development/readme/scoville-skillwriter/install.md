@@ -1,4 +1,4 @@
 ## Install
 
-Needs filesystem access and OpenAI's Skill Creator in Codex. A standalone prompt needs no
-Skill Creator.
+To work on a Skill, the agent needs file access and OpenAI's Skill Creator
+in Codex. For a standalone prompt, you can skip Skill Creator.

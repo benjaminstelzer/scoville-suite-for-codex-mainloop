@@ -1,3 +1,4 @@
 ## Install
 
-Ask needs Python 3.11+ and Codex desktop, online and with native agents.
+Use Codex desktop with native agents and an internet connection. Ask
+also needs Python 3.11 or later.

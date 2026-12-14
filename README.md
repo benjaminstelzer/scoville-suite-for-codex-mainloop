@@ -1,40 +1,41 @@
 # Scoville Suite for Codex Mainloop
 
-Scoville keeps planning, implementation and checks in your current Codex chat.
-Workflow takes a Plan through its Steps exactly as written: read-only Explorer
-subagents investigate questions, and fresh Reviewer subagents check the work.
+Give Codex a Plan and tell it how far to go. The agent in your current
+chat writes the code, checks the result and records progress one Step at
+a time. A fresh reviewer checks each change. You can ask a question or
+stop the work in the same chat.
 
-Scoville is the scale for chili heat. These Skills aim for sharper work and
-less diluted context. Adding more instructions is easy. Keeping the useful
-ones is the point.
+This edition needs Codex desktop. For Claude Code and other Agent Skills
+hosts, use [Scoville Suite](https://github.com/benjaminstelzer/scoville-suite).
+That edition leaves out Workflow, Ask and Setup.
 
-This edition is for Codex desktop. For Claude Code and other Agent Skills
-hosts there is [Scoville Suite](https://github.com/benjaminstelzer/scoville-suite),
-without Workflow, Ask and Setup.
+Scoville measures chili heat. Adding more instructions to an agent is
+easy. Figuring out which ones actually help takes a little longer.
 
 | Skill | What it does |
 | --- | --- |
-| [Workflow](members/scoville-workflow-for-codex/README.md) | Takes a Plan through implementation and independent review in your current chat. |
-| [Code](members/scoville-code/README.md) | Keeps implementation, debugging and review tied to the result you asked for. |
-| [Plan](members/scoville-plan/README.md) | Keeps goals, decisions and progress in the repository so longer work survives the next conversation. |
+| [Workflow](members/scoville-workflow-for-codex/README.md) | Works through a Plan in the current chat and assigns independent reviews. |
+| [Code](members/scoville-code/README.md) | Finds the cause of a bug, implements changes and checks the result. |
+| [Plan](members/scoville-plan/README.md) | Records what you've decided, what you've finished and what's still open. |
 | [UI](members/scoville-ui/README.md) | Builds and audits interfaces with the project's framework and design system. |
-| [Handoff](members/scoville-handoff/README.md) | Transfers the work state, not the whole conversation. |
+| [Handoff](members/scoville-handoff/README.md) | Gives you a prompt to continue unfinished work in another chat. |
 | [Ask](members/scoville-ask-for-codex/README.md) | Gets independent advice from the advisers you choose. |
 | [Setup](members/scoville-setup/README.md) | Shows and saves the project's Scoville settings. |
 | [Project Context Cleanup](members/scoville-project-context-cleanup/README.md) | Adds and revises project rules without losing what made them useful. |
-| [Skillwriter](members/scoville-skillwriter/README.md) | Writes and reviews Skills and reusable prompts for current frontier models. |
+| [Skillwriter](members/scoville-skillwriter/README.md) | Helps you write and review Skills and reusable prompts. |
 | [Clear Prose](members/scoville-clear-prose/README.md) | Writes German and English text that you follow on the first reading. |
 
 ## Install
 
-The suite needs Codex desktop with native agents. If Ask
-consults Claude, it also needs a signed-in Claude Code CLI. The bundled helpers need Python 3.11+ - without it,
-the affected step stops and says so.
+Use Codex desktop with native agents. If you want Ask to consult Claude,
+install the Claude Code CLI and sign in. The bundled helpers need
+Python 3.11 or later. If Python is missing, the agent stops at the step
+that needs it and tells you why.
 
 Use `gpt-6.2-sol` at medium reasoning effort or higher. Below that, steps get
 skipped more often.
 
-Ask your agent host:
+Give your agent this request.
 
 ```text
 Install and enable the complete suite for all my projects from the packages/ directory of https://github.com/benjaminstelzer/scoville-suite-for-codex-mainloop.
@@ -51,14 +52,16 @@ agent limit - see [Workflow](members/scoville-workflow-for-codex/README.md#limit
 
 ### Upgrading
 
-Replace the installed copies with the complete packages of the suite you
-chose. Your project settings and unrelated Skills stay.
+Update all the Skills in your edition together. Keep your project settings
+and leave unrelated Skills in place.
 
-Coming from an earlier Codex suite: finish and commit the current Work Item
-first. Then install Mainloop, reload and ask Setup to show the project's
-settings. If it reports old Workflow settings, ask it for a cleanup and name
-the main model and reasoning level. Commit the changed settings file if it is
-tracked.
+If you're moving from an earlier Codex suite, finish and commit your
+current Work Item first. Then install Mainloop, reload Codex and ask Setup
+to show your project settings.
+
+If Setup finds old Workflow settings, ask it to clean them up and specify
+the main model and reasoning level. If Git tracks the settings file,
+commit the updated file.
 
 ## Configuration
 
@@ -70,12 +73,11 @@ them.
 
 ## Background
 
-Scoville grew from a frustrating pattern in real software projects: an agent
-could follow plenty of rules and still lose the goal between planning,
-implementation and review. Every idea is tested and then used in real
-workflows on large projects, and what those show goes into the next revision.
-The [development notes](https://github.com/benjaminstelzer/scoville-suite-for-codex-mainloop/blob/main/docs/README.md)
-tell the longer story.
+I started building these Skills because an agent could follow every rule
+I gave it and still miss the point of the task. I try changes in my own
+projects and turn recurring problems into test cases. The
+[development notes](https://github.com/benjaminstelzer/scoville-suite-for-codex-mainloop/blob/main/docs/README.md)
+explain which ideas helped and which ones mostly added work.
 
 ## Developer links
 

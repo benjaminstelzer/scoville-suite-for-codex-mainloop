@@ -1,4 +1,4 @@
-Ask your agent host:
+Give your agent this request.
 
 ```text
 Install and enable the complete suite for all my projects from the packages/ directory of {{ include: suite.repository }}.
@@ -15,11 +15,13 @@ agent limit - see [Workflow](members/scoville-workflow-for-codex/README.md#limit
 
 ### Upgrading
 
-Replace the installed copies with the complete packages of the suite you
-chose. Your project settings and unrelated Skills stay.
+Update all the Skills in your edition together. Keep your project settings
+and leave unrelated Skills in place.
 
-Coming from an earlier Codex suite: finish and commit the current Work Item
-first. Then install Mainloop, reload and ask Setup to show the project's
-settings. If it reports old Workflow settings, ask it for a cleanup and name
-the main model and reasoning level. Commit the changed settings file if it is
-tracked.
+If you're moving from an earlier Codex suite, finish and commit your
+current Work Item first. Then install Mainloop, reload Codex and ask Setup
+to show your project settings.
+
+If Setup finds old Workflow settings, ask it to clean them up and specify
+the main model and reasoning level. If Git tracks the settings file,
+commit the updated file.

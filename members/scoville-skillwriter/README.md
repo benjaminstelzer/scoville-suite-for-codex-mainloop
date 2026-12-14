@@ -1,25 +1,30 @@
 # Scoville Skillwriter
 
-Scoville Skillwriter writes and reviews Skills and reusable prompts for current
-frontier models. It keeps the goal, real constraints and useful context while
-cutting repetition and unnecessary ceremony.
+If you have to remind an agent of the same thing on every project, it
+may be worth writing a Skill. Sometimes a few lines in a reusable prompt
+will do.
 
-Scoville measures chili heat. Skillwriter keeps instructions sharp without
-seasoning every sentence with another warning.
+Scoville Skillwriter helps you write or review either one. In a revision,
+it looks for rules you can combine and checks what would get lost if you
+removed one.
+
+Scoville measures chili heat. Another warning in every paragraph is a
+bit much, even for me.
 
 ## How it works
 
-- By default it writes for Claude Opus 5.5, Claude Fable 5.1+, GPT-6.1 Sol+ and
-  GPT-6 Astra+.
-- The intended outcome, activation boundaries, permissions and acceptance
-  criteria survive a revision. It asks only about material changes beyond what
-  you requested or approved.
-- For an approved revision, it keeps the exact state from before the edit for
-  comparison. A review returns findings and edits nothing.
-- It leaves Skill structure, packaging and format validation to the host's
-  Skill Creator.
-- It reports what it found by reading the instructions apart from what a model
-  was actually observed doing.
+By default, Skillwriter writes for Claude Opus 5.5, Claude Fable 5.1+,
+GPT-6.1 Sol+ and GPT-6 Astra+.
+
+- A review leaves the files untouched. You can see which findings came
+  from reading the instructions and which came from watching a model
+  use them.
+- When you approve a revision, the agent keeps the original for comparison.
+  It preserves the goal, when the Skill should run, what it's allowed to do
+  and how to check the result. It asks before making a material change
+  outside the scope you approved.
+- Your host's Skill Creator handles the package structure and checks the
+  format. A standalone prompt doesn't need that step.
 
 ## How to use
 
@@ -31,8 +36,8 @@ Use Scoville Skillwriter to review this Skill for repetition and unclear activat
 
 ## Install
 
-Needs filesystem access and OpenAI's Skill Creator in Codex. A standalone prompt needs no
-Skill Creator.
+To work on a Skill, the agent needs file access and OpenAI's Skill Creator
+in Codex. For a standalone prompt, you can skip Skill Creator.
 
 Use `gpt-6.2-sol` at medium reasoning effort or higher. Below that, steps get
 skipped more often.
@@ -43,11 +48,11 @@ installations aren't supported.
 
 ## Background
 
-Skillwriter grew from maintaining Skills and reusable prompts in real
-projects. Repeated rules and explanations made instructions longer without
-making them clearer.
+When an agent ignored a rule, adding a second explanation was easy.
+After a few rounds of that, the same instruction appeared in several
+places and it was harder to tell when it applied.
 
-The [full instructions](https://github.com/benjaminstelzer/scoville-suite-for-codex-mainloop/blob/main/packages/scoville-skillwriter/scoville-skillwriter/SKILL.md) are what the agent reads.
+Read the [instructions the agent follows](https://github.com/benjaminstelzer/scoville-suite-for-codex-mainloop/blob/main/packages/scoville-skillwriter/scoville-skillwriter/SKILL.md).
 Its [sources](scoville-skillwriter/references/sources-and-evaluation.md) list
 what the writing rules build on.
 

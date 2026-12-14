@@ -1,13 +1,14 @@
 ## How it works
 
-- It starts when you ask for a handoff. Asking for a summary doesn't start it,
-  and neither does a full context window or the end of a session.
-- It uses what the conversation already established and reads only the
-  sources named there. Nothing new gets researched.
-- Writing the handoff leaves the task alone: no edits, builds or tests. The
-  prompt shows the state at the moment you asked.
-- Decisions, permissions and blockers carry over as they were. What nobody
-  knows is written as `unknown`, not guessed. Secrets become `[redacted]`.
-- The prompt ends with one to three next steps. The receiving agent checks
-  the current state before it acts and doesn't take the handoff as new
-  permission.
+Ask for a handoff when you want one. A request for a summary, a full
+context window or the end of a session won't trigger it.
+
+The agent uses the conversation and the sources already named in it.
+It doesn't do new research, edit files, run builds or start tests.
+You get the state of the work at the point when you asked.
+
+- The prompt preserves decisions, permissions and blockers.
+- It marks missing information as `unknown` and replaces secrets with
+  `[redacted]`.
+- It ends with one to three next steps. The next agent has to check the
+  current state before acting. The handoff grants no additional permissions.

@@ -1,32 +1,35 @@
 # Scoville UI
 
-Scoville UI builds and audits interfaces with the project's framework and
-design system. It covers wording, hierarchy, responsive layouts and accessible
-interactions. A tidy component tree is a start. People still have to use the
-page.
+A screenshot can tell you whether the Save button is in the right place.
+Try reaching it with the keyboard. Now try saving a form with a missing
+field. Where does the focus go? Can you tell what needs fixing?
 
-It includes specific guidance for plugin-owned WordPress admin pages, using
-Core components and WordPress conventions.
+Scoville UI helps an agent build and review interfaces with the framework
+and design system you already use. For WordPress admin pages that a plugin
+adds, it also covers Core components and WordPress conventions.
 
 Scoville measures chili heat. UI aims for a sharper interface without making
 the user sweat.
 
 ## How it works
 
-- Hierarchy, controls and wording follow the task and what the design system
-  already has.
-- An approved design stays as it is. States, semantics, input and error
-  recovery get the checks they need.
-- It checks responsive layout, zoom, reading order, contrast, focus and
-  keyboard or touch operation where they apply.
-- The evidence matches the claim: spacing needs a measurement, appearance a
-  viewed render and behavior an actual interaction. Checking a sample doesn't
-  show that the whole page passes.
-- Audits stay read-only, and a local exception stays local instead of becoming a global theme override.
-- On WordPress, it recommends the mechanism that WordPress provides for a
-  surface the plugin doesn't own, such as a Block Editor panel or a metabox.
-- New and changed UI code gets the same review for simplicity and
-  maintainability as other code.
+The agent starts with the task people need to complete. It uses the
+project's existing controls and wording and keeps an approved design intact.
+
+- For spacing, the agent measures the gap. For appearance, it opens the
+  page. For behavior, it tries the interaction. A check on one screen
+  tells you about that screen.
+- Depending on the task, it checks layout at different widths and zoom
+  levels, reading order, contrast, focus, keyboard and touch input,
+  and how people recover from errors.
+- On WordPress screens that the plugin doesn't own, it looks for the
+  extension point WordPress provides, such as a Block Editor panel or a
+  metabox.
+- It keeps a one-off styling change local and reviews new or changed code
+  for simplicity and maintainability.
+
+If you ask for an audit, the agent reports what it found and leaves the
+files alone.
 
 ## What it costs
 
@@ -58,16 +61,16 @@ installations aren't supported.
 
 ## Background
 
-Interface work, including WordPress admin pages, shaped Scoville UI. Repeated problems
-with spacing, alignment and interaction showed why plausible code and a good
-screenshot are not enough. Usability still needs the people who will use the
-product.
+Spacing and alignment problems kept turning up in my projects, including
+WordPress admin pages. Reading the code didn't always reveal them. Even
+after checking the interface myself, I still need the people who use it
+to tell me where they get stuck.
 
-In reviews of 22 interface defects from my own projects, Claude Opus 5.5 found
-12 with Scoville UI and 10 without, and `gpt-6.2-sol` found 9 with Scoville UI
-and 6 to 7 without.
+I used 22 interface defects from those projects to test UI. Claude Opus 5.5
+found 12 with the Skill and 10 without it. `gpt-6.2-sol` found 9 with the
+Skill and 6 to 7 without it.
 
-The [full instructions](https://github.com/benjaminstelzer/scoville-suite-for-codex-mainloop/blob/main/packages/scoville-ui/scoville-ui/SKILL.md) are what the agent reads. The
+Read the [instructions the agent follows](https://github.com/benjaminstelzer/scoville-suite-for-codex-mainloop/blob/main/packages/scoville-ui/scoville-ui/SKILL.md). The
 working rules are in the Skill itself, so routine UI changes don't need web
 research. The [development notes](https://github.com/benjaminstelzer/scoville-suite-for-codex-mainloop/blob/main/members/scoville-ui/development/README.md)
 list the design systems and guidelines these rules come from.

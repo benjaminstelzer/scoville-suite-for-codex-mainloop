@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-15 - Reviewing a prompt or a Skill
+
+The README explains when you need Skill Creator and how to tell what an
+agent observed in a model run from what it inferred by reading a prompt.
+
 ## 2026-12-01 - README checked against Clear Prose
 
 How it works says what the Skill itself does, and the Codex edition names only the Codex requirement. The README and its development notes were checked against the rules of Scoville Clear Prose, and the sentences that made a reader go back were rewritten.

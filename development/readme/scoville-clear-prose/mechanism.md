@@ -1,19 +1,19 @@
 ## How it works
 
-- It loads on its own for prose that a person will read, from a chat answer or
-  a coding report to an email, an essay or a story. It stays out of answers of
-  a few words and of code alone.
-- An answer or a report starts with the result and with any decision the model
-  needs from you. Names and abbreviations that the model made up during the
-  work get explained or replaced.
-- The model keeps "that", articles and linking words where a sentence could be
-  misread without them, spells out the relation in a row of nouns, and splits a
-  sentence that hangs detail after detail on its statement.
-- Where a thing got a verb that belongs to people, or an image stood in for a
-  plain statement, the model says the plain thing.
-- In a revision it is told to change only the passages that cost effort, to
-  keep facts, numbers, the degree of certainty, your terms and the images you
-  chose on purpose, and to add nothing that your text does not state.
-- Claude Opus 5.5, Claude Fable 5.2 and the GPT-6 models each read a short
-  list of their own habits that remained under the general rules.
-- It is not meant to hide that a model wrote the text.
+The agent uses Clear Prose for text people will read, from a quick
+explanation of a bug to a letter, an article or a story. A reply of a
+few words or code alone doesn't need it.
+
+- In an answer or a report, the agent starts with the result. If it needs
+  a decision from you, it tells you what you need to decide.
+- A small word can save you a second reading. Compare “I knew the answer
+  was wrong” with “I knew that the answer was wrong.”
+  The model also checks how far apart the subject and verb are and whether
+  a string of nouns hides the connection between them.
+- In a revision, the agent changes the passages that make you stop and
+  reread. It keeps your terms, figures, deliberate imagery and degree of
+  certainty. “May have caused the error” still has to mean “may.”
+- The model checks for habits specific to the way it writes. For instance,
+  if a report says a check “forgot” something, what exactly went unchecked?
+
+Clear Prose isn't intended to disguise who wrote a text.

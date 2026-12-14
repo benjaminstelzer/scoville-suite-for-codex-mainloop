@@ -1,12 +1,11 @@
 # Scoville Project Context Cleanup
 
-Project rules grow. Unfortunately, clarity does not grow automatically with
-them. This Skill adds or revises the rules you request in
-`AGENTS.md` and
-context in `PROJECT_INDEX.md`, keeping useful information where the next agent
-will find it.
+“Always regenerate the files” is a nice short rule. If the original said
+“only when the schema changes,” you now have a different rule.
 
-Suitable text stays as it is.
+Use Project Context Cleanup to add or revise instructions in
+`AGENTS.md` and project information in
+`PROJECT_INDEX.md`. It keeps passages that already say what you mean.
 
-Scoville measures chili heat. Context Cleanup removes the dilution, not the
-ingredients that made the rules useful.
+The Scoville scale tells you how hot a chili is. A line count tells you
+very little about how useful your project instructions are.

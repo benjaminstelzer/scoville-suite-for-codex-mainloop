@@ -1,8 +1,9 @@
 ## Configuration
 
-The defaults are in `config.default.json` next to the installed `SKILL.md`.
-Project choices go under `ask` in `.scoville/config.json` at the project root,
-and anything missing falls back to the defaults. Scoville Setup shows and saves your project choices. What you name in a request applies to that call only.
+Ask reads the defaults from `config.default.json` next to `SKILL.md`.
+Project settings go in the `ask` section of `.scoville/config.json` at
+the project root. Use Scoville Setup to view or change them. An adviser
+you name in a request applies only to that call.
 
 The `sol` preset uses `gpt-6.2-sol` at `high`. This example selects Sol and Fable by default and changes only Sol's effort:
 
@@ -15,8 +16,9 @@ The `sol` preset uses `gpt-6.2-sol` at `high`. This example selects Sol and Fabl
 }
 ```
 
-Project settings override the defaults one field at a time. The adviser list
-is the exception: it replaces the default list completely. For an adviser of
-your own, add an ID, route,
-exact model and effort under `advisers`. By default, the `claude` block limits
-each Claude call to 10 USD and one hour, without web tools.
+Ask keeps the default for each field you leave out. If you supply a list
+of advisers, it replaces the entire default list. To add your own adviser,
+specify the ID, route, exact model and reasoning effort under `advisers`.
+
+By default, the `claude` settings limit each call to 10 USD and one hour.
+Web tools are off.

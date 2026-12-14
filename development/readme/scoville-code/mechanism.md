@@ -1,20 +1,20 @@
 ## How it works
 
-- Before writing, the agent looks for what the project already has: the
-  function that does the job, the module it belongs in and the way the project
-  builds that kind of thing. It doesn't add a second implementation beside
-  the one that works.
-- It starts from the simplest approach that solves the request. A safeguard, an
-  abstraction or a test needs a situation in this application that calls for it - a local
-  script is not hardened like a payment service.
-- It picks the test that proves the requested behavior and reports that test by name. A bug is
-  confirmed before it is fixed and then covered by a passing test. Behavior
-  whose failure would charge a wrong amount, grant access, lose data or open
-  a security hole also gets a test that is seen failing first. "All tests
-  pass" doesn't count when the relevant test wasn't among them.
-- The report keeps what was observed apart from what remains unverified.
-- Your architecture and project rules come first.
-- Where the host can start a separate agent, a change to code behavior is
-  read once by an agent that hasn't seen the author's reasoning.
-- A review goes through the same points in someone else's change and names
-  the place, the problem and what to use instead.
+- The agent starts with your project rules and the code that already does
+  related work. Before adding a function, it checks whether you have one
+  that does the job.
+- It chooses the simplest solution that meets your requirements. A safeguard,
+  an abstraction or an extra test needs a reason in this project. A local
+  script and a payment service rarely need the same precautions.
+- For a bug, the agent confirms the problem before fixing it and runs a test
+  that covers the fix. If a failure could charge the wrong amount, grant
+  access, lose data or compromise security, the agent must first see that
+  test fail.
+- If the host can start another agent, a fresh reviewer reads each change
+  in behavior without seeing the author's reasoning.
+- The agent names the test it ran, reports what it observed and tells you
+  what it couldn't verify.
+
+When you ask for a review, the agent applies the same checks to the patch.
+For each finding, it shows you where the problem is, why it matters and
+what to change.

@@ -6,8 +6,9 @@ In a saved Codex project:
 Use $scoville-workflow-for-codex to execute the active Scoville Plan in this saved project.
 ```
 
-That call is the only way to start or resume a run - "execute the Plan" on its
-own won't do it. Name a Work Item or a stopping point to limit the scope. You
-can ask questions or stop at any time. Progress and open questions stay in the
-Plan, and a stop isn't completion. Workflow answers in the language of your
+Name `$scoville-workflow-for-codex` to start or resume a run. Saying
+“execute the Plan” alone won't start it. To limit the run, specify a Work
+Item or a stopping point. You can ask questions or stop at any time.
+The agent records progress and open questions in the Plan. Stopping a
+run leaves unfinished work open. Workflow answers in the language of your
 latest message unless you ask for another one.

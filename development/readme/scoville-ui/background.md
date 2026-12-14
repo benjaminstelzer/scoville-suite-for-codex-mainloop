@@ -1,15 +1,15 @@
 ## Background
 
-Interface work, including WordPress admin pages, shaped Scoville UI. Repeated problems
-with spacing, alignment and interaction showed why plausible code and a good
-screenshot are not enough. Usability still needs the people who will use the
-product.
+Spacing and alignment problems kept turning up in my projects, including
+WordPress admin pages. Reading the code didn't always reveal them. Even
+after checking the interface myself, I still need the people who use it
+to tell me where they get stuck.
 
-In reviews of 22 interface defects from my own projects, Claude Opus 5.5 found
-12 with Scoville UI and 10 without, and `gpt-6.2-sol` found 9 with Scoville UI
-and 6 to 7 without.
+I used 22 interface defects from those projects to test UI. Claude Opus 5.5
+found 12 with the Skill and 10 without it. `gpt-6.2-sol` found 9 with the
+Skill and 6 to 7 without it.
 
-The [full instructions]({{ var: contract_url }}) are what the agent reads. The
+Read the [instructions the agent follows]({{ var: contract_url }}). The
 working rules are in the Skill itself, so routine UI changes don't need web
 research. The [development notes]({{ include: suite.repository }}/blob/main/members/scoville-ui/development/README.md)
 list the design systems and guidelines these rules come from.

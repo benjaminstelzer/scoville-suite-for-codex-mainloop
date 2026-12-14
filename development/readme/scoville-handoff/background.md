@@ -1,13 +1,14 @@
 ## Background
 
-Handoff grew out of real transfers that lost blockers, decisions and the
-question of who owned the unfinished changes.
+A summary can tell you exactly what changed and still leave out the one
+thing you need to know before continuing. Who owns the unfinished edits?
+Is the next step waiting for a decision?
 
-On one transfer task with 16 checkpoints, no run without Handoff met them all,
-and every run with it did - `gpt-6.1-sol` in 4 of 4 runs, Claude Opus 5.5 in 3
-of 3.
+I tested one handoff task with 16 checkpoints. Without Handoff, no run met
+all 16. With it, `gpt-6.1-sol` met all 16 in four out of four runs and
+Claude Opus 5.5 in three out of three.
 
-The [full instructions]({{ var: contract_url }}) are what the agent reads.
+Read the [instructions the agent follows]({{ var: contract_url }}).
 Sources: its predecessor Compact Handoff `v1.0.0`,
 [Microsoft SkillOpt](https://github.com/microsoft/SkillOpt),
 [SkillReducer](https://arxiv.org/abs/2603.29919v2), the
