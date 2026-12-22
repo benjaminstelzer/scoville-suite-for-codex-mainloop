@@ -1,9 +1,63 @@
 # Changelog
 
+## 2026-12-22 - What has to stay when you shorten a sentence
+
+You can hear from someone without getting the go-ahead. If the reader
+has to wait for confirmation, the shorter sentence still needs to say so.
+
+Clear Prose now asks whether a listener can follow a German sentence
+all the way to the verb and where the emphasis falls in English. When
+you revise a longer text, you can ask for a second pass that keeps the
+original for comparison. The README also shows how to ask someone else
+to read a draft without telling them what you meant.
+
+The guidance for Claude Opus now covers 5.6. A later minor version can
+use earlier writing tips from the same model line when they fit the
+text. Procedures tied to an exact model still require that model.
+
 ## 2026-12-15 - What to keep in a revision
 
 The README shows why a single word can change the meaning of a sentence
 and how to keep the original degree of certainty.
+
+## 2026-12-14 - Choosing the guidance for the active model
+
+Clear Prose now checks which model is answering each request before it
+chooses the writing guidance. If the Codex app identifies only the model
+family, the agent looks up the model in the current thread’s metadata
+without requesting the conversation. If it still cannot identify the
+exact model, it skips the advice specific to that model.
+
+## 2026-12-14 - Suggestions for the first draft
+
+When you ask for a new text, Clear Prose now considers what the reader
+already knows and what they might ask next. If you supply a case, the
+writer can use it to explain how a rule works. GPT-6.2 Sol, GPT-6.3 Astra,
+Claude Opus 5.5 and Claude Fable 5.2 each get a separate suggestion for
+German and English. The writer can use it when it suits the text and voice.
+
+When the model calculates a result, it checks the numbers against your
+source and makes clear what the result refers to. If a conversion would
+require guessing, it keeps the original unit.
+
+## 2026-12-14 - Writing examples in German and English
+
+Clear Prose now chooses from 22 writing tasks. For each task it reads a short
+note in the requested language. Most notes show a passage from a published
+text and explain one choice the writer made. Each excerpt links to its source
+and license.
+
+An explanatory article for a magazine gets the full writing guidance. A new
+explanatory blog post gets the shorter review. For a blog post based on dense
+technical notes, the model starts with what the reader needs to understand
+or do. Opus 5.5 also does this for customer emails. GPT-6.3 Astra has extra
+guidance on attribution in English summaries of a single source.
+
+## 2026-12-06 - A shorter review for new texts from a brief
+
+When you ask for a new story, review, explanatory blog post or short public post, the model uses the brief to write the first draft. It then reads the whole text as its intended reader, checks it against the brief and sources, and reads any corrected passages in context before sending it.
+
+Revisions, source summaries, critiques, arguments, instructions and the model's own answers still use the full guidance. The finished-text check applies in both cases.
 
 ## 2026-12-01 - The chat rules can go into your global instructions
 

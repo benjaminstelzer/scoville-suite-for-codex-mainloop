@@ -1247,8 +1247,16 @@
           "target": "scoville-clear-prose/agents/openai.yaml"
         },
         {
-          "source": "members/scoville-clear-prose/scoville-clear-prose/references/opus-5-5.md",
-          "target": "scoville-clear-prose/references/opus-5-5.md"
+          "source": "members/scoville-clear-prose/scoville-clear-prose/references/draft.md",
+          "target": "scoville-clear-prose/references/draft.md"
+        },
+        {
+          "source": "members/scoville-clear-prose/scoville-clear-prose/references/full.md",
+          "target": "scoville-clear-prose/references/full.md"
+        },
+        {
+          "source": "members/scoville-clear-prose/scoville-clear-prose/references/opus-5-6.md",
+          "target": "scoville-clear-prose/references/opus-5-6.md"
         },
         {
           "source": "members/scoville-clear-prose/scoville-clear-prose/references/fable-5-2.md",
@@ -1259,8 +1267,100 @@
           "target": "scoville-clear-prose/references/gpt-6-2-sol.md"
         },
         {
+          "source": "members/scoville-clear-prose/scoville-clear-prose/references/astra-6-3-en-summary.md",
+          "target": "scoville-clear-prose/references/astra-6-3-en-summary.md"
+        },
+        {
           "source": "members/scoville-clear-prose/scoville-clear-prose/references/texts.md",
           "target": "scoville-clear-prose/references/texts.md"
+        },
+        {
+          "source": "members/scoville-clear-prose/scoville-clear-prose/references/examples/blog.md",
+          "target": "scoville-clear-prose/references/examples/blog.md"
+        },
+        {
+          "source": "members/scoville-clear-prose/scoville-clear-prose/references/examples/post.md",
+          "target": "scoville-clear-prose/references/examples/post.md"
+        },
+        {
+          "source": "members/scoville-clear-prose/scoville-clear-prose/references/examples/story.md",
+          "target": "scoville-clear-prose/references/examples/story.md"
+        },
+        {
+          "source": "members/scoville-clear-prose/scoville-clear-prose/references/examples/review.md",
+          "target": "scoville-clear-prose/references/examples/review.md"
+        },
+        {
+          "source": "members/scoville-clear-prose/scoville-clear-prose/references/examples/summary.md",
+          "target": "scoville-clear-prose/references/examples/summary.md"
+        },
+        {
+          "source": "members/scoville-clear-prose/scoville-clear-prose/references/examples/handover.md",
+          "target": "scoville-clear-prose/references/examples/handover.md"
+        },
+        {
+          "source": "members/scoville-clear-prose/scoville-clear-prose/references/examples/email.md",
+          "target": "scoville-clear-prose/references/examples/email.md"
+        },
+        {
+          "source": "members/scoville-clear-prose/scoville-clear-prose/references/examples/instructions.md",
+          "target": "scoville-clear-prose/references/examples/instructions.md"
+        },
+        {
+          "source": "members/scoville-clear-prose/scoville-clear-prose/references/examples/revision.md",
+          "target": "scoville-clear-prose/references/examples/revision.md"
+        },
+        {
+          "source": "members/scoville-clear-prose/scoville-clear-prose/references/examples/critique.md",
+          "target": "scoville-clear-prose/references/examples/critique.md"
+        },
+        {
+          "source": "members/scoville-clear-prose/scoville-clear-prose/references/examples/argument.md",
+          "target": "scoville-clear-prose/references/examples/argument.md"
+        },
+        {
+          "source": "members/scoville-clear-prose/scoville-clear-prose/references/examples/answer.md",
+          "target": "scoville-clear-prose/references/examples/answer.md"
+        },
+        {
+          "source": "members/scoville-clear-prose/scoville-clear-prose/references/examples/progress.md",
+          "target": "scoville-clear-prose/references/examples/progress.md"
+        },
+        {
+          "source": "members/scoville-clear-prose/scoville-clear-prose/references/examples/report.md",
+          "target": "scoville-clear-prose/references/examples/report.md"
+        },
+        {
+          "source": "members/scoville-clear-prose/scoville-clear-prose/references/examples/commit.md",
+          "target": "scoville-clear-prose/references/examples/commit.md"
+        },
+        {
+          "source": "members/scoville-clear-prose/scoville-clear-prose/references/examples/pull-request.md",
+          "target": "scoville-clear-prose/references/examples/pull-request.md"
+        },
+        {
+          "source": "members/scoville-clear-prose/scoville-clear-prose/references/examples/comment.md",
+          "target": "scoville-clear-prose/references/examples/comment.md"
+        },
+        {
+          "source": "members/scoville-clear-prose/scoville-clear-prose/references/examples/article.md",
+          "target": "scoville-clear-prose/references/examples/article.md"
+        },
+        {
+          "source": "members/scoville-clear-prose/scoville-clear-prose/references/examples/plan.md",
+          "target": "scoville-clear-prose/references/examples/plan.md"
+        },
+        {
+          "source": "members/scoville-clear-prose/scoville-clear-prose/references/examples/ticket.md",
+          "target": "scoville-clear-prose/references/examples/ticket.md"
+        },
+        {
+          "source": "members/scoville-clear-prose/scoville-clear-prose/references/examples/message.md",
+          "target": "scoville-clear-prose/references/examples/message.md"
+        },
+        {
+          "source": "members/scoville-clear-prose/scoville-clear-prose/references/examples/essay.md",
+          "target": "scoville-clear-prose/references/examples/essay.md"
         }
       ],
       "family": {

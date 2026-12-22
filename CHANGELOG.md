@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-22 - Clear Prose
+
+Clear Prose has new suggestions for sentence rhythm in German and
+English. When you ask for a shorter version, the reader still needs to
+know what has to happen before they can act. The Clear Prose README
+shows how to compare both versions and ask for an independent reading.
+
 ## 2026-12-15 - Choosing the right edition
 
 The README explains which Skills come with each edition, how to install

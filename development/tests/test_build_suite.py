@@ -145,10 +145,31 @@ class BuildTests(unittest.TestCase):
                         self.assertEqual({}, member.get('helper_contracts', {}))
                         self.assertFalse(any(name.startswith(member['name'] + '/scripts/') for name in files))
                     elif member['name'] == 'scoville-clear-prose':
-                        # A prose-only Skill packages its model lists and no runtime machinery.
-                        self.assertEqual({prefix + 'opus-5-5.md', prefix + 'fable-5-2.md', prefix + 'gpt-6-2-sol.md',
-                                          prefix + 'texts.md'},
+                        # The prose Skill packages both writing routes and no runtime machinery.
+                        tasks = ('blog post story review summary handover email instructions revision '
+                                 'critique argument answer progress report commit pull-request comment '
+                                 'article plan ticket message essay').split()
+                        examples = {prefix + 'examples/' + task + '.md' for task in tasks}
+                        self.assertEqual(examples | {prefix + ref + '.md' for ref in (
+                            'opus-5-6', 'fable-5-2', 'gpt-6-2-sol', 'texts', 'draft', 'full', 'astra-6-3-en-summary')},
                                          {name for name in files if name.startswith(prefix)})
+                        entry = files[member['name'] + '/SKILL.md'].decode('utf-8')
+                        for path in examples:
+                            self.assertEqual(entry.count('(' + path.split('/', 1)[1] + ')'), 1, path)
+                            text = files[path].decode('utf-8')
+                            de, en = text.split('## DE\n')[1].split('## EN\n')
+                            for language, section in (('de', de), ('en', en)):
+                                self.assertTrue(section.strip(), path)
+                                if path.endswith('/commit.md') and language == 'de' and '> ' not in section:
+                                    # The German commit note gives guidance without quoting a message.
+                                    self.assertIn('Änderung', section)
+                                    continue
+                                self.assertIn('**Human ', section, path)
+                                self.assertIn('https://creativecommons.org/licenses/', section, path)
+                                self.assertEqual(len(re.findall(r'^> ', section, re.M)), 1, path)
+                        for path, data in files.items():
+                            if path.startswith(prefix) and path.endswith('.md'):
+                                self.assertNotRegex(data.decode('utf-8'), r'(?i)counterexample|AI adaptation|\*\*Before\*\*', path)
                         self.assertEqual({}, member.get('helper_contracts', {}))
                         self.assertFalse(any(name.startswith(member['name'] + '/scripts/') for name in files))
                     else:
