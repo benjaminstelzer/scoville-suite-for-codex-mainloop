@@ -86,7 +86,7 @@ Shipped settings, generated from their canonical file:
   "presets": {
     "astra": {"route": "native", "model": "gpt-6.2-astra", "effort": "high"},
     "sol": {"route": "native", "model": "gpt-6.2-sol", "effort": "high"},
-    "claude": {"route": "claude-cli", "model": "claude-opus-5-5", "effort": "high"},
+    "claude": {"route": "claude-cli", "model": "claude-opus-5-6", "effort": "high"},
     "fable": {"route": "claude-cli", "model": "claude-fable-5-2", "effort": "medium"}
   },
   "claude": {

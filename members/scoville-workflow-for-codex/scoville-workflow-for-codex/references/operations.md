@@ -36,7 +36,10 @@ On activation and on authorized resumption, run dispatch's `--role main` check
 of this session's actual model and effort against the configured main pair.
 Repeat it only when that pair changed, the host visibly changed the model or
 the verified result is lost. Between unchanged Steps keep the verified
-result. On an unknown or mismatching result, do not implement until it is resolved; planning and clarification continue. Do not
+result. If verification fails or the pairs differ, pause implementation.
+Report the configured and observed model and effort, marking missing values
+as unknown. Follow the correction steps in dispatch and verify again.
+Planning and clarification may continue. Do not
 promise to detect a model change the host does not show.
 
 Native child operations:

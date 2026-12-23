@@ -51,6 +51,7 @@ class HelperContractTests(unittest.TestCase):
                     owner = rule.get('policy', 'SKILL.md')
                     expected_owner = ('references/output-delivery.md' if helper == 'scripts/check_text_size.py'
                                       else {'scoville-ask-for-codex': 'references/configuration.md',
+                                            'scoville-clear-prose': 'references/rhythm.md',
                                             'scoville-workflow-for-codex': 'references/operations.md'}.get(member['name'], 'SKILL.md'))
                     self.assertEqual(expected_owner, owner)
                     policy = builder.helper_policy(member, owner).encode()

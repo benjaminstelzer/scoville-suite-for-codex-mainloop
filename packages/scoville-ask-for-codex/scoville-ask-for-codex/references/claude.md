@@ -5,8 +5,9 @@ request `prepare` returned. It wraps the bundled Claude adapter, sends the
 question through stdin and uses the explicit workspace, model, effort and
 budget.
 
-Claude must already be available and authenticated. Opus 5.5 requires Claude
-Code 2.1.280 or newer and Fable 5.2 requires 2.1.321 or newer. If a call fails
+Claude must already be available and authenticated. The Claude adviser defaults
+to Opus 5.6. Use a CLI and account that support the requested model.
+Fable 5.2 requires Claude Code 2.1.321 or newer. If a call fails
 on the model or an option, check `claude --version` and report an older
 installation. Run `claude update` only
 when the user authorized installing or updating Claude Code in this session;

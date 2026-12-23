@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-23 - Model recommendation
+
+The README now recommends Claude Opus 5.6 for this Skill.
+
 ## 2026-12-15 - Keeping exceptions with their rules
 
 A short example shows how removing a condition can change what an agent does.

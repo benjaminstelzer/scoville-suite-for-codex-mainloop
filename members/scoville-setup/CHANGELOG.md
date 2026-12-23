@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-23 - Claude adviser preset
+
+When you set up Ask, the bundled Claude preset now points to Opus 5.6.
+
 ## 2026-12-15 - Checking your project settings
 
 The README distinguishes the settings you can save for the next run from

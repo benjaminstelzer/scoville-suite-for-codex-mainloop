@@ -265,7 +265,7 @@ class AskBehaviorTests(unittest.TestCase):
             "overrides": {"advisers": ["sol", "claude", "fable"]}})["config"]["advisers"]
         self.assertEqual([(a["id"], a["model"], a["effort"]) for a in selected], [
             ("sol", "gpt-6.2-sol", "high"),
-            ("claude", "claude-opus-5-5", "high"),
+            ("claude", "claude-opus-5-6", "high"),
             ("fable", "claude-fable-5-2", "medium"),
         ])
         explicit = ask.resolve({"overrides": {"advisers": [

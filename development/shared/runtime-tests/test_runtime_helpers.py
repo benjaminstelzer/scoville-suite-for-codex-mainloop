@@ -16,6 +16,7 @@ import unittest
 ROOT = Path(__file__).resolve().parents[1]
 INPUT = json.loads((ROOT / 'runtime-input.json').read_text(encoding='utf-8'))
 KNOWN = {
+    'scoville-clear-prose': {'rhythm.py'},
     'scoville-plan': {'select_context.py', 'validate_profile.py', 'markdown_structure.py'},
     'scoville-workflow-for-codex': {'build_dispatch_prompt.py', 'resolve_model_pair.py',
         'workflow_settings.py', 'scoville_config.py',
@@ -324,6 +325,56 @@ Evidence: []
                 self.assertEqual({Path(p).name for p in registered if p.startswith(member + '/')}, KNOWN[member])
         for name, expected in INPUT['test_assets'].items():
             self.assertEqual(hashlib.sha256((ROOT / name).read_bytes()).hexdigest(), expected)
+
+    def test_rhythm_passage_and_draft_comparison(self):
+        examples = {
+            'de': ('Wir holen den Schlüssel ab. Wir bringen den Schlüssel zurück.',
+                   'Wir holen den Schlüssel ab und bringen ihn zurück.'),
+            'en': ('We pick the key up. We bring the key back.',
+                   'We pick the key up and bring it back.'),
+        }
+        for package in packages('scoville-clear-prose'):
+            for lang, (pair, joined) in examples.items():
+                with self.subTest(package=package, language=lang):
+                    passage = pair + ' ' + pair
+                    original = self.project / 'Entwurf ä.md'
+                    alternate = self.project / 'Alternative.md'
+                    script = 'rhythm.py'
+                    original.write_bytes(passage.encode('utf-8-sig'))
+                    args = (package, script, original, '--lang', lang)
+                    for bad in (None, b'\xff'):
+                        if bad is None:
+                            alternate.unlink(missing_ok=True)
+                        else:
+                            alternate.write_bytes(bad)
+                        error = self.run_cli(*args, '--compare', alternate, ok=False, raw=True,
+                                             env=dict(os.environ, PYTHONUTF8='1'))
+                        self.assertEqual(error.stdout, '')
+                        self.assertIn('--compare', error.stderr)
+                        self.assertIn(alternate.name, error.stderr)
+                        self.assertIn('UTF-8', error.stderr)
+                    alternate.write_text(joined + ' ' + pair, encoding='utf-8')
+                    measured = self.run_cli(*args)
+                    self.assertEqual(measured['status'], 'review')
+                    hit, = measured['passages']
+                    self.assertEqual(passage[hit['start']:hit['end']], hit['passage'])
+                    for mode, field in [('--agent', 'question'), ('--alternative', 'instruction')]:
+                        review = self.run_cli(*args, mode)
+                        self.assertEqual(review['passages'], [hit['passage']])
+                        self.assertTrue(review[field])
+                    result = self.run_cli(*args, '--compare', alternate)
+                    self.assertEqual(result['lengths_before'], measured['lengths'])
+                    self.assertEqual(result['metrics']['sentences']['delta'], -1)
+                    self.assertEqual(result['revision_status'], 'too_little_context')
+                    self.assertGreater(result['metrics']['longest']['delta'], 0)
+                    self.assertEqual(original.read_bytes(), passage.encode('utf-8-sig'))
+                    context = '\n\n' + joined
+                    original.write_text(passage + context, encoding='utf-8')
+                    alternate.write_text(joined + ' ' + pair + context, encoding='utf-8')
+                    full = self.run_cli(*args, '--compare', alternate)
+                    for side in ('before', 'after'):
+                        self.assertEqual(full['lengths_' + side],
+                                         result['lengths_' + side] + [len(joined.split())])
 
     def test_plan_valid_invalid_and_selected_context(self):
         self.profile()

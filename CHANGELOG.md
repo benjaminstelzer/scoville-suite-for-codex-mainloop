@@ -1,5 +1,24 @@
 # Changelog
 
+## 2026-12-23 - Claude, Code and Workflow
+
+The Claude adviser now defaults to Opus 5.6. Scoville Code checks repeated
+work and peak memory across models. In the Codex Mainloop edition, Workflow
+explains how to correct a mismatch between the active model or reasoning
+effort and your settings.
+
+## 2026-12-23 - How Clear Prose checks sentence rhythm
+
+For new explanatory articles and personal essays in several paragraphs,
+Clear Prose uses shorter instructions. In German, it reads a longer
+example and suggests how to explain each step in everyday words. In
+English, it starts from your brief without an example.
+
+A local script for Python 3.11 or later checks sentence lengths. If it
+flags a passage, the agent tries a second version and compares both in
+context. It checks the facts and keeps the original if the change makes
+the explanation harder to follow or changes your voice.
+
 ## 2026-12-22 - Clear Prose
 
 Clear Prose has new suggestions for sentence rhythm in German and

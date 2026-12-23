@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-23 - Claude adviser
+
+The Claude preset now requests Opus 5.6. Your local adviser settings still
+apply if you chose a different model.
+
 ## 2026-12-15 - Choosing advisers
 
 The README explains which settings apply to a single question, how project

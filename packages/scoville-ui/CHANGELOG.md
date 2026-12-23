@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-23 - Model recommendation
+
+The README now recommends Claude Opus 5.6 for this Skill.
+
 ## 2026-12-15 - Checking a form in use
 
 The README uses a Save button and a missing field to show which questions

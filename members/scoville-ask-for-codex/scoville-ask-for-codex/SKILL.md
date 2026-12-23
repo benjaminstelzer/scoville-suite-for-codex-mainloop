@@ -1,7 +1,7 @@
 ---
 name: scoville-ask-for-codex
 description: "Ask configured advisers for independent advice or reviews from Codex, through fresh Codex subagents or Claude CLI. Use when the user requests an Ask consultation, a second opinion or a review by named advisers."
-compatibility: "Codex desktop online, Python 3.11+ and filesystem access. Native advisers require collaboration agent tools. Claude advisers require authenticated Claude Code CLI; Opus 5.5 requires CLI 2.1.280+, Fable 5.2 requires 2.1.321+."
+compatibility: "Codex desktop online, Python 3.11+ and filesystem access. Native advisers require collaboration agent tools. Claude advisers require an authenticated Claude Code CLI that supports the selected model. Fable 5.2 requires 2.1.321+."
 ---
 
 # Scoville Ask for Codex

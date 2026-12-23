@@ -1,5 +1,26 @@
 # Changelog
 
+## 2026-12-23 - A second version of one passage
+
+When you ask for a new explanatory article or personal essay in several
+paragraphs, Clear Prose now uses a shorter set of writing instructions.
+For German, it reads a longer passage from an article or essay first.
+For English, it skips the example.
+
+The German guidance suggests explaining what happens in familiar words
+and moving a detail if the reader loses track of the verb. In a personal
+essay, it asks the writer to stay close to what they remember.
+
+The agent keeps the first draft. If the local Python script flags a run
+of similar sentences, the agent tries a second version of that passage.
+It compares sentence lengths in the passage and the whole text, then
+checks the wording and facts against your brief. The original can stay.
+
+Only the rhythm check needs Python 3.11 or later. If the writing session
+has no shell, the host can run the script and send the passage back for
+revision. The script measures sentence lengths. It can't tell you whether
+a reader understood the text.
+
 ## 2026-12-22 - What has to stay when you shorten a sentence
 
 You can hear from someone without getting the go-ahead. If the reader

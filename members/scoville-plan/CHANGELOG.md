@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-23 - Model recommendation
+
+The README now recommends Claude Opus 5.6 for this Skill.
+
 ## 2026-12-15 - Picking up a Plan
 
 The README shows where to find the active Plan and explains the difference

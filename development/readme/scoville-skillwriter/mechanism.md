@@ -1,6 +1,6 @@
 ## How it works
 
-By default, Skillwriter writes for Claude Opus 5.5, Claude Fable 5.1+,
+By default, Skillwriter writes for Claude Opus 5.6, Claude Fable 5.1+,
 GPT-6.1 Sol+ and GPT-6 Astra+.
 
 - A review leaves the files untouched. You can see which findings came

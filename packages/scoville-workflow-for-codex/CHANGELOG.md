@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-23 - When the active model differs from your settings
+
+If the model or reasoning effort differs from your settings, Workflow
+shows both values and explains what to change before work continues.
+
 ## 2026-12-15 - Starting a run and reviewing the result
 
 The README explains how to start or resume a run and when a second

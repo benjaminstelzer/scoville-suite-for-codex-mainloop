@@ -29,7 +29,12 @@ compares this session's actual model and effort with the main pair. It
 reads them from the session's own record: CODEX_THREAD_ID, session_meta,
 task_started and turn_context. Configuration, self-report and user
 confirmation alone are not that proof. Keep its session_path for later
-required checks through `--session-path`. The host pair is changed in Codex, not by Setup; Setup only stores the configured pair.
+required checks through `--session-path`. If the pairs differ,
+show both and explain how to select the configured model and effort in
+Codex. If the stored choice needs changing, use Setup between runs with
+the user's approval. Setup cannot change the active host session. If the
+session evidence is missing, report what is unknown and obtain the current
+session's record. Repeat the main check before implementation.
 
 Use the fixed main, review and explore pairs; neither routes nor Steps select
 models. The main-task helper compares an existing `[execute: ...]` annotation,

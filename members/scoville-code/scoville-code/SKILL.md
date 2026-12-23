@@ -100,6 +100,14 @@ rules as your own code.
 
 ## 2. Design and write
 
+When custom code is involved, check whether a project or native operation
+already preserves the required behavior and cost bounds. Count work across
+one user action, including repeated callbacks and paths where a cached
+result has expired or cannot be reused. When intermediate results coexist,
+estimate peak memory, counting shared data once and separate copies in full.
+These checks add no reporting requirement and by themselves justify
+neither a finding nor a change.
+
 {{ include: rules.preserve_existing }}
 
 {{ include: rules.code_quality }}

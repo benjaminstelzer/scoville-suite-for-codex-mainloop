@@ -145,15 +145,22 @@ class BuildTests(unittest.TestCase):
                         self.assertEqual({}, member.get('helper_contracts', {}))
                         self.assertFalse(any(name.startswith(member['name'] + '/scripts/') for name in files))
                     elif member['name'] == 'scoville-clear-prose':
-                        # The prose Skill packages both writing routes and no runtime machinery.
+                        # The rhythm check and German passages belong to the long-form route only.
                         tasks = ('blog post story review summary handover email instructions revision '
                                  'critique argument answer progress report commit pull-request comment '
                                  'article plan ticket message essay').split()
                         examples = {prefix + 'examples/' + task + '.md' for task in tasks}
-                        self.assertEqual(examples | {prefix + ref + '.md' for ref in (
-                            'opus-5-6', 'fable-5-2', 'gpt-6-2-sol', 'texts', 'draft', 'full', 'astra-6-3-en-summary')},
+                        passages = {prefix + 'examples/' + genre + '-de.md' for genre in ('article', 'essay')}
+                        self.assertEqual(examples | passages | {prefix + ref + '.md' for ref in (
+                            'opus-5-6', 'fable-5-2', 'gpt-6-2-sol', 'texts', 'draft', 'full',
+                            'astra-6-3-en-summary', 'rhythm', 'python-discovery')},
                                          {name for name in files if name.startswith(prefix)})
                         entry = files[member['name'] + '/SKILL.md'].decode('utf-8')
+                        for path in passages:
+                            self.assertEqual(entry.count('(' + path.split('/', 1)[1] + ')'), 1, path)
+                            text = files[path].decode('utf-8')
+                            self.assertIn('https://creativecommons.org/licenses/by/4.0/', text)
+                            self.assertGreaterEqual(len(re.findall(r'^> ', text, re.M)), 2, path)
                         for path in examples:
                             self.assertEqual(entry.count('(' + path.split('/', 1)[1] + ')'), 1, path)
                             text = files[path].decode('utf-8')
@@ -170,11 +177,20 @@ class BuildTests(unittest.TestCase):
                         for path, data in files.items():
                             if path.startswith(prefix) and path.endswith('.md'):
                                 self.assertNotRegex(data.decode('utf-8'), r'(?i)counterexample|AI adaptation|\*\*Before\*\*', path)
-                        self.assertEqual({}, member.get('helper_contracts', {}))
-                        self.assertFalse(any(name.startswith(member['name'] + '/scripts/') for name in files))
+                        self.assertEqual({'scripts/rhythm.py': {'kind': 'helper', 'policy': 'references/rhythm.md'}},
+                                         member['helper_contracts'])
+                        self.assertIn(member['name'] + '/scripts/rhythm.py', files)
                     else:
                         self.assertIn(prefix + 'shell-commands.md', files)
                         self.assertIn(prefix + 'output-delivery.md', files)
+                    if member['name'] == 'scoville-code':
+                        entry = files['scoville-code/SKILL.md'].decode('utf-8')
+                        for condition in ('project or native operation', 'one user action',
+                                          'expired or cannot be reused', 'peak memory'):
+                            self.assertIn(condition, ' '.join(entry.split()))
+                        for hint in ('sol', 'astra', 'opus', 'fable'):
+                            self.assertNotIn(f'scoville-code/references/{hint}.md', files)
+                            self.assertNotIn(f'references/{hint}.md', entry)
                     if member['name'] == 'scoville-plan':
                         self.assertIn(prefix + 'progress.md', files)
                         self.assertIn(prefix + 'authoring.md', files)

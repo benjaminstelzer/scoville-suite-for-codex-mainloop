@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-23 - Writing for Opus 5.6
+
+Skillwriter now includes Opus 5.6 among the models it writes for by default.
+
 ## 2026-12-15 - Reviewing a prompt or a Skill
 
 The README explains when you need Skill Creator and how to tell what an

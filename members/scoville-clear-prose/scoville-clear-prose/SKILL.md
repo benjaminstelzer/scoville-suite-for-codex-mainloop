@@ -1,7 +1,7 @@
 ---
 name: scoville-clear-prose
 description: "Required for all prose. Open SKILL.md before writing or revising any German or English text for a person to read: essays, blog posts, emails, stories, chat answers, coding updates, final reports. Skip few-word replies and code alone."
-compatibility: "Agent Skills host. Model-specific guidance for Claude Opus 5.6, Claude Fable 5.2 and GPT-6 models (including GPT-6.2 Sol and GPT-6.3 Astra); other models use the general rules. Developed for Claude Code and Codex."
+compatibility: "Agent Skills host. Local rhythm measurement requires Python 3.11+ with the standard library. Model-specific guidance for Claude Opus 5.6, Claude Fable 5.2 and GPT-6 models (including GPT-6.2 Sol and GPT-6.3 Astra). Developed for Claude Code and Codex."
 ---
 
 # Clear prose
@@ -18,7 +18,7 @@ For every request, before choosing any route, reference or example, identify the
 2. If you have only a family or no model, query the current session’s metadata where available. In the Codex app, read your own `CODEX_THREAD_ID` from the environment and call `read_thread` with that ID as `threadId` and `includeTurns: false`. Verify that `thread.id` matches and extract only `thread.model`. Keep session details private.
 3. If the exact model remains unknown, keep only the family the host or system confirms. A model named by the user can express a writing preference. It does not identify the runtime. Never guess a variant, use a parent thread or configured default, search logs or ask another model.
 
-Reuse the confirmed identity for this request on both routes and in other active Skills. Apply shared guidance and any confirmed family guidance.
+Reuse the confirmed identity for this request on every route and in other active Skills. Apply shared guidance and any confirmed family guidance for the chosen route.
 
 For optional writing tips, use the exact match first. On a later minor version of the same model line and major version, you may consult the nearest earlier tips only for a problem visible in the text. Compare version numbers as integers by part. Opus 5.10 follows Opus 5.6. Keep Opus, Fable, Sonnet, Sol and Astra distinct. Without a match, use only shared and confirmed family guidance.
 
@@ -28,7 +28,25 @@ Model-specific procedures require the exact confirmed model. The exception for o
 
 **English summary of a single source.** If any part of the request asks for one, use the full guidance. Read [references/astra-6-3-en-summary.md](references/astra-6-3-en-summary.md) in addition only for confirmed GPT-6.3 Astra (`gpt-6.3-astra`).
 
-For each distinct text, read only its chosen route and the one matching task example where available. First check what the user asks the text to do. Source summaries, revisions, text critique, arguments and instructions someone must follow use the full guidance, even when the result is a blog post or another short text.
+Choose separately for each text and target language. Source summaries, revisions, text critique, arguments and instructions someone must follow use the full guidance, even in article, essay or blog form.
+
+### New explanatory articles and personal essays in several paragraphs
+
+For a new explanatory article or personal essay from a brief that develops a thought over several paragraphs, use this section after the priorities above. An explicit blog post follows the other routes below. Keep the shared rules on [disclosure](#decide-what-belongs-in-the-text) and [calculations](#results-you-calculate). Skip the other writing guidance, model tips and task examples.
+
+Before drafting in German, read just the [article](references/examples/article-de.md) or [essay](references/examples/essay-de.md) passage for that genre. Notice how the sentences sound together. Do not copy or paraphrase the passage or use it as a source of facts. For English, read no example.
+
+Write for the reader the user has in mind. What do they already know? What would they want to know next? Keep the writer's voice and the requested tone.
+
+Phrase a whole thought at a time in words that go naturally together in the requested language. Listen to the pauses and stresses as one sentence follows another. Can the reader follow the thought on the first reading?
+
+In German, try the words the writer would use to tell this reader about it in person. In an explanation, start from something the reader knows and use a concrete verb to show what happens. If a detail interrupts the thought, try moving it after the verb. Give the reader time to follow each step, even when several fit in one sentence. In a personal essay, stay close to what the writer remembers and how they tell it.
+
+Use the brief and sources for facts and personal experiences. Keep quotations exact. Preserve who said what, the conditions that apply and what remains uncertain.
+
+Keep the complete first draft. Then follow [the rhythm check](references/rhythm.md) before delivery. If the host handles measurement, return the draft as requested and follow the check when the host returns the results. A request to try an alternative for a measured passage continues this check.
+
+### Other routes
 
 For a new explanatory article or blog post from a brief, after applying the priorities above, choose by publication format.
 
@@ -43,7 +61,7 @@ Choose for each text requested now. For a text using the short guidance, apply d
 
 ## Decide what belongs in the text
 
-On either route, consider what the reader already knows, what they need to understand or do, and what they may infer from what you say or leave out. Distinguish the context you need to write from the information the reader needs.
+On every route, consider what the reader already knows, what they need to understand or do, and what they may infer from what you say or leave out. Distinguish the context you need to write from the information the reader needs.
 
 When writing for someone else, include private details or background the user intends to share, such as illness as the reason for cancelling. Keep other private circumstances, motives, negotiating limits and internal deliberations to yourself. Even when expressing empathy, avoid implying a judgment or frustration from background notes unless the user intends to convey it. In a revision, preserve the author’s intended disclosures.
 
@@ -51,7 +69,7 @@ Flag doubtful disclosures and potentially misleading omissions to the user. Tell
 
 ## Suggestions for drafting a new text
 
-On either route, draw on these suggestions where they fit the request and the writer’s voice.
+On the draft.md and full.md routes, draw on these suggestions where they fit the request and the writer’s voice.
 
 What would the reader want to know next? Try phrasing a whole thought at a time in words that go naturally together in the requested language. Listen to the rhythm as one sentence follows another. In German, when a verb comes at the end of a clause, can a listener follow the thought all the way to that verb? In English, does the stress fall naturally on the words that carry the point?
 
@@ -78,11 +96,11 @@ Start with what the reader needs to understand or do. As you draw each fact from
 
 ## Results you calculate
 
-On either route, make clear what each result you calculate refers to and which unit applies. Keep the original unit if conversion would require guessing at missing information. During the draft review, recalculate from the source values and check that the result agrees with the figures and reference points in the text, including the endpoints of any interval. Show the calculation only when it serves the request.
+On every route, make clear what each result you calculate refers to and which unit applies. Keep the original unit if conversion would require guessing at missing information. During the draft review, recalculate from the source values and check that the result agrees with the figures and reference points in the text, including the endpoints of any interval. Show the calculation only when it serves the request.
 
 ## Examples for the current task
 
-For all models on both routes, read the example file for each text’s main task before writing, revising or critiquing it. For a summary in a blog, choose the summary. Skip this step if no task fits.
+On the draft.md and full.md routes, all models read the example file for each text’s main task before writing, revising or critiquing it. For a summary in a blog, choose the summary. Skip this step if no task fits.
 
 Use the section for the requested language. Use only the writing choice described in the note, where it helps the reader. The human excerpts include translations, fragments and teaching examples. Follow the notes about their limits. Keep the examples out of the result and preserve the requested voice, facts and format.
 

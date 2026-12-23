@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-23 - Checking the work behind one action
+
+All models now check the same things when custom code is involved. Can an
+existing operation do the job? How often does the code run for one action?
+How much memory is in use while the intermediate results coexist?
+
 ## 2026-12-15 - Checking the case that failed
 
 The checkout example in the README shows which behavior to test and when
