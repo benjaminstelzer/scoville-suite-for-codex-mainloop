@@ -162,13 +162,15 @@ def inspect(text, lang):
 
 # Lower deciles in the local reference samples. Descriptive, not quality targets.
 LIMITS = {"de": (0.277, 0.299), "en": (0.304, 0.336)}
+# Lower deciles across 588 eligible six-sentence runs in 94 German articles.
+SOL_DE_SIX = (0.260, 0.300)
 
 
-def runs(text, rows, lang):
-    """Eight sentences of continuous prose. Never bridge excluded material."""
-    spread, step = LIMITS[lang]
-    for i in range(len(rows) - 7):
-        group = rows[i : i + 8]
+def runs(text, rows, lang, *, size=8, limits=None):
+    """Consecutive prose sentences. Never bridge excluded material."""
+    spread, step = LIMITS[lang] if limits is None else limits
+    for i in range(len(rows) - size + 1):
+        group = rows[i : i + size]
         if any(s["quoted"] for s in group):
             continue
         if any(text[a["end"] : b["start"]].strip() for a, b in zip(group, group[1:])):
@@ -190,12 +192,17 @@ def runs(text, rows, lang):
         )
 
 
-def analyze(text, lang, agent=False):
+def analyze(text, lang, agent=False, *, sol_article=False):
     rows, tests = inspect(text, lang)
     long_windows = list(runs(text, rows, lang))
     selected = []
     # Keep one exact window per overlapping passage. Short spans are easier to edit.
     hits = [w for w in tests + long_windows if w["flag"]]
+    if sol_article and lang == "de" and long_windows and not hits:
+        for w in runs(text, rows, lang, size=6, limits=SOL_DE_SIX):
+            if w["flag"]:
+                hits.append({**w, "kind": "low_variation_six"})
+                break
     for w in sorted(hits, key=lambda x: (len(x["lengths"]), x["start"])):
         if any(a["start"] < w["end"] and w["start"] < a["end"] for a in selected):
             continue
@@ -204,7 +211,7 @@ def analyze(text, lang, agent=False):
                 start=w["start"],
                 end=w["end"],
                 paragraph=w["paragraph"],
-                kind="echo" if "echo" in w else "low_variation",
+                kind="echo" if "echo" in w else w.get("kind", "low_variation"),
             )
         )
     selected.sort(key=lambda item: item["start"])
@@ -251,9 +258,11 @@ def analyze(text, lang, agent=False):
 ARTICLE_CV = {"de": (0.4388, 0.5160, 0.5583), "en": (0.4524, 0.5306, 0.6320)}
 
 
-def compare(original, revision, lang):
+def compare(original, revision, lang, *, sol_article=False):
     """Compare two complete drafts. Positive deltas mean larger values only."""
-    before, after = (analyze(doc, lang) for doc in (original, revision))
+    before, after = (
+        analyze(doc, lang, sol_article=sol_article) for doc in (original, revision)
+    )
     result = {}
     for draft in (before, after):
         draft["longest"] = max(draft["lengths"], default=None)
@@ -280,6 +289,11 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("file", type=Path)
     parser.add_argument("--lang", required=True, choices=["de", "en"])
+    parser.add_argument(
+        "--sol-article",
+        action="store_true",
+        help="Check or compare new German explanatory articles by GPT-6.2 Sol only",
+    )
     modes = parser.add_mutually_exclusive_group()
     modes.add_argument(
         "--agent", action="store_true", help="Only show passages and a review question"
@@ -303,9 +317,16 @@ def main():
 
     text = read_draft(args.file, "file")
     if args.compare:
-        result = compare(text, read_draft(args.compare, "--compare"), args.lang)
+        result = compare(
+            text,
+            read_draft(args.compare, "--compare"),
+            args.lang,
+            sol_article=args.sol_article,
+        )
     else:
-        result = analyze(text, args.lang, args.agent or args.alternative)
+        result = analyze(
+            text, args.lang, args.agent or args.alternative, sol_article=args.sol_article
+        )
     if args.alternative:
         result.pop("question")
         result["instruction"] = REVISION[args.lang] if result["passages"] else None

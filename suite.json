@@ -1267,6 +1267,14 @@
           "target": "scoville-clear-prose/references/examples/essay-de.md"
         },
         {
+          "source": "members/scoville-clear-prose/scoville-clear-prose/references/examples/article-de-sol.md",
+          "target": "scoville-clear-prose/references/examples/article-de-sol.md"
+        },
+        {
+          "source": "members/scoville-clear-prose/scoville-clear-prose/references/examples/essay-de-sol.md",
+          "target": "scoville-clear-prose/references/examples/essay-de-sol.md"
+        },
+        {
           "source": "members/scoville-clear-prose/scoville-clear-prose/references/draft.md",
           "target": "scoville-clear-prose/references/draft.md"
         },

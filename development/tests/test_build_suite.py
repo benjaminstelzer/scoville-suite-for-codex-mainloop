@@ -150,7 +150,8 @@ class BuildTests(unittest.TestCase):
                                  'critique argument answer progress report commit pull-request comment '
                                  'article plan ticket message essay').split()
                         examples = {prefix + 'examples/' + task + '.md' for task in tasks}
-                        passages = {prefix + 'examples/' + genre + '-de.md' for genre in ('article', 'essay')}
+                        passages = {prefix + 'examples/' + genre + suffix
+                                    for genre in ('article', 'essay') for suffix in ('-de.md', '-de-sol.md')}
                         self.assertEqual(examples | passages | {prefix + ref + '.md' for ref in (
                             'opus-5-6', 'fable-5-2', 'gpt-6-2-sol', 'texts', 'draft', 'full',
                             'astra-6-3-en-summary', 'rhythm', 'python-discovery')},
@@ -159,7 +160,8 @@ class BuildTests(unittest.TestCase):
                         for path in passages:
                             self.assertEqual(entry.count('(' + path.split('/', 1)[1] + ')'), 1, path)
                             text = files[path].decode('utf-8')
-                            self.assertIn('https://creativecommons.org/licenses/by/4.0/', text)
+                            version = '3.0/de' if path.endswith('/essay-de-sol.md') else '4.0'
+                            self.assertIn(f'https://creativecommons.org/licenses/by/{version}/', text, path)
                             self.assertGreaterEqual(len(re.findall(r'^> ', text, re.M)), 2, path)
                         for path in examples:
                             self.assertEqual(entry.count('(' + path.split('/', 1)[1] + ')'), 1, path)

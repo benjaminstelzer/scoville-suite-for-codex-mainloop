@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-25 - Clear Prose in German
+
+GPT-6.2 Sol now reads a German example chosen for it before writing
+a new explanatory article or personal essay. For articles, it also
+checks whether you could follow the explanation if someone read it
+to you. If the usual rhythm check finds nothing, Sol can take a
+second look at six sentences in a row that are much the same length.
+
 ## 2026-12-23 - Claude, Code and Workflow
 
 The Claude adviser now defaults to Opus 5.6. Scoville Code checks repeated

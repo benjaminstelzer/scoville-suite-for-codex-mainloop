@@ -34,13 +34,20 @@ Choose separately for each text and target language. Source summaries, revisions
 
 For a new explanatory article or personal essay from a brief that develops a thought over several paragraphs, use this section after the priorities above. An explicit blog post follows the other routes below. Keep the shared rules on [disclosure](#decide-what-belongs-in-the-text) and [calculations](#results-you-calculate). Skip the other writing guidance, model tips and task examples.
 
-Before drafting in German, read just the [article](references/examples/article-de.md) or [essay](references/examples/essay-de.md) passage for that genre. Notice how the sentences sound together. Do not copy or paraphrase the passage or use it as a source of facts. For English, read no example.
+Before drafting in German, read only the passage for the requested genre and active model. For English, read no example.
+
+- Only for confirmed GPT-6.2 Sol, read the [article](references/examples/article-de-sol.md) or [essay](references/examples/essay-de-sol.md).
+- Otherwise, read the [article](references/examples/article-de.md) or [essay](references/examples/essay-de.md).
+
+Notice how the sentences sound together. Do not copy or paraphrase the passage or use it as a source of facts.
 
 Write for the reader the user has in mind. What do they already know? What would they want to know next? Keep the writer's voice and the requested tone.
 
 Phrase a whole thought at a time in words that go naturally together in the requested language. Listen to the pauses and stresses as one sentence follows another. Can the reader follow the thought on the first reading?
 
 In German, try the words the writer would use to tell this reader about it in person. In an explanation, start from something the reader knows and use a concrete verb to show what happens. If a detail interrupts the thought, try moving it after the verb. Give the reader time to follow each step, even when several fit in one sentence. In a personal essay, stay close to what the writer remembers and how they tell it.
+
+For German only, with confirmed Claude Opus 5.6, try giving a new step or a striking detail a short sentence of its own. Let a longer sentence carry one continuous thought.
 
 Use the brief and sources for facts and personal experiences. Keep quotations exact. Preserve who said what, the conditions that apply and what remains uncertain.
 

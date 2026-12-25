@@ -1,5 +1,20 @@
 # Changelog
 
+## 2026-12-25 - Where a listener might lose the thread
+
+GPT-6.2 Sol now has its own examples for new German explanatory articles
+and personal essays. When reviewing its article, it checks whether you
+could follow the explanation if someone read it to you. Sometimes moving
+a few words is enough. Sol compares the rhythm before and after the edit.
+
+If the usual check finds nothing in a German article by Sol, the script
+can flag a shorter run of similar sentences. Sol uses the same check
+when it compares the drafts.
+
+You can calculate a delay. That still doesn't tell you what someone
+actually heard. Sol checks that distinction even in the opening paragraph.
+If you specify a word count, it counts the words in the finished article.
+
 ## 2026-12-23 - A second version of one passage
 
 When you ask for a new explanatory article or personal essay in several
